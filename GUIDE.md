@@ -56,7 +56,13 @@ After the first visit the whole app is stored on the device, so it also works wi
 3. Upload the changed files to GitHub (**Add file → Upload files**, overwrite when asked). At minimum: `index.html`, `sw.js`, `question_bank.json` and the `subjects` folder.
 4. Candidates get the update the next time they open the app. They may need to open it twice, because the app shows the saved copy first and refreshes it in the background.
 
-A new subject needs a new ID prefix in the bank (for example `NET-001`). It appears on the home screen automatically after you run the build. To choose its filename, add the prefix to `SLUGS` near the top of `tools/build.py`.
+Which source documents become exam subjects is set at the top of `tools/build.py`:
+
+- `ORDER`: the core subjects, in the order shown on the home screen (by ID prefix, e.g. `PM`).
+- `MERGE`: supporting documents that fold into a core subject as extra topics (Risk Analysis, Data Protection and ISO 27001 go into Technology GRC). Random mocks draw evenly from the core deck and from each merged document, so a large supporting document can't dominate.
+- `EXCLUDE`: documents that stay in the bank but are not exams (Lab Software and Tools Setup).
+
+A brand-new prefix in the bank (e.g. `NET-001`) appears automatically as its own subject after the core ones. To give it a friendly filename, add it to `SLUGS`.
 
 ## Troubleshooting
 

@@ -98,13 +98,6 @@ th,td{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-a
 /*SUBJECTS:START*/
 const SUBJECTS = [
  {
-  "id": "tech-grc",
-  "name": "Technology Governance, Risk and Compliance",
-  "file": "subjects/tech-grc.html",
-  "topics": 11,
-  "questions": 54
- },
- {
   "id": "bank-technology-landscape",
   "name": "Bank Technology Landscape",
   "file": "subjects/bank-technology-landscape.html",
@@ -126,6 +119,13 @@ const SUBJECTS = [
   "questions": 227
  },
  {
+  "id": "personal-effectiveness",
+  "name": "Personal Effectiveness",
+  "file": "subjects/personal-effectiveness.html",
+  "topics": 10,
+  "questions": 171
+ },
+ {
   "id": "communication-skills",
   "name": "Communication Skills",
   "file": "subjects/communication-skills.html",
@@ -140,32 +140,11 @@ const SUBJECTS = [
   "questions": 137
  },
  {
-  "id": "lab-software-and-tools",
-  "name": "Lab Software and Tools Setup",
-  "file": "subjects/lab-software-and-tools.html",
-  "topics": 9,
-  "questions": 105
- },
- {
-  "id": "data-protection-ndpr-ndpa",
-  "name": "Data Protection (NDPR / NDPA)",
-  "file": "subjects/data-protection-ndpr-ndpa.html",
-  "topics": 7,
-  "questions": 47
- },
- {
-  "id": "personal-effectiveness",
-  "name": "Personal Effectiveness",
-  "file": "subjects/personal-effectiveness.html",
-  "topics": 10,
-  "questions": 171
- },
- {
-  "id": "risk-analysis-lab",
-  "name": "Risk Analysis (Lab)",
-  "file": "subjects/risk-analysis-lab.html",
-  "topics": 4,
-  "questions": 73
+  "id": "tech-grc",
+  "name": "Technology Governance, Risk and Compliance",
+  "file": "subjects/tech-grc.html",
+  "topics": 28,
+  "questions": 252
  }
 ];
 /*SUBJECTS:END*/
@@ -298,10 +277,24 @@ function refreshSetup(){
 }
 
 /* ---------- exam ---------- */
+/* Random mock: if a subject has merged supporting documents (topics tagged "g"), draw evenly from the
+   core deck and each group; otherwise draw from the whole pool. */
+function sampleRandom(S, n){
+  const groups = new Map();
+  S.topics.forEach(t => { const g = t.g || ""; if (!groups.has(g)) groups.set(g, []); groups.get(g).push(...t.questions.map(q => ({...q, topic:t.name}))); });
+  if (groups.size < 2) return shuffle(allQs(S)).slice(0, n);
+  const pools = [...groups.values()].map(shuffle), out = [];
+  while (out.length < n) {
+    let took = false;
+    for (const p of shuffle(pools)) if (p.length && out.length < n) { out.push(p.pop()); took = true; }
+    if (!took) break;
+  }
+  return out;
+}
 function startExam(){
   const {S, meta} = setup; let pool;
   if (setup.mode==="topic"){ const t=S.topics[setup.topic]; pool=t.questions.map(q=>({...q,topic:t.name})); }
-  else pool = shuffle(allQs(S)).slice(0, setupCount());
+  else pool = sampleRandom(S, setupCount());
   const qs = shuffle(pool).map(q=>{
     const opts = shuffle(q.o.map((text,i)=>({text,right:i===q.a})));
     return {id:q.id, q:q.q, topic:q.topic, o:opts.map(x=>x.text), a:opts.findIndex(x=>x.right), src:q.s||"", x:q.x?1:0, ans:null, flag:false};

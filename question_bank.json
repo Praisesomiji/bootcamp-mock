@@ -22382,5 +22382,1253 @@
   "source_file": "My Three-Year Vision Participant Worksheet.docx",
   "source_ref": "Step 2",
   "outside_source": false
+ },
+ {
+  "id": "ISO-001",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Overview and Scope",
+  "question": "ISO/IEC 27001 specifies requirements for establishing, implementing, maintaining and continually improving an ___.",
+  "options": {
+   "A": "enterprise resource planning system",
+   "B": "network monitoring platform",
+   "C": "information security management system",
+   "D": "software development methodology"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-002",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Overview and Scope",
+  "question": "Which three properties of information does an ISMS preserve?",
+  "options": {
+   "A": "Confidentiality, integrity and availability",
+   "B": "Confidentiality, integrity and authenticity",
+   "C": "Capacity, integrity and accountability",
+   "D": "Compliance, integrity and availability"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Introduction 0.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-003",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Overview and Scope",
+  "question": "Which statement about who can use ISO/IEC 27001 is correct?",
+  "options": {
+   "A": "It applies only to banks and other financial institutions",
+   "B": "It applies only to organizations that have an IT department",
+   "C": "It applies only to organizations with more than 250 staff",
+   "D": "Its requirements are generic and apply to any organization regardless of type, size or nature"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-004",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Overview and Scope",
+  "question": "An organization claims conformity to ISO/IEC 27001. May it leave out any of the requirements in Clauses 4 to 10?",
+  "options": {
+   "A": "Yes, any it considers irrelevant",
+   "B": "No, excluding any of them is not acceptable",
+   "C": "Yes, if top management approves the exclusion",
+   "D": "Yes, if the exclusion is listed in the Statement of Applicability"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-005",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Overview and Scope",
+  "question": "ISO/IEC 27001:2022 is which edition of the standard?",
+  "options": {
+   "A": "The first edition",
+   "B": "The second edition",
+   "C": "The third edition",
+   "D": "The fourth edition"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Foreword",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-006",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Overview and Scope",
+  "question": "What was the main change introduced by the 2022 edition?",
+  "options": {
+   "A": "The text was aligned with the harmonized structure for management system standards and ISO/IEC 27002:2022",
+   "B": "Annex A was removed completely",
+   "C": "It became a guidance document with no requirements",
+   "D": "Third-party certification was abolished"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Foreword",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-007",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Overview and Scope",
+  "question": "Following the Annex SL high-level structure helps an organization to ___.",
+  "options": {
+   "A": "avoid performing internal audits",
+   "B": "skip the risk assessment",
+   "C": "replace its information security policy",
+   "D": "operate one management system that meets two or more standards"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Introduction 0.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-008",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Overview and Scope",
+  "question": "What does the order of requirements in ISO/IEC 27001 indicate?",
+  "options": {
+   "A": "The order in which they must be implemented",
+   "B": "Nothing about their importance or the order of implementation",
+   "C": "Their ranking from most to least important",
+   "D": "The order in which auditors will test them"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Introduction 0.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-009",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Overview and Scope",
+  "question": "Where are the terms and definitions used in ISO/IEC 27001 given?",
+  "options": {
+   "A": "ISO/IEC 27002",
+   "B": "ISO 9001",
+   "C": "ISO/IEC 27000",
+   "D": "ISO 22301"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-010",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Overview and Scope",
+  "question": "The adoption of an ISMS is described as a ___ decision for an organization.",
+  "options": {
+   "A": "strategic",
+   "B": "purely technical",
+   "C": "temporary",
+   "D": "legal-only"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Introduction 0.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-011",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Overview and Scope",
+  "question": "Which clause of ISO/IEC 27001 is titled 'Leadership'?",
+  "options": {
+   "A": "Clause 4",
+   "B": "Clause 6",
+   "C": "Clause 9",
+   "D": "Clause 5"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 5",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-012",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Overview and Scope",
+  "question": "Which clause of ISO/IEC 27001 covers 'Planning'?",
+  "options": {
+   "A": "Clause 5",
+   "B": "Clause 6",
+   "C": "Clause 7",
+   "D": "Clause 8"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-013",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Overview and Scope",
+  "question": "Which clause of ISO/IEC 27001 covers 'Performance evaluation'?",
+  "options": {
+   "A": "Clause 7",
+   "B": "Clause 8",
+   "C": "Clause 9",
+   "D": "Clause 10"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 9",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-014",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Overview and Scope",
+  "question": "Which clause of ISO/IEC 27001 covers 'Improvement'?",
+  "options": {
+   "A": "Clause 10",
+   "B": "Clause 8",
+   "C": "Clause 9",
+   "D": "Clause 7"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 10",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-015",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Context and Leadership",
+  "question": "Under Clause 4.1, what must the organization determine about its context?",
+  "options": {
+   "A": "Only the technical weaknesses in its network",
+   "B": "Only the budget set for security by the board",
+   "C": "Only the list of competitors in its market",
+   "D": "The external and internal issues that affect its ability to achieve the intended outcomes of the ISMS"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 4.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-016",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Context and Leadership",
+  "question": "Which of these can be requirements of interested parties?",
+  "options": {
+   "A": "Only the preferences of the IT team",
+   "B": "Legal, regulatory and contractual obligations",
+   "C": "Only the wishes of the auditors",
+   "D": "Only the standards the organization chooses to ignore"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 4.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-017",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Context and Leadership",
+  "question": "When determining the scope of the ISMS, an organization must consider ___.",
+  "options": {
+   "A": "the fees charged by the certification body",
+   "B": "next year's marketing budget",
+   "C": "interfaces and dependencies between its activities and those performed by other organizations",
+   "D": "the number of laptops it plans to buy"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 4.3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-018",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Context and Leadership",
+  "question": "The scope of the ISMS must be ___.",
+  "options": {
+   "A": "available as documented information",
+   "B": "kept secret from all interested parties",
+   "C": "communicated verbally only",
+   "D": "identical for every organization"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 4.3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-019",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Context and Leadership",
+  "question": "Which of the following is a responsibility of top management under Clause 5.1?",
+  "options": {
+   "A": "Personally configuring every firewall",
+   "B": "Carrying out every internal audit",
+   "C": "Writing all technical procedures",
+   "D": "Ensuring the resources needed for the ISMS are available"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 5.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-020",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Context and Leadership",
+  "question": "What must the information security policy include?",
+  "options": {
+   "A": "A list of every employee's passwords",
+   "B": "A commitment to continual improvement of the ISMS",
+   "C": "A detailed network diagram",
+   "D": "The names of all suppliers"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 5.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-021",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Context and Leadership",
+  "question": "Which statement about the information security policy is correct?",
+  "options": {
+   "A": "It must be kept within the IT department only",
+   "B": "It must be rewritten every day",
+   "C": "It must be available as documented information and communicated within the organization",
+   "D": "It may only be published after certification"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 5.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-022",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Context and Leadership",
+  "question": "Top management must assign responsibility and authority for ensuring the ISMS conforms to the standard and for ___.",
+  "options": {
+   "A": "reporting on the performance of the ISMS to top management",
+   "B": "approving every employee's leave",
+   "C": "designing the organization's marketing plan",
+   "D": "choosing the office furniture"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 5.3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-023",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "Clause 6.1.1 requires the organization to determine risks and opportunities to ensure the ISMS achieves its intended outcomes, to prevent or reduce undesired effects and to ___.",
+  "options": {
+   "A": "eliminate the need for audits",
+   "B": "reduce the number of employees",
+   "C": "guarantee that no incident can ever occur",
+   "D": "achieve continual improvement"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.1.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-024",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "Which of these is part of the risk criteria an organization must establish?",
+  "options": {
+   "A": "Employee grading scales",
+   "B": "Risk acceptance criteria",
+   "C": "Vendor price lists",
+   "D": "Preferred server brands"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.1.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-025",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "The risk assessment process must ensure that repeated assessments produce ___ results.",
+  "options": {
+   "A": "identical but unreviewed",
+   "B": "favourable to management",
+   "C": "consistent, valid and comparable",
+   "D": "secret and unrecorded"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.1.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-026",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "As well as identifying risks to confidentiality, integrity and availability, what else must be identified during risk identification?",
+  "options": {
+   "A": "The risk owners",
+   "B": "The auditors' home offices",
+   "C": "The cheapest vendors",
+   "D": "The staff on leave"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.1.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-027",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "Which pair of things is assessed during risk analysis?",
+  "options": {
+   "A": "The cost of the audit and the audit duration",
+   "B": "The number of staff and the number of offices",
+   "C": "The brand of hardware and the software licence",
+   "D": "The potential consequences and the realistic likelihood of the risk"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.1.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-028",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "Risk evaluation involves comparing the results of risk analysis with the risk criteria and ___.",
+  "options": {
+   "A": "deleting the lowest risks from the register",
+   "B": "prioritizing the analysed risks for risk treatment",
+   "C": "transferring every risk to a supplier",
+   "D": "closing the risk assessment permanently"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.1.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-029",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "Why must the controls chosen for risk treatment be compared with Annex A?",
+  "options": {
+   "A": "Because every Annex A control must be implemented",
+   "B": "To avoid producing a risk treatment plan",
+   "C": "To verify that no necessary controls have been omitted",
+   "D": "To reduce certification fees"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.1.3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-030",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "Which statement about the Annex A controls is correct?",
+  "options": {
+   "A": "They are a list of possible controls that is not exhaustive, so others can be added",
+   "B": "They are a complete list that cannot be extended",
+   "C": "They are optional and unrelated to risk treatment",
+   "D": "They cover technical controls only"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.1.3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-031",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "A Statement of Applicability must include ___.",
+  "options": {
+   "A": "every employee's salary details",
+   "B": "the full source code of all systems",
+   "C": "only the controls already implemented, without explanation",
+   "D": "a justification for excluding any Annex A control"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.1.3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-032",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "The Statement of Applicability is produced as part of which process?",
+  "options": {
+   "A": "Internal audit",
+   "B": "Information security risk treatment",
+   "C": "Management review",
+   "D": "Supplier onboarding"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.1.3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-033",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "Who must approve the risk treatment plan and accept the residual information security risks?",
+  "options": {
+   "A": "The external auditors",
+   "B": "The software vendor",
+   "C": "The risk owners",
+   "D": "The help desk team"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.1.3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-034",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "Information security objectives must be consistent with the information security policy and, if practicable, ___.",
+  "options": {
+   "A": "measurable",
+   "B": "secret",
+   "C": "unchanging for five years",
+   "D": "set only by external consultants"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-035",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "When planning how to achieve its security objectives, the organization must determine ___.",
+  "options": {
+   "A": "which competitors have similar goals",
+   "B": "the colour of the final report",
+   "C": "every employee's home address",
+   "D": "who will be responsible"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-036",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "When the organization determines the ISMS needs changes, how must they be carried out?",
+  "options": {
+   "A": "Immediately and without approval",
+   "B": "In a planned manner",
+   "C": "Only after the next certification audit",
+   "D": "At the discretion of each team"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-037",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Planning and Risk",
+  "question": "The information security risk assessment and treatment process in ISO/IEC 27001 aligns with the principles of which standard?",
+  "options": {
+   "A": "ISO 9001",
+   "B": "ISO 22301",
+   "C": "ISO 31000",
+   "D": "ISO 14001"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 6.1.3 (Note 4)",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-038",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Support and Operation",
+  "question": "Clause 7.1 requires the organization to provide the resources needed to establish, implement, maintain and ___ the ISMS.",
+  "options": {
+   "A": "continually improve",
+   "B": "outsource",
+   "C": "conceal",
+   "D": "replace every year"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 7.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-039",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Support and Operation",
+  "question": "How must evidence of competence be handled?",
+  "options": {
+   "A": "Discarded after the person is hired",
+   "B": "Shared publicly",
+   "C": "Held only in the manager's memory",
+   "D": "Retained as appropriate documented information"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 7.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-040",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Support and Operation",
+  "question": "Under Clause 7.3, persons doing work under the organization's control must be aware of ___.",
+  "options": {
+   "A": "the salaries of senior managers",
+   "B": "the implications of not conforming with the ISMS requirements",
+   "C": "the passwords of all systems",
+   "D": "the supplier contract prices"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 7.3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-041",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Support and Operation",
+  "question": "For communication relevant to the ISMS, the organization must determine what to communicate, when, with whom and ___.",
+  "options": {
+   "A": "why to avoid communicating",
+   "B": "which staff to exclude",
+   "C": "how to communicate",
+   "D": "who to blame"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 7.4",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-042",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Support and Operation",
+  "question": "When creating and updating documented information, the organization must ensure appropriate ___.",
+  "options": {
+   "A": "identification and description, format and media, and review and approval",
+   "B": "colour coding and font size only",
+   "C": "printing on paper only",
+   "D": "approval by external auditors only"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 7.5.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-043",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Support and Operation",
+  "question": "Which activity must the organization address when controlling documented information?",
+  "options": {
+   "A": "Deleting all records after one day",
+   "B": "Giving everyone edit access",
+   "C": "Storing it only on personal devices",
+   "D": "Control of changes, such as version control"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 7.5.3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-044",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Support and Operation",
+  "question": "The extent of documented information can differ between organizations because of ___.",
+  "options": {
+   "A": "the colour of their logos",
+   "B": "their size and type of activities, the complexity of their processes and the competence of their people",
+   "C": "the number of their social media followers",
+   "D": "the location of their car parks"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 7.5.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-045",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Support and Operation",
+  "question": "Operational planning and control requires the organization to establish criteria for its processes and to ___.",
+  "options": {
+   "A": "leave the processes undocumented",
+   "B": "outsource all processes",
+   "C": "control the processes in accordance with those criteria",
+   "D": "review the processes only after an incident"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 8.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-046",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Support and Operation",
+  "question": "Under Clause 8.1, externally provided processes, products or services that are relevant to the ISMS must be ___.",
+  "options": {
+   "A": "controlled",
+   "B": "ignored",
+   "C": "approved by the public",
+   "D": "replaced annually"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 8.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-047",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Support and Operation",
+  "question": "When must information security risk assessments be performed?",
+  "options": {
+   "A": "Only once, when the ISMS is first set up",
+   "B": "Only after a security incident",
+   "C": "Only when an auditor asks",
+   "D": "At planned intervals or when significant changes are proposed or occur"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 8.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-048",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Support and Operation",
+  "question": "What does Clause 8.3 require the organization to do?",
+  "options": {
+   "A": "Delete the risk register",
+   "B": "Implement the information security risk treatment plan",
+   "C": "Accept all risks automatically",
+   "D": "Stop assessing risks"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 8.3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-049",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Performance and Improvement",
+  "question": "Which of the following must the organization determine under Clause 9.1?",
+  "options": {
+   "A": "Which employees to dismiss",
+   "B": "Which suppliers offer the lowest prices",
+   "C": "What needs to be monitored and measured, including information security processes and controls",
+   "D": "Which clauses of the standard to skip"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 9.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-050",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Performance and Improvement",
+  "question": "Monitoring and measurement methods should produce results that are ___.",
+  "options": {
+   "A": "comparable and reproducible",
+   "B": "unique and unrepeatable",
+   "C": "secret and unrecorded",
+   "D": "random and unverified"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 9.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-051",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Performance and Improvement",
+  "question": "Internal audits must be conducted ___.",
+  "options": {
+   "A": "only after a breach",
+   "B": "only once every ten years",
+   "C": "only when a customer complains",
+   "D": "at planned intervals"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 9.2.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-052",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Performance and Improvement",
+  "question": "Internal audits provide information on whether the ISMS conforms to the organization's own requirements, conforms to the standard and ___.",
+  "options": {
+   "A": "costs less than last year",
+   "B": "is effectively implemented and maintained",
+   "C": "has been approved by the regulator",
+   "D": "has no documented information"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 9.2.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-053",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Performance and Improvement",
+  "question": "Auditors for the internal audit programme must be selected to ensure ___.",
+  "options": {
+   "A": "that they are the process owners",
+   "B": "that they are the cheapest available",
+   "C": "objectivity and impartiality of the audit process",
+   "D": "that they have never read the standard"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 9.2.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-054",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Performance and Improvement",
+  "question": "To whom must the results of internal audits be reported?",
+  "options": {
+   "A": "Relevant management",
+   "B": "Only the auditors themselves",
+   "C": "The general public",
+   "D": "Competitors"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 9.2.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-055",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Performance and Improvement",
+  "question": "Top management reviews the ISMS at planned intervals to ensure its continuing suitability, adequacy and ___.",
+  "options": {
+   "A": "profitability",
+   "B": "popularity",
+   "C": "secrecy",
+   "D": "effectiveness"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 9.3.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-056",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Performance and Improvement",
+  "question": "Which of these must be considered in a management review?",
+  "options": {
+   "A": "The home addresses of staff",
+   "B": "The results of risk assessment and the status of the risk treatment plan",
+   "C": "The colour scheme of reports",
+   "D": "Rumours from social media"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 9.3.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-057",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Performance and Improvement",
+  "question": "The results of a management review must include decisions related to ___.",
+  "options": {
+   "A": "staff social events",
+   "B": "the choice of office location",
+   "C": "continual improvement opportunities and any needs for changes to the ISMS",
+   "D": "the retirement of the standard"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 9.3.3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-058",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Performance and Improvement",
+  "question": "When a nonconformity occurs, what must the organization do first?",
+  "options": {
+   "A": "React to it by taking action to control and correct it and deal with the consequences",
+   "B": "Wait for the next audit",
+   "C": "Ignore it if it is minor",
+   "D": "Blame the individual involved"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 10.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-059",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Performance and Improvement",
+  "question": "To stop a nonconformity recurring, the organization must evaluate the need for action to eliminate its ___.",
+  "options": {
+   "A": "symptoms only",
+   "B": "witnesses",
+   "C": "documentation",
+   "D": "causes"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 10.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-060",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Performance and Improvement",
+  "question": "Corrective actions must be ___.",
+  "options": {
+   "A": "identical for every nonconformity",
+   "B": "appropriate to the effects of the nonconformities encountered",
+   "C": "applied only to major nonconformities",
+   "D": "decided by external suppliers"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Clause 10.2",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-061",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "How many information security controls does Annex A of ISO/IEC 27001:2022 contain?",
+  "options": {
+   "A": "114",
+   "B": "87",
+   "C": "93",
+   "D": "101"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-062",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "Which four themes are the Annex A controls grouped into?",
+  "options": {
+   "A": "Organizational, people, physical and technological",
+   "B": "Preventive, detective, corrective and recovery",
+   "C": "Strategic, tactical, operational and financial",
+   "D": "Hardware, software, network and data"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-063",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "How many organizational controls are in Annex A?",
+  "options": {
+   "A": "14",
+   "B": "8",
+   "C": "57",
+   "D": "37"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A, clause 5",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-064",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "How many people controls are in Annex A?",
+  "options": {
+   "A": "14",
+   "B": "8",
+   "C": "34",
+   "D": "37"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A, clause 6",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-065",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "How many physical controls are in Annex A?",
+  "options": {
+   "A": "8",
+   "B": "34",
+   "C": "14",
+   "D": "37"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A, clause 7",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-066",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "How many technological controls are in Annex A?",
+  "options": {
+   "A": "34",
+   "B": "8",
+   "C": "14",
+   "D": "37"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A, clause 8",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-067",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "Annex A controls are used in context with which sub-clause?",
+  "options": {
+   "A": "4.3 (scope)",
+   "B": "7.4 (communication)",
+   "C": "9.2 (internal audit)",
+   "D": "6.1.3 (information security risk treatment)"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-068",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "Annex A controls are directly derived from and aligned with which standard?",
+  "options": {
+   "A": "ISO/IEC 27005",
+   "B": "ISO/IEC 27002:2022",
+   "C": "ISO 31000",
+   "D": "ISO 9001"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-069",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "Which of the following is a new control introduced in the 2022 edition?",
+  "options": {
+   "A": "Access control (5.15)",
+   "B": "Clear desk and clear screen (7.7)",
+   "C": "Threat intelligence (5.7)",
+   "D": "Information backup (8.13)"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A, 5.7",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-070",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "Which technological control is new in the 2022 edition?",
+  "options": {
+   "A": "Web filtering (8.23)",
+   "B": "Information backup (8.13)",
+   "C": "Clock synchronization (8.17)",
+   "D": "Use of cryptography (8.24)"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A, 8.23",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-071",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "Which physical control is new in the 2022 edition?",
+  "options": {
+   "A": "Clear desk and clear screen (7.7)",
+   "B": "Equipment siting and protection (7.8)",
+   "C": "Supporting utilities (7.11)",
+   "D": "Physical security monitoring (7.4)"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A, 7.4",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-072",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "Which control addresses information security for the use of cloud services?",
+  "options": {
+   "A": "5.11",
+   "B": "5.23",
+   "C": "5.14",
+   "D": "5.3"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A, 5.23",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-073",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "Control 5.30 deals with ___.",
+  "options": {
+   "A": "collection of evidence",
+   "B": "protection of records",
+   "C": "ICT readiness for business continuity",
+   "D": "independent review of information security"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A, 5.30",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-074",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "Which of these is an organizational control?",
+  "options": {
+   "A": "Access control (5.15)",
+   "B": "Remote working (6.7)",
+   "C": "Physical entry (7.2)",
+   "D": "Secure coding (8.28)"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A, 5.15",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-075",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "Which of these is a people control?",
+  "options": {
+   "A": "Information classification (5.12)",
+   "B": "Supporting utilities (7.11)",
+   "C": "Secure coding (8.28)",
+   "D": "Information security awareness, education and training (6.3)"
+  },
+  "answer": "D",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A, 6.3",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-076",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "Which of these is a physical control?",
+  "options": {
+   "A": "Screening (6.1)",
+   "B": "Physical security perimeters (7.1)",
+   "C": "Data masking (8.11)",
+   "D": "Segregation of duties (5.3)"
+  },
+  "answer": "B",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A, 7.1",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-077",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "Which of these is a technological control?",
+  "options": {
+   "A": "Screening (6.1)",
+   "B": "Physical entry (7.2)",
+   "C": "Data leakage prevention (8.12)",
+   "D": "Segregation of duties (5.3)"
+  },
+  "answer": "C",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A, 8.12",
+  "outside_source": false
+ },
+ {
+  "id": "ISO-078",
+  "subject": "ISO/IEC 27001:2022 Information Security Management Systems",
+  "topic": "Annex A Controls",
+  "question": "Screening (6.1) is classed as which type of control?",
+  "options": {
+   "A": "A people control",
+   "B": "An organizational control",
+   "C": "A physical control",
+   "D": "A technological control"
+  },
+  "answer": "A",
+  "source_file": "ISOIEC 27001 2022 Information security management systems.pdf",
+  "source_ref": "Annex A, 6.1",
+  "outside_source": false
  }
 ]

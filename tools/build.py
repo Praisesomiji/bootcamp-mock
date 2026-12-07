@@ -16,6 +16,7 @@ Output:
 
 To rename a file or give a new subject a friendly filename, add it to SLUGS below
 (otherwise a filename is made from the subject name).
+See ORDER / MERGE / EXCLUDE to control which source documents become subjects.
 """
 import hashlib, html, json, re, sys
 from collections import OrderedDict
@@ -37,6 +38,15 @@ SLUGS = {
     "PE": "personal-effectiveness",
     "RISK": "risk-analysis-lab",
 }
+
+# Course order. Only these ID prefixes become exam subjects on the home screen (in this order).
+ORDER = ["BTL", "PM", "SDLC", "PE", "COMM", "EI", "TGRC"]
+# Supporting documents that belong inside a core subject: prefix -> (parent prefix, label for its topics).
+# Random mocks draw evenly from the core deck and from each merged document, so a big supporting document cannot dominate.
+MERGE = {"RISK": ("TGRC", "Risk Analysis"), "NDPR": ("TGRC", "Data Protection"), "ISO": ("TGRC", "ISO 27001")}
+# Supporting documents that are NOT exam material (they stay in question_bank.json but get no subject file)
+EXCLUDE = {"LAB"}
+# Any other prefix found in the bank is added as its own subject after the ones above.
 
 PAGE = """<!doctype html>
 <html lang="en">
@@ -96,18 +106,31 @@ def main():
         s = subjects.setdefault(it["subject"], {"prefix": prefix, "topics": OrderedDict()})
         s["topics"].setdefault(it["topic"], []).append(q)
 
+    by_prefix = {s["prefix"]: (name, s) for name, s in subjects.items()}
+    order = [p for p in ORDER if p in by_prefix] + [p for p in by_prefix if p not in ORDER and p not in MERGE and p not in EXCLUDE]
     (ROOT / "subjects").mkdir(exist_ok=True)
-    registry = []
-    for name, s in subjects.items():
-        slug = SLUGS.get(s["prefix"]) or slugify(name)
+    registry, keep = [], set()
+    for prefix in order:
+        name, s = by_prefix[prefix]
         topics = [{"name": t, "questions": qs} for t, qs in s["topics"].items()]
+        for mp, (parent, label) in MERGE.items():
+            if parent == prefix and mp in by_prefix:
+                topics += [{"name": f"{label}: {t}", "g": label, "questions": qs} for t, qs in by_prefix[mp][1]["topics"].items()]
+        slug = SLUGS.get(prefix) or slugify(name)
         nq = sum(len(t["questions"]) for t in topics)
         payload = {"id": slug, "name": name, "topics": topics}
         data = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
         (ROOT / "subjects" / f"{slug}.html").write_text(
             PAGE.format(title=html.escape(name), nq=nq, nt=len(topics), data=data), encoding="utf-8")
+        keep.add(f"{slug}.html")
         registry.append({"id": slug, "name": name, "file": f"subjects/{slug}.html", "topics": len(topics), "questions": nq})
         print(f"{slug + '.html':45} {nq:4} questions  {len(topics):3} topics")
+    for old in (ROOT / "subjects").glob("*.html"):      # remove files for subjects that are no longer built
+        if old.name not in keep:
+            old.unlink(); print(f"removed stale {old.name}")
+    left = [by_prefix[p][0] for p in EXCLUDE if p in by_prefix]
+    if left:
+        print("left out of the exams: " + ", ".join(left))
 
     block = "const SUBJECTS = " + json.dumps(registry, ensure_ascii=False, indent=1) + ";"
     idx = ROOT / "index.html"
