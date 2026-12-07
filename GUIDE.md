@@ -46,14 +46,16 @@ Open it. Candidates use that link.
 - **iPhone (Safari):** open the link, tap **Share → Add to Home Screen**.
 - **Laptop (Chrome or Edge):** click the install icon at the right of the address bar.
 
+Use the **Color theme** menu in the app header to choose **System**, **Light**, or **Dark**. Your choice is saved on that device.
+
 After the first visit the whole app is stored on the device, so it also works with no internet. Each candidate's history stays on their own device.
 
 ## 5. Adding or changing questions
 
-1. Edit or replace `question_bank.json`. Each question needs `id`, `subject`, `topic`, `question`, `options` (A to D), `answer` and optionally `source_file`, `source_ref` and `outside_source`.
+1. Edit or replace `question_bank.json`. Each question needs `id`, `subject`, `topic`, `question`, `options` (A to D), `answer` and optionally `source_file`, `source_ref`, `outside_source`, `image` and `image_alt`. Image paths are relative to the repository root; add the image files under `assets/` and include the note in the question if an illustration is not from its cited source.
 2. Install Python 3 if you don't have it, open a terminal in the project folder and run:
    `python3 tools/build.py`
-3. Upload the changed files to GitHub (**Add file → Upload files**, overwrite when asked). At minimum: `index.html`, `sw.js`, `question_bank.json` and the `subjects` folder.
+3. Upload the changed files to GitHub (**Add file → Upload files**, overwrite when asked). At minimum: `index.html`, `sw.js`, `question_bank.json` and the `subjects` folder; include any new image assets under `assets/`.
 4. Candidates get the update the next time they open the app. They may need to open it twice, because the app shows the saved copy first and refreshes it in the background.
 
 Which source documents become exam subjects is set at the top of `tools/build.py`:

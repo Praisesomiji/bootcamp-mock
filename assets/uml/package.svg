@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+  <title>Illustrative package diagram</title>
+  <desc>Three software packages connected by dashed dependency arrows.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 10 4 0 8" fill="none" stroke="#475569" stroke-width="1.5"/></marker>
+    <style>
+      .box{fill:#eff6ff;stroke:#1e3a8a;stroke-width:2}.tab{fill:#dbeafe;stroke:#1e3a8a;stroke-width:2}
+      .t{font:20px system-ui,sans-serif;fill:#172033}.dep{fill:none;stroke:#475569;stroke-width:2;stroke-dasharray:8 6;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect x="45" y="55" width="710" height="330" rx="14" fill="#fff" stroke="#cbd5e1"/>
+  <path class="dep" d="M250 200 325 145"/><path class="dep" d="M475 145 550 200"/>
+  <path class="dep" d="M250 250 550 250"/>
+  <g><path class="tab" d="M90 125h95v32H90z"/><rect class="box" x="90" y="157" width="160" height="135"/>
+    <text class="t" x="170" y="225" text-anchor="middle">Orders</text></g>
+  <g><path class="tab" d="M325 70h105v32H325z"/><rect class="box" x="325" y="102" width="150" height="135"/>
+    <text class="t" x="400" y="170" text-anchor="middle">Payments</text></g>
+  <g><path class="tab" d="M550 125h105v32H550z"/><rect class="box" x="550" y="157" width="160" height="135"/>
+    <text class="t" x="630" y="225" text-anchor="middle">Inventory</text></g>
+</svg>

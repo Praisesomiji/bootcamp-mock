@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+  <title>Illustrative timing diagram</title>
+  <desc>Two participant state lines change over a shared time axis.</desc>
+  <defs>
+    <style>
+      .axis{stroke:#64748b;stroke-width:2}.signal{fill:none;stroke:#2563eb;stroke-width:4}
+      .t{font:18px system-ui,sans-serif;fill:#172033}.grid{stroke:#cbd5e1;stroke-width:1;stroke-dasharray:4 5}
+    </style>
+  </defs>
+  <path class="axis" d="M155 80v275h565M155 180h565M155 280h565"/>
+  <path class="grid" d="M260 80v275m110-275v275m110-275v275m110-275v275m110-275v275"/>
+  <text class="t" x="55" y="137">Client</text><text class="t" x="55" y="237">Service</text>
+  <text class="t" x="425" y="405" text-anchor="middle">Time</text>
+  <path class="signal" d="M155 150h80v-38h105v38h115v-38h150v38h115"/>
+  <path class="signal" d="M155 250h145v-38h115v38h160v-38h105v38h110"/>
+</svg>

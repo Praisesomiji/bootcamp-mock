@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+  <title>Illustrative communication diagram</title>
+  <desc>Browser, server, and database objects are connected, with numbered messages showing exchanges.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 10 4 0 8" fill="none" stroke="#334155" stroke-width="1.5"/></marker>
+    <style>
+      .obj{fill:#eff6ff;stroke:#2563eb;stroke-width:2}.t{font:18px system-ui,sans-serif;fill:#172033}
+      .msg{fill:none;stroke:#334155;stroke-width:2;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <path class="msg" d="M250 145 520 145"/><path class="msg" d="M520 175 250 175"/>
+  <path class="msg" d="M570 195 405 300"/><path class="msg" d="M400 300 560 200"/>
+  <path class="msg" d="M245 205 360 295"/>
+  <rect class="obj" x="85" y="120" width="165" height="95" rx="10"/>
+  <rect class="obj" x="520" y="120" width="165" height="95" rx="10"/>
+  <rect class="obj" x="320" y="295" width="165" height="95" rx="10"/>
+  <text class="t" x="167" y="174" text-anchor="middle">Browser</text><text class="t" x="602" y="174" text-anchor="middle">Server</text><text class="t" x="402" y="349" text-anchor="middle">Database</text>
+  <text class="t" x="385" y="130" text-anchor="middle">1: login()</text><text class="t" x="385" y="198" text-anchor="middle">2: response()</text>
+  <text class="t" x="500" y="255" text-anchor="middle">3: query()</text><text class="t" x="300" y="263" text-anchor="middle">4: result()</text>
+</svg>

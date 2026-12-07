@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+  <title>Illustrative profile diagram</title>
+  <desc>A profile package groups several named profile elements and their relationships.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 10 4 0 8" fill="none" stroke="#475569" stroke-width="1.5"/></marker>
+    <style>
+      .pkg{fill:#f8fafc;stroke:#334155;stroke-width:2}.item{fill:#ede9fe;stroke:#6d28d9;stroke-width:2}
+      .t{font:18px system-ui,sans-serif;fill:#172033}.s{font:14px system-ui,sans-serif;fill:#475569}
+      .rel{fill:none;stroke:#475569;stroke-width:2;stroke-dasharray:7 5;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="pkg" x="65" y="75" width="670" height="300" rx="12"/>
+  <path class="pkg" d="M65 75h205v45H65z"/>
+  <text class="t" x="167" y="105" text-anchor="middle">«profile»</text>
+  <path class="rel" d="M250 220H325"/><path class="rel" d="M475 220H550"/>
+  <rect class="item" x="105" y="175" width="145" height="95" rx="8"/>
+  <rect class="item" x="325" y="175" width="150" height="95" rx="8"/>
+  <rect class="item" x="550" y="175" width="145" height="95" rx="8"/>
+  <text class="t" x="177" y="218" text-anchor="middle">Profile type A</text>
+  <text class="t" x="400" y="218" text-anchor="middle">Profile type B</text>
+  <text class="t" x="622" y="218" text-anchor="middle">Profile type C</text>
+  <text class="s" x="400" y="320" text-anchor="middle">Grouped profile definitions</text>
+</svg>

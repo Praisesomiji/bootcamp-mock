@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+  <title>Illustrative interaction diagram family</title>
+  <desc>Four small views show participants exchanging messages, connected by an overview of interactive behaviour.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 10 4 0 8" fill="none" stroke="#475569" stroke-width="1.5"/></marker>
+    <style>
+      .frame{fill:#f8fafc;stroke:#334155;stroke-width:2}.node{fill:#dbeafe;stroke:#2563eb;stroke-width:1.5}
+      .t{font:16px system-ui,sans-serif;fill:#172033}.line{fill:none;stroke:#475569;stroke-width:2;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="frame" x="35" y="45" width="330" height="145" rx="10"/><rect class="frame" x="435" y="45" width="330" height="145" rx="10"/>
+  <rect class="frame" x="35" y="250" width="330" height="145" rx="10"/><rect class="frame" x="435" y="250" width="330" height="145" rx="10"/>
+  <text class="t" x="200" y="75" text-anchor="middle">Participants exchange messages</text>
+  <rect class="node" x="75" y="105" width="95" height="45" rx="6"/><rect class="node" x="230" y="105" width="95" height="45" rx="6"/>
+  <path class="line" d="M170 125h58"/>
+  <text class="t" x="600" y="75" text-anchor="middle">Ordered interaction</text>
+  <path d="M500 105v62m90-62v62m90-62v62" stroke="#64748b" stroke-width="2"/>
+  <path class="line" d="M500 120h80m10 22h80"/>
+  <text class="t" x="200" y="280" text-anchor="middle">Flow between interaction views</text>
+  <rect class="node" x="75" y="315" width="85" height="45" rx="6"/><rect class="node" x="230" y="315" width="85" height="45" rx="6"/>
+  <path class="line" d="M160 337h65"/>
+  <text class="t" x="600" y="280" text-anchor="middle">Interactions across time</text>
+  <path d="M485 355h230M500 345v-30h55v30h55v-25h55v25h45" fill="none" stroke="#2563eb" stroke-width="3"/>
+</svg>

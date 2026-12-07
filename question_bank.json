@@ -9296,6 +9296,258 @@
   "outside_source": false
  },
  {
+  "id": "SDLC-228",
+  "subject": "Software Development Lifecycle & Testing",
+  "topic": "UML",
+  "question": "Which UML diagram is represented?",
+  "image": "assets/uml/class.png",
+  "image_alt": "Boxes for classes with attributes, operations, and relationships between them.",
+  "options": {
+   "A": "Class diagram",
+   "B": "Object diagram",
+   "C": "Component diagram",
+   "D": "Composite Structure diagram"
+  },
+  "answer": "A",
+  "source_file": "5. Software Lifecycle and Testing Training.pptx",
+  "source_ref": "Slides 26–27",
+  "outside_source": false
+ },
+ {
+  "id": "SDLC-229",
+  "subject": "Software Development Lifecycle & Testing",
+  "topic": "UML",
+  "question": "Which UML diagram is represented?",
+  "image": "assets/uml/object.png",
+  "image_alt": "Concrete product, user, order, and account instances with values and links.",
+  "options": {
+   "A": "Class diagram",
+   "B": "Object diagram",
+   "C": "Component diagram",
+   "D": "Package diagram"
+  },
+  "answer": "B",
+  "source_file": "5. Software Lifecycle and Testing Training.pptx",
+  "source_ref": "Slide 28",
+  "outside_source": false
+ },
+ {
+  "id": "SDLC-230",
+  "subject": "Software Development Lifecycle & Testing",
+  "topic": "UML",
+  "question": "Which UML diagram is represented?",
+  "image": "assets/uml/component.png",
+  "image_alt": "Software components connected through interfaces and ports.",
+  "options": {
+   "A": "Composite Structure diagram",
+   "B": "Deployment diagram",
+   "C": "Component diagram",
+   "D": "Class diagram"
+  },
+  "answer": "C",
+  "source_file": "5. Software Lifecycle and Testing Training.pptx",
+  "source_ref": "Slide 29",
+  "outside_source": false
+ },
+ {
+  "id": "SDLC-231",
+  "subject": "Software Development Lifecycle & Testing",
+  "topic": "UML",
+  "question": "Which UML diagram is represented?",
+  "image": "assets/uml/composite-structure.png",
+  "image_alt": "An enclosing order structure with connected internal parts.",
+  "options": {
+   "A": "Class diagram",
+   "B": "Object diagram",
+   "C": "Component diagram",
+   "D": "Composite Structure diagram"
+  },
+  "answer": "D",
+  "source_file": "5. Software Lifecycle and Testing Training.pptx",
+  "source_ref": "Slide 30",
+  "outside_source": false
+ },
+ {
+  "id": "SDLC-232",
+  "subject": "Software Development Lifecycle & Testing",
+  "topic": "UML",
+  "question": "Which UML diagram is represented? (Illustrative image; not shown in the source deck.)",
+  "image": "assets/uml/deployment.svg",
+  "image_alt": "Browser, application, and database nodes connected as a deployed system.",
+  "options": {
+   "A": "Deployment diagram",
+   "B": "Package diagram",
+   "C": "Profile diagram",
+   "D": "Component diagram"
+  },
+  "answer": "A",
+  "source_file": "5. Software Lifecycle and Testing Training.pptx",
+  "source_ref": "Slides 26, 32–34",
+  "outside_source": false
+ },
+ {
+  "id": "SDLC-233",
+  "subject": "Software Development Lifecycle & Testing",
+  "topic": "UML",
+  "question": "Which UML diagram is represented? (Illustrative image; not shown in the source deck.)",
+  "image": "assets/uml/package.svg",
+  "image_alt": "Three software packages connected by dashed dependency arrows.",
+  "options": {
+   "A": "Class diagram",
+   "B": "Package diagram",
+   "C": "Deployment diagram",
+   "D": "Profile diagram"
+  },
+  "answer": "B",
+  "source_file": "5. Software Lifecycle and Testing Training.pptx",
+  "source_ref": "Slides 26, 32–34",
+  "outside_source": false
+ },
+ {
+  "id": "SDLC-234",
+  "subject": "Software Development Lifecycle & Testing",
+  "topic": "UML",
+  "question": "Which UML diagram is represented? (Illustrative image; not shown in the source deck.)",
+  "image": "assets/uml/profile.svg",
+  "image_alt": "A profile package groups profile elements and their relationships.",
+  "options": {
+   "A": "Deployment diagram",
+   "B": "Composite Structure diagram",
+   "C": "Profile diagram",
+   "D": "Component diagram"
+  },
+  "answer": "C",
+  "source_file": "5. Software Lifecycle and Testing Training.pptx",
+  "source_ref": "Slide 26",
+  "outside_source": false
+ },
+ {
+  "id": "SDLC-235",
+  "subject": "Software Development Lifecycle & Testing",
+  "topic": "UML",
+  "question": "Which UML diagram is represented? (Illustrative image; not shown in the source deck.)",
+  "image": "assets/uml/use-case.svg",
+  "image_alt": "Member and librarian actors connect to online-library actions inside a system boundary.",
+  "options": {
+   "A": "Activity diagram",
+   "B": "Sequence diagram",
+   "C": "Package diagram",
+   "D": "Use Case diagram"
+  },
+  "answer": "D",
+  "source_file": "5. Software Lifecycle and Testing Training.pptx",
+  "source_ref": "Slides 31, 33–34",
+  "outside_source": false
+ },
+ {
+  "id": "SDLC-236",
+  "subject": "Software Development Lifecycle & Testing",
+  "topic": "UML",
+  "question": "Which UML diagram is represented? (Illustrative image; not shown in the source deck.)",
+  "image": "assets/uml/activity.svg",
+  "image_alt": "Borrow-a-book workflow with a decision and yes/no branches.",
+  "options": {
+   "A": "Use Case diagram",
+   "B": "Class diagram",
+   "C": "Activity diagram",
+   "D": "Timing diagram"
+  },
+  "answer": "C",
+  "source_file": "5. Software Lifecycle and Testing Training.pptx",
+  "source_ref": "Slides 31, 33–34",
+  "outside_source": false
+ },
+ {
+  "id": "SDLC-237",
+  "subject": "Software Development Lifecycle & Testing",
+  "topic": "UML",
+  "question": "Which UML diagram family is represented? (Illustrative image; not shown in the source deck.)",
+  "image": "assets/uml/interaction.svg",
+  "image_alt": "Four views of participants exchanging messages, ordered interactions, and interaction flow.",
+  "options": {
+   "A": "Sequence diagram",
+   "B": "Interaction diagram",
+   "C": "Activity diagram",
+   "D": "Class diagram"
+  },
+  "answer": "B",
+  "source_file": "5. Software Lifecycle and Testing Training.pptx",
+  "source_ref": "Slide 31",
+  "outside_source": false
+ },
+ {
+  "id": "SDLC-238",
+  "subject": "Software Development Lifecycle & Testing",
+  "topic": "UML",
+  "question": "Which UML diagram is represented? (Illustrative image; not shown in the source deck.)",
+  "image": "assets/uml/sequence.svg",
+  "image_alt": "Browser, server, and database lifelines exchange login messages in order.",
+  "options": {
+   "A": "Communication diagram",
+   "B": "Timing diagram",
+   "C": "Sequence diagram",
+   "D": "Interaction diagram"
+  },
+  "answer": "C",
+  "source_file": "5. Software Lifecycle and Testing Training.pptx",
+  "source_ref": "Slides 31–32, 34",
+  "outside_source": false
+ },
+ {
+  "id": "SDLC-239",
+  "subject": "Software Development Lifecycle & Testing",
+  "topic": "UML",
+  "question": "Which UML diagram is represented? (Illustrative image; not shown in the source deck.)",
+  "image": "assets/uml/communication.svg",
+  "image_alt": "Browser, server, and database objects exchange numbered messages over links.",
+  "options": {
+   "A": "Timing diagram",
+   "B": "Interaction Overview Diagram",
+   "C": "Sequence diagram",
+   "D": "Communication diagram"
+  },
+  "answer": "D",
+  "source_file": "5. Software Lifecycle and Testing Training.pptx",
+  "source_ref": "Slide 31",
+  "outside_source": false
+ },
+ {
+  "id": "SDLC-240",
+  "subject": "Software Development Lifecycle & Testing",
+  "topic": "UML",
+  "question": "Which UML diagram is represented? (Illustrative image; not shown in the source deck.)",
+  "image": "assets/uml/timing.svg",
+  "image_alt": "Participant state changes plotted against a shared time axis.",
+  "options": {
+   "A": "Timing diagram",
+   "B": "Communication diagram",
+   "C": "Activity diagram",
+   "D": "Object diagram"
+  },
+  "answer": "A",
+  "source_file": "5. Software Lifecycle and Testing Training.pptx",
+  "source_ref": "Slide 31",
+  "outside_source": false
+ },
+ {
+  "id": "SDLC-241",
+  "subject": "Software Development Lifecycle & Testing",
+  "topic": "UML",
+  "question": "Which UML diagram is represented? (Illustrative image; not shown in the source deck.)",
+  "image": "assets/uml/interaction-overview.svg",
+  "image_alt": "Control flow links interaction frames and branches at a decision point.",
+  "options": {
+   "A": "Sequence diagram",
+   "B": "Interaction Overview Diagram (intermediate overview diagram in the deck)",
+   "C": "Activity diagram",
+   "D": "Communication diagram"
+  },
+  "answer": "B",
+  "source_file": "5. Software Lifecycle and Testing Training.pptx",
+  "source_ref": "Slide 31",
+  "outside_source": false
+ },
+ {
   "id": "SDLC-102",
   "subject": "Software Development Lifecycle & Testing",
   "topic": "Architecture & Version Control",

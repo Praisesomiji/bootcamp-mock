@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+  <title>Illustrative use case diagram</title>
+  <desc>Member and librarian actors connect to book-search, borrow, return, and add-book use cases inside a system boundary.</desc>
+  <defs>
+    <style>
+      .boundary{fill:#fff;stroke:#334155;stroke-width:2}.oval{fill:#eff6ff;stroke:#2563eb;stroke-width:2}
+      .line{stroke:#475569;stroke-width:2}.t{font:18px system-ui,sans-serif;fill:#172033}.actor{stroke:#172033;stroke-width:3;fill:none}
+    </style>
+  </defs>
+  <rect class="boundary" x="235" y="42" width="520" height="350" rx="10"/>
+  <text class="t" x="495" y="72" text-anchor="middle">Online library</text>
+  <g class="actor">
+    <circle cx="115" cy="145" r="20"/><path d="M115 165v82m-36-47h72m-36 47-30 47m30-47 30 47"/>
+    <circle cx="115" cy="315" r="20"/><path d="M115 335v32m-32-14h64m-32 14-26 35m26-35 26 35"/>
+  </g>
+  <text class="t" x="115" y="105" text-anchor="middle">Member</text>
+  <text class="t" x="115" y="285" text-anchor="middle">Librarian</text>
+  <ellipse class="oval" cx="405" cy="140" rx="115" ry="33"/><text class="t" x="405" y="146" text-anchor="middle">Search book</text>
+  <ellipse class="oval" cx="625" cy="140" rx="100" ry="33"/><text class="t" x="625" y="146" text-anchor="middle">Borrow book</text>
+  <ellipse class="oval" cx="405" cy="245" rx="115" ry="33"/><text class="t" x="405" y="251" text-anchor="middle">Return book</text>
+  <ellipse class="oval" cx="625" cy="245" rx="100" ry="33"/><text class="t" x="625" y="251" text-anchor="middle">Add book</text>
+  <ellipse class="oval" cx="515" cy="335" rx="110" ry="30"/><text class="t" x="515" y="341" text-anchor="middle">Charge fine</text>
+  <path class="line" d="M150 155 290 145m-140 20 375-25m-375 35 140 70m-140 105 375-25m-375 35 410-105"/>
+  <path class="line" d="M520 260 500 305"/>
+</svg>

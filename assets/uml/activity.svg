@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+  <title>Illustrative activity diagram</title>
+  <desc>Borrow-a-book workflow with a decision, yes and no branches, and two outcomes.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 10 4 0 8" fill="none" stroke="#475569" stroke-width="1.5"/></marker>
+    <style>
+      .act{fill:#eff6ff;stroke:#2563eb;stroke-width:2}.decision{fill:#fef3c7;stroke:#b45309;stroke-width:2}
+      .t{font:17px system-ui,sans-serif;fill:#172033}.flow{fill:none;stroke:#475569;stroke-width:2;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <circle cx="400" cy="38" r="13" fill="#172033"/>
+  <path class="flow" d="M400 52v26m0 54v30m0 65v27m0 65v28m0 0v30"/>
+  <rect class="act" x="300" y="78" width="200" height="54" rx="25"/><text class="t" x="400" y="111" text-anchor="middle">Select book</text>
+  <path class="decision" d="m400 162 56 40-56 40-56-40z"/><text class="t" x="400" y="208" text-anchor="middle">Available?</text>
+  <path class="flow" d="M344 202H192v55"/><text class="t" x="255" y="190" text-anchor="middle">No</text>
+  <rect class="act" x="95" y="257" width="195" height="54" rx="25"/><text class="t" x="192" y="290" text-anchor="middle">Offer reservation</text>
+  <path class="flow" d="M456 202h150v55"/><text class="t" x="535" y="190" text-anchor="middle">Yes</text>
+  <rect class="act" x="515" y="257" width="185" height="54" rx="25"/><text class="t" x="607" y="290" text-anchor="middle">Check limit</text>
+  <path class="flow" d="M607 311v38H400v-3"/>
+  <rect class="act" x="300" y="349" width="200" height="54" rx="25"/><text class="t" x="400" y="382" text-anchor="middle">Issue book</text>
+</svg>

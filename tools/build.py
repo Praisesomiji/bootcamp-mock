@@ -8,7 +8,7 @@ Usage (from the project folder):
 
 Input: a JSON list of questions, each with
     id, subject, topic, question, options {A,B,C,D}, answer ("A".."D"),
-    source_file, source_ref, outside_source (optional)
+    source_file, source_ref, outside_source, image, image_alt (optional)
 
 Output:
     subjects/<slug>.html   one file per subject
@@ -94,6 +94,12 @@ def main():
             letters = sorted(opts)
             ans = letters.index(it["answer"])
             q = {"id": it["id"], "q": it["question"].strip(), "o": [opts[k].strip() for k in letters], "a": ans}
+            if it.get("image"):
+                image = it["image"]
+                if not isinstance(image, str) or not (ROOT / image).is_file():
+                    raise ValueError(f"image not found: {image}")
+                q["img"] = image
+                q["alt"] = it.get("image_alt", it["question"]).strip()
             src = " · ".join(x for x in (it.get("source_file", ""), it.get("source_ref", "")) if x)
             if src:
                 q["s"] = src
@@ -148,6 +154,7 @@ def main():
         files = ["./", "index.html", "manifest.webmanifest"]
         files += sorted(f"icons/{p.name}" for p in (ROOT / "icons").glob("*.png")) if (ROOT / "icons").exists() else []
         files += [r["file"] for r in registry]
+        files += sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / "assets" / "uml").rglob("*") if p.is_file()) if (ROOT / "assets" / "uml").exists() else []
         h = hashlib.sha256()
         for f in files:
             if f != "./":

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+  <title>Illustrative deployment diagram</title>
+  <desc>Three device nodes for a browser, application, and database connected in a system deployment.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 10 4 0 8" fill="none" stroke="#334155" stroke-width="1.5"/></marker>
+    <style>
+      .node{fill:#f8fafc;stroke:#334155;stroke-width:2}.inner{fill:#dbeafe;stroke:#2563eb;stroke-width:1.5}
+      .t{font:18px system-ui,sans-serif;fill:#172033}.small{font:14px system-ui,sans-serif;fill:#475569}
+      .link{fill:none;stroke:#334155;stroke-width:2;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect x="28" y="28" width="744" height="384" rx="14" fill="#fff" stroke="#cbd5e1"/>
+  <path class="link" d="M245 220H340"/><path class="link" d="M485 220H580"/>
+  <g>
+    <path class="node" d="M90 145h155v150H90z M105 130h125v15H105z"/>
+    <text class="t" x="167" y="183" text-anchor="middle">Browser device</text>
+    <rect class="inner" x="118" y="205" width="100" height="52" rx="6"/>
+    <text class="small" x="168" y="237" text-anchor="middle">Client</text>
+  </g>
+  <g>
+    <path class="node" d="M340 145h145v150H340z M355 130h115v15H355z"/>
+    <text class="t" x="412" y="183" text-anchor="middle">Application</text>
+    <rect class="inner" x="362" y="205" width="100" height="52" rx="6"/>
+    <text class="small" x="412" y="237" text-anchor="middle">Service</text>
+  </g>
+  <g>
+    <path class="node" d="M580 145h145v150H580z M595 130h115v15H595z"/>
+    <text class="t" x="652" y="183" text-anchor="middle">Database</text>
+    <rect class="inner" x="602" y="205" width="100" height="52" rx="6"/>
+    <text class="small" x="652" y="237" text-anchor="middle">Data store</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+  <title>Illustrative sequence diagram</title>
+  <desc>Browser, server, and database lifelines exchange login messages in a top-to-bottom order.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 10 4 0 8" fill="none" stroke="#475569" stroke-width="1.5"/></marker>
+    <style>
+      .head{fill:#eff6ff;stroke:#2563eb;stroke-width:2}.t{font:18px system-ui,sans-serif;fill:#172033}
+      .life{stroke:#94a3b8;stroke-width:2;stroke-dasharray:7 6}.msg{stroke:#334155;stroke-width:2;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="head" x="75" y="45" width="150" height="55" rx="8"/><rect class="head" x="325" y="45" width="150" height="55" rx="8"/><rect class="head" x="575" y="45" width="150" height="55" rx="8"/>
+  <text class="t" x="150" y="80" text-anchor="middle">Browser</text><text class="t" x="400" y="80" text-anchor="middle">Server</text><text class="t" x="650" y="80" text-anchor="middle">Database</text>
+  <path class="life" d="M150 100v300m250-300v300m250-300v300"/>
+  <path class="msg" d="M150 150h240"/><text class="t" x="270" y="140" text-anchor="middle">1. Login</text>
+  <path class="msg" d="M400 220h240"/><text class="t" x="520" y="210" text-anchor="middle">2. Validate</text>
+  <path class="msg" d="M640 285H410"/><text class="t" x="525" y="275" text-anchor="middle">3. Result</text>
+  <path class="msg" d="M400 350H160"/><text class="t" x="280" y="340" text-anchor="middle">4. Response</text>
+</svg>

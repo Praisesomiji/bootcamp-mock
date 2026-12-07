@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img">
+  <title>Illustrative interaction overview diagram</title>
+  <desc>Control flow links two interaction frames and branches at a decision point.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 10 4 0 8" fill="none" stroke="#475569" stroke-width="1.5"/></marker>
+    <style>
+      .frame{fill:#eff6ff;stroke:#2563eb;stroke-width:2}.t{font:18px system-ui,sans-serif;fill:#172033}
+      .flow{fill:none;stroke:#475569;stroke-width:2;marker-end:url(#arrow)}.decision{fill:#fef3c7;stroke:#b45309;stroke-width:2}
+    </style>
+  </defs>
+  <circle cx="115" cy="220" r="14" fill="#172033"/>
+  <path class="flow" d="M129 220h73m155 0h66m84 0h67m155 0h38"/>
+  <rect class="frame" x="202" y="180" width="155" height="80" rx="8"/><text class="t" x="280" y="213" text-anchor="middle">Interaction A</text><text class="t" x="280" y="239" text-anchor="middle">ref</text>
+  <path class="decision" d="m465 178 42 42-42 42-42-42z"/><text class="t" x="465" y="226" text-anchor="middle">?</text>
+  <rect class="frame" x="574" y="112" width="155" height="80" rx="8"/><text class="t" x="651" y="145" text-anchor="middle">Interaction B</text><text class="t" x="651" y="171" text-anchor="middle">ref</text>
+  <rect class="frame" x="574" y="248" width="155" height="80" rx="8"/><text class="t" x="651" y="281" text-anchor="middle">Interaction C</text><text class="t" x="651" y="307" text-anchor="middle">ref</text>
+  <path class="flow" d="M465 178V152h109m-109 110v66h109"/>
+  <text class="t" x="390" y="205" text-anchor="middle">Flow</text>
+</svg>
