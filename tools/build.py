@@ -37,10 +37,19 @@ SLUGS = {
     "NDPR": "data-protection-ndpr-ndpa",
     "PE": "personal-effectiveness",
     "RISK": "risk-analysis-lab",
+    "SQL": "sql-fundamentals",
+    "NET": "networking-fundamentals",
+    "PY": "python-basics-and-problem-solving",
+    "CLOUD": "cloud-computing",
 }
 
 # Course order. Only these ID prefixes become exam subjects on the home screen (in this order).
-ORDER = ["BTL", "PM", "SDLC", "PE", "COMM", "EI", "TGRC"]
+ORDER = ["BTL", "PM", "SDLC", "PE", "COMM", "EI", "TGRC", "SQL", "NET", "PY", "CLOUD"]
+# Course tags shown in the home-screen filter.
+WEEKS = {
+    "BTL": 1, "PM": 1, "SDLC": 1, "PE": 1, "COMM": 1, "EI": 1, "TGRC": 1,
+    "SQL": 2, "NET": 2, "PY": 2, "CLOUD": 2,
+}
 # Supporting documents that belong inside a core subject: prefix -> (parent prefix, label for its topics).
 # Random mocks draw evenly from the core deck and from each merged document, so a big supporting document cannot dominate.
 MERGE = {"RISK": ("TGRC", "Risk Analysis"), "NDPR": ("TGRC", "Data Protection"), "ISO": ("TGRC", "ISO 27001")}
@@ -94,6 +103,8 @@ def main():
             letters = sorted(opts)
             ans = letters.index(it["answer"])
             q = {"id": it["id"], "q": it["question"].strip(), "o": [opts[k].strip() for k in letters], "a": ans}
+            if it.get("high_yield") is True:
+                q["hy"] = True
             if it.get("image"):
                 image = it["image"]
                 if not isinstance(image, str) or not (ROOT / image).is_file():
@@ -129,7 +140,7 @@ def main():
         (ROOT / "subjects" / f"{slug}.html").write_text(
             PAGE.format(title=html.escape(name), nq=nq, nt=len(topics), data=data), encoding="utf-8")
         keep.add(f"{slug}.html")
-        registry.append({"id": slug, "name": name, "file": f"subjects/{slug}.html", "topics": len(topics), "questions": nq})
+        registry.append({"id": slug, "name": name, "file": f"subjects/{slug}.html", "topics": len(topics), "questions": nq, "week": WEEKS.get(prefix)})
         print(f"{slug + '.html':45} {nq:4} questions  {len(topics):3} topics")
     for old in (ROOT / "subjects").glob("*.html"):      # remove files for subjects that are no longer built
         if old.name not in keep:

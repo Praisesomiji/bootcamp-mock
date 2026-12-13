@@ -52,7 +52,7 @@ After the first visit the whole app is stored on the device, so it also works wi
 
 ## 5. Adding or changing questions
 
-1. Edit or replace `question_bank.json`. Each question needs `id`, `subject`, `topic`, `question`, `options` (A to D), `answer` and optionally `source_file`, `source_ref`, `outside_source`, `image` and `image_alt`. Image paths are relative to the repository root; add the image files under `assets/` and include the note in the question if an illustration is not from its cited source.
+1. Edit or replace `question_bank.json`. Each question needs `id`, `subject`, `topic`, `question`, `options` (A to D), `answer` and optionally `source_file`, `source_ref`, `outside_source`, `image`, `image_alt` and `high_yield`. Set `high_yield` to `true` only for questions explicitly emphasized as quiz, knowledge-check, review, checkpoint, capstone or checklist material in the source; it is not a prediction of exam content. Learners can also mark questions for their own high-yield practice, saved only in that browser. Image paths are relative to the repository root; add the image files under `assets/` and include the note in the question if an illustration is not from its cited source.
 2. Install Python 3 if you don't have it, open a terminal in the project folder and run:
    `python3 tools/build.py`
 3. Upload the changed files to GitHub (**Add file → Upload files**, overwrite when asked). At minimum: `index.html`, `sw.js`, `question_bank.json` and the `subjects` folder; include any new image assets under `assets/`.
@@ -64,7 +64,7 @@ Which source documents become exam subjects is set at the top of `tools/build.py
 - `MERGE`: supporting documents that fold into a core subject as extra topics (Risk Analysis, Data Protection and ISO 27001 go into Technology GRC). Random mocks draw evenly from the core deck and from each merged document, so a large supporting document can't dominate.
 - `EXCLUDE`: documents that stay in the bank but are not exams (Lab Software and Tools Setup).
 
-A brand-new prefix in the bank (e.g. `NET-001`) appears automatically as its own subject after the core ones. To give it a friendly filename, add it to `SLUGS`.
+A brand-new prefix in the bank (e.g. `NET-001`) appears automatically as its own subject after the core ones. To give it a friendly filename, add it to `SLUGS`; set its course week in `WEEKS` to include it in the Week filter.
 
 ## Troubleshooting
 
