@@ -677,8 +677,10 @@ function retakeExam(rec, returnTarget){
     alert("This attempt no longer has its question details, so it cannot be retaken.");
     return;
   }
+  const missed=rec.qs.filter(q=>q.ans!==q.a);
+  if(!missed.length) return;
   setup={spq:rec.spq||Math.max(5,Math.round(rec.allotted/rec.count))||DEFAULT_SPQ};
-  const pool=rec.qs.map(q=>({id:q.id,q:q.q,o:q.o,a:q.a,topic:q.topic,subject:q.subject||rec.subject,
+  const pool=missed.map(q=>({id:q.id,q:q.q,o:q.o,a:q.a,topic:q.topic,subject:q.subject||rec.subject,
     s:q.src||"",x:q.x||0,img:q.img||"",alt:q.alt||"",hy:q.hy===true}));
   launchExam(pool,{sid:rec.sid,subject:rec.subject,subjects:rec.subjects||[rec.subject],mode:rec.mode,topic:rec.topic,returnTarget});
 }
@@ -696,6 +698,7 @@ function topicTable(qs, multiSubject){
 function showResult(rec, fromHistory, returnTarget){
   const pct=Math.round(rec.score/rec.count*100), L="ABCDEFGH";
   const answered = rec.answered ?? (rec.qs?rec.qs.filter(q=>q.ans!==null).length:0);
+  const missedCount=rec.qs?rec.qs.filter(q=>q.ans!==q.a).length:0;
   app.innerHTML = `
   <div class="printonly"><h2>Tech Bootcamp Mock CBT — Result Slip</h2></div>
   <div class="card">
@@ -714,7 +717,7 @@ function showResult(rec, fromHistory, returnTarget){
       <div>Your answer: ${q.ans===null?"<i>not answered</i>":`${L[q.ans]}. ${esc(q.o[q.ans])}`}</div>
       ${q.ans===q.a?"":`<div>Correct answer: <b>${L[q.a]}. ${esc(q.o[q.a])}</b></div>`}
       ${q.src?`<div class="muted">Source: ${esc(q.src)}</div>`:""}</div>`}).join("")}
-    <div class="actions noprint"><button class="primary" onclick="retakeExam(window.currentResult,window.currentReturnTarget)">↻ Retake this test</button></div>
+    ${missedCount?`<div class="actions noprint"><button class="primary" onclick="retakeExam(window.currentResult,window.currentReturnTarget)">↻ Retake ${missedCount} missed question${missedCount===1?"":"s"}</button></div>`:""}
   </div>` : `<div class="card muted">Question-by-question review is no longer stored for this attempt (browser storage was full, so older details were removed).</div>`}`;
   window.currentResult=rec;
   window.currentReturnTarget=returnTarget||null;
