@@ -215,7 +215,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">"
 const questionImage = q => q.img ? `<img class="qimage" src="${esc(q.img)}" alt="${esc(q.alt||"Diagram for this question")}">` : "";
 const shuffle = a => { a = a.slice(); for (let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]} return a; };
 const fmt = s => { s=Math.max(0,Math.round(s)); const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60; return (h?h+":":"")+String(m).padStart(h?2:1,"0")+":"+String(x).padStart(2,"0"); };
-const HKEY="cbt_history_v1", NKEY="cbt_candidate_name", THEME_KEY="cbt_theme", PRIORITY_KEY="cbt_high_yield_v1";
+const HKEY="cbt_history_v1", NKEY="cbt_candidate_name", THEME_KEY="cbt_theme", PRIORITY_KEY="cbt_high_yield_v1", VIEW_KEY="cbt_view_v1";
 function getTheme(){
   try { const theme=localStorage.getItem(THEME_KEY); return theme==="light"||theme==="dark"?theme:"system"; }
   catch(e){ return "system"; }
@@ -227,6 +227,20 @@ function setTheme(theme){
   const select=$("#themeSelect"); if(select) select.value=theme;
   try { localStorage.setItem(THEME_KEY,theme); }
   catch(e){ if(select) select.title="Theme applies for this visit; browser storage is unavailable."; }
+}
+function saveView(view){
+  try { sessionStorage.setItem(VIEW_KEY,JSON.stringify(view)); }
+  catch(e){ console.error("Could not save the current CBT page for reload.",e); }
+}
+function getSavedView(){
+  try { const raw=sessionStorage.getItem(VIEW_KEY); return raw?JSON.parse(raw):null; }
+  catch(e){ console.error("Could not restore the saved CBT page.",e); return null; }
+}
+function compactReturnTarget(target){
+  if(!target) return null;
+  return target.kind==="subject"
+    ? {kind:"subject",metaId:target.meta.id,restore:target.restore}
+    : {kind:"multi",restore:target.restore};
 }
 const getHist = () => { try { return JSON.parse(localStorage.getItem(HKEY)||"[]"); } catch(e){ return []; } };
 function setHist(h){
@@ -313,6 +327,7 @@ function showHome(){
    ${courses.map(s=>`<button class="subj" data-id="${esc(s.id)}" onclick="openSubject('${esc(s.id)}')">
        <b>${esc(s.name)}</b><span class="muted">${s.topics} topics · ${s.questions} questions</span><span class="tag">Week ${s.week||"Unassigned"}</span></button>`).join("")}
    </div>`;
+  saveView({type:"home",week:courseWeekFilter});
 }
 function setCourseWeek(week){
   if(!["all","1","2"].includes(week)) return;
@@ -320,6 +335,8 @@ function setCourseWeek(week){
 }
 async function openSubject(id){
   const meta = SUBJECTS.find(s=>s.id===id), msg = $("#homeMsg"), btns = [...document.querySelectorAll(".subj")];
+  if(!meta) return;
+  saveView({type:"subjectSetup",id,restore:{mode:"random",selectedTopics:[0],selection:"all",count:DEFAULT_COUNT,spq:DEFAULT_SPQ}});
   msg.textContent = ""; btns.forEach(b=>b.disabled=true);
   const me = btns.find(b=>b.dataset.id===id); const sp = me && me.querySelector("span"); if (sp) sp.textContent = "Loading…";
   try { showSetup(meta, await loadSubject(meta)); }
@@ -432,10 +449,13 @@ function refreshSetup(){
   $("#summary").textContent = setup.mode==="topics"&&!setup.selectedTopics.size?"Select at least one topic.":
     ok ? `${n} question${n>1?"s":""} × ${spq}s = ${fmt(n*spq)} total` : "Enter a valid number of questions and 5 to 600 seconds per question.";
   $("#go").disabled = !ok;
+  saveView({type:"subjectSetup",id:setup.meta.id,restore:{mode:setup.mode,topic:setup.topic,
+    selectedTopics:[...setup.selectedTopics],selection:setup.selection,count:setup.count,spq:setup.spq}});
 }
 
 /* ---------- combined topic setup ---------- */
 async function openMultiSetup(preselect, restore){
+  saveView({type:"multiSetup",state:restore||{selected:preselect||{},selection:"random",count:DEFAULT_COUNT,spq:DEFAULT_SPQ}});
   app.innerHTML='<div class="card"><h2>Topic-focused test</h2><p class="muted">Loading course topics…</p></div>';
   try{
     multiSubjects=await Promise.all(SUBJECTS.map(async meta=>({meta,S:await loadSubject(meta)})));
@@ -515,6 +535,8 @@ function refreshMultiSetup(){
   const valid=available>0&&count>0&&spq>=5&&spq<=600;
   $("#multiSummary").textContent=available?`${count} question${count===1?"":"s"} × ${spq||0}s = ${fmt(count*(spq||0))} total`:"Select at least one topic.";
   $("#multiGo").disabled=!valid;
+  const selected=Object.fromEntries(multiSubjects.map(({meta,S})=>[meta.id,[...(multiSelection.get(meta.id)||[])].map(i=>S.topics[i].name)]));
+  saveView({type:"multiSetup",state:{selected,selection:setup.selection,count:setup.count,spq:setup.spq}});
 }
 
 /* ---------- exam ---------- */
@@ -564,7 +586,7 @@ function launchExam(pool,config){
   const total = qs.length*setup.spq;
   ex = {sid:config.sid, subject:config.subject, subjects:config.subjects, mode:config.mode, topic:config.topic, returnTarget:config.returnTarget,
         qs, idx:0, total, spq:setup.spq, start:Date.now(), end:Date.now()+total*1000};
-  window.onbeforeunload = () => "Exam in progress";
+  window.onbeforeunload = null;
   renderExam(); stopTimer(); timer=setInterval(tick,250); window.scrollTo(0,0);
 }
 function stopTimer(){ if(timer){clearInterval(timer);timer=null;} }
@@ -600,6 +622,7 @@ function renderExam(){
     <p class="muted">Filled = answered · purple outline = flagged</p>
     <div class="actions"><span></span><button class="primary" onclick="confirmSubmit()">Submit exam</button></div>
   </div>`;
+  saveView({type:"exam",exam:{...ex,returnTarget:compactReturnTarget(ex.returnTarget)}});
 }
 const pick=i=>{ex.qs[ex.idx].ans=i;renderExam();};
 const clearAns=()=>{ex.qs[ex.idx].ans=null;renderExam();};
@@ -630,7 +653,7 @@ function submitExam(auto){
   const returnTarget=ex.returnTarget;
   const rec={id:Date.now(), date:new Date().toISOString(), name:getName()||"Candidate", sid:ex.sid, subject:ex.subject,
     subjects:ex.subjects, mode:ex.mode, topic:ex.topic,
-    count:ex.qs.length, score, answered, wrong:answered-score, allotted:ex.total, used:Math.round(used), auto,
+    count:ex.qs.length, score, answered, wrong:answered-score, allotted:ex.total, spq:ex.spq, used:Math.round(used), auto,
     qs:ex.qs.map(({id,q,topic,subject,o,a,ans,src,x,img,alt,hy})=>({id,q,topic,subject,o,a,ans,src,x,img,alt,hy}))};
   const h=getHist(); h.unshift(rec);
   if (!setHist(h)) alert("This attempt could not be saved to history (browser storage is full or blocked).");
@@ -648,6 +671,16 @@ function returnToSetup(target){
   if(!target) return;
   if(target.kind==="subject") return showSetup(target.meta,target.S,target.restore);
   return openMultiSetup(null,target.restore);
+}
+function retakeExam(rec, returnTarget){
+  if(!rec.qs||!rec.qs.length){
+    alert("This attempt no longer has its question details, so it cannot be retaken.");
+    return;
+  }
+  setup={spq:rec.spq||Math.max(5,Math.round(rec.allotted/rec.count))||DEFAULT_SPQ};
+  const pool=rec.qs.map(q=>({id:q.id,q:q.q,o:q.o,a:q.a,topic:q.topic,subject:q.subject||rec.subject,
+    s:q.src||"",x:q.x||0,img:q.img||"",alt:q.alt||"",hy:q.hy===true}));
+  launchExam(pool,{sid:rec.sid,subject:rec.subject,subjects:rec.subjects||[rec.subject],mode:rec.mode,topic:rec.topic,returnTarget});
 }
 function topicTable(qs, multiSubject){
   const m = new Map(); qs.forEach(q=>{
@@ -681,8 +714,11 @@ function showResult(rec, fromHistory, returnTarget){
       <div>Your answer: ${q.ans===null?"<i>not answered</i>":`${L[q.ans]}. ${esc(q.o[q.ans])}`}</div>
       ${q.ans===q.a?"":`<div>Correct answer: <b>${L[q.a]}. ${esc(q.o[q.a])}</b></div>`}
       ${q.src?`<div class="muted">Source: ${esc(q.src)}</div>`:""}</div>`}).join("")}
+    <div class="actions noprint"><button class="primary" onclick="retakeExam(window.currentResult,window.currentReturnTarget)">↻ Retake this test</button></div>
   </div>` : `<div class="card muted">Question-by-question review is no longer stored for this attempt (browser storage was full, so older details were removed).</div>`}`;
+  window.currentResult=rec;
   window.currentReturnTarget=returnTarget||null;
+  saveView({type:"result",rec,fromHistory:!!fromHistory,returnTarget:compactReturnTarget(returnTarget)});
   window.scrollTo(0,0);
 }
 
@@ -725,6 +761,7 @@ function showHistory(){
       <span><button onclick="window.print()" ${h.length?"":"disabled"}>🖨 Print history</button>
       <button class="danger" onclick="clearHist()" ${all.length?"":"disabled"}>Clear all</button></span></div>
   </div>`;
+  saveView({type:"history",filter:histFilter});
 }
 const viewRec=id=>showResult(getHist().find(r=>r.id===id), true);
 function practiceWeakTopics(){
@@ -738,8 +775,54 @@ function practiceWeakTopics(){
 const delRec=id=>{ if(confirm("Delete this attempt?")){ setHist(getHist().filter(r=>r.id!==id)); showHistory(); } };
 const clearHist=()=>{ if(confirm("Delete ALL history on this device?")){ setHist([]); histFilter=""; showHistory(); } };
 
+async function expandReturnTarget(target){
+  if(!target) return null;
+  if(target.kind==="subject"){
+    const meta=SUBJECTS.find(s=>s.id===target.metaId);
+    if(!meta) throw new Error("The subject for this saved setup is no longer available.");
+    return {kind:"subject",meta,S:await loadSubject(meta),restore:target.restore};
+  }
+  return {kind:"multi",restore:target.restore};
+}
+async function restorePage(){
+  const saved=getSavedView();
+  if(!saved) return showHome();
+  try{
+    if(saved.type==="home"){
+      courseWeekFilter=["all","1","2"].includes(saved.week)?saved.week:"all";
+      return showHome();
+    }
+    if(saved.type==="history"){
+      histFilter=saved.filter||"";
+      return showHistory();
+    }
+    if(saved.type==="subjectSetup"){
+      const meta=SUBJECTS.find(s=>s.id===saved.id);
+      if(!meta) throw new Error("The saved subject setup is no longer available.");
+      return showSetup(meta,await loadSubject(meta),saved.restore);
+    }
+    if(saved.type==="multiSetup") return await openMultiSetup(null,saved.state);
+    if(saved.type==="result"){
+      const target=await expandReturnTarget(saved.returnTarget);
+      return showResult(saved.rec,!!saved.fromHistory,target);
+    }
+    if(saved.type==="exam"){
+      const target=await expandReturnTarget(saved.exam.returnTarget);
+      ex={...saved.exam,returnTarget:target};
+      setup={spq:ex.spq};
+      window.onbeforeunload=null;
+      renderExam(); stopTimer(); timer=setInterval(tick,250); tick();
+      return;
+    }
+    showHome();
+  }catch(e){
+    console.error("Could not restore the saved CBT page.",e);
+    app.innerHTML=`<div class="card"><h2>Could not restore this page</h2><p class="err">${esc(e.message)}</p><button onclick="showHome()">Home</button></div>`;
+  }
+}
+
 setTheme(getTheme());
-showHome();
+restorePage();
 
 /* ---------- offline support (only on https:// or localhost, not file://) ---------- */
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
