@@ -50,7 +50,7 @@ Use the **Color theme** menu in the app header to choose **System**, **Light**, 
 
 After the first visit the whole app is stored on the device, so it also works with no internet. Each candidate's history stays on their own device.
 
-To focus practice, choose **Build a test from selected topics** to combine topics from one or more courses, then take all questions from that selection or a random number. A course setup also lets you select multiple topics. History highlights topics with at least three saved attempts and under 60% correct; use its button to start a test preselected with those topics. After submitting, **Back to test setup** returns to the same selection.
+To focus practice, choose **Build a test from selected topics** to combine topics from one or more courses, then take all questions from that selection or a random number. A course setup also lets you select multiple topics. History highlights topics with at least three saved attempts and below the `WEAK_TOPIC_THRESHOLD` cutoff (70% by default, configurable in `index.html`); use its button to start a test preselected with those topics. After submitting, **Back to test setup** returns to the same selection.
 
 ## 5. Adding or changing questions
 

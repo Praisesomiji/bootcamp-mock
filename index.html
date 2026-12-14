@@ -206,6 +206,7 @@ const SUBJECTS = [
 const PASS_MARK = 50;      // % shown green at or above this
 const DEFAULT_SPQ = 30;    // recommended seconds per question
 const DEFAULT_COUNT = 20;  // default size of a random mock
+const WEAK_TOPIC_THRESHOLD = 70; // % correct below which history suggests more practice
 
 /* ---------- helpers ---------- */
 const $ = s => document.querySelector(s);
@@ -695,7 +696,7 @@ function weakTopicSuggestions(){
     const key=`${subject}\u0000${topic}`, row=groups.get(key)||{subject,topic,total:0,correct:0};
     row.total++; if(q.ans!==null&&q.ans===q.a) row.correct++; groups.set(key,row);
   }));
-  return [...groups.values()].filter(r=>r.total>=3&&r.correct/r.total<0.6)
+  return [...groups.values()].filter(r=>r.total>=3&&r.correct/r.total<WEAK_TOPIC_THRESHOLD/100)
     .sort((a,b)=>a.correct/a.total-b.correct/b.total||b.total-a.total).slice(0,6);
 }
 function showHistory(){
@@ -709,7 +710,7 @@ function showHistory(){
   <div class="card">
     <h2>History</h2>
     ${weak.length?`<div class="card"><h3>Topics to revisit</h3>
-      <p class="muted">Based on saved question-level results: at least 3 attempts and under 60% correct.</p>
+      <p class="muted">Based on saved question-level results: at least 3 attempts and under ${WEAK_TOPIC_THRESHOLD}% correct.</p>
       <div class="topic-list">${weak.map(r=>`<label><span><b>${esc(r.subject)}</b> — ${esc(r.topic)}: ${r.correct}/${r.total} (${Math.round(r.correct/r.total*100)}%)</span></label>`).join("")}</div>
       <p><button class="primary" onclick="practiceWeakTopics()">Build a test from these topics</button></p></div>`:""}
     ${subs.length>1?`<div class="noprint"><label for="hf">Filter by subject</label><select id="hf" onchange="histFilter=this.value;showHistory()">
