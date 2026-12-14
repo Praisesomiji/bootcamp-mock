@@ -198,6 +198,22 @@ const SUBJECTS = [
   "topics": 15,
   "questions": 171,
   "week": 2
+ },
+ {
+  "id": "understanding-banking",
+  "name": "Understanding Banking (Nigerian Banking Enterprise)",
+  "file": "subjects/understanding-banking.html",
+  "topics": 18,
+  "questions": 388,
+  "week": 3
+ },
+ {
+  "id": "technology-in-modern-banking",
+  "name": "Technology in Modern Banking",
+  "file": "subjects/technology-in-modern-banking.html",
+  "topics": 22,
+  "questions": 197,
+  "week": 3
  }
 ];
 /*SUBJECTS:END*/
@@ -319,6 +335,7 @@ function showHome(){
        <option value="all" ${courseWeekFilter==="all"?"selected":""}>All weeks</option>
        <option value="1" ${courseWeekFilter==="1"?"selected":""}>Week 1</option>
        <option value="2" ${courseWeekFilter==="2"?"selected":""}>Week 2</option>
+       <option value="3" ${courseWeekFilter==="3"?"selected":""}>Week 3</option>
      </select>
      <p class="muted">${courses.length} of ${SUBJECTS.length} courses shown</p>
      <button class="primary" onclick="openMultiSetup()">Build a test from selected topics</button>
@@ -331,7 +348,7 @@ function showHome(){
   saveView({type:"home",week:courseWeekFilter});
 }
 function setCourseWeek(week){
-  if(!["all","1","2"].includes(week)) return;
+  if(!["all","1","2","3"].includes(week)) return;
   courseWeekFilter=week; showHome();
 }
 async function openSubject(id){
@@ -817,7 +834,7 @@ async function restorePage(){
   if(!saved) return showHome();
   try{
     if(saved.type==="home"){
-      courseWeekFilter=["all","1","2"].includes(saved.week)?saved.week:"all";
+      courseWeekFilter=["all","1","2","3"].includes(saved.week)?saved.week:"all";
       return showHome();
     }
     if(saved.type==="history"){
