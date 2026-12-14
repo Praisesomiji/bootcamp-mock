@@ -109,8 +109,11 @@ def main():
             q = {"id": it["id"], "q": it["question"].strip(), "o": [opts[k].strip() for k in letters], "a": ans}
             if it.get("high_yield") is True:
                 q["hy"] = True
-            if it.get("priority_tier") is not None:
-                q["tier"] = it["priority_tier"]
+            priority_tier = it.get("priority_tier")
+            if priority_tier is None and str(it.get("tier", "")).strip().casefold() == "high":
+                priority_tier = 1
+            if priority_tier is not None:
+                q["tier"] = priority_tier
             if it.get("image"):
                 image = it["image"]
                 if not isinstance(image, str) or not (ROOT / image).is_file():
