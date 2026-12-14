@@ -350,8 +350,9 @@ async function openSubject(id){
 function showSetup(meta, S, restore){
   if(restore&&restore.weekFilter) courseWeekFilter=restore.weekFilter;
   const questions=allQs(S), total=questions.length, saved=getPriorityIds();
-  const highYieldPool=questions.filter(q=>q.hy===true || saved.has(q.id));
+  const highYieldPool=questions.filter(q=>q.hy===true || q.tier===1 || saved.has(q.id));
   const sourceHighYieldCount=questions.filter(q=>q.hy===true).length;
+  const tierOnePriorityCount=questions.filter(q=>q.tier===1).length;
   const learnerHighYieldCount=questions.filter(q=>q.hy!==true && saved.has(q.id)).length;
   const selectedTopics=restore&&restore.mode==="topic"&&!restore.multiTopicSelection
     ? [Number.isInteger(restore.topic)?restore.topic:0]
@@ -359,7 +360,7 @@ function showSetup(meta, S, restore){
   setup = {meta, S, mode:restore&&restore.mode==="topics"?"topic":restore&&restore.mode||"random", topic:restore&&Number.isInteger(restore.topic)?restore.topic:0,
     selectedTopics:new Set(selectedTopics), selection:restore&&restore.selection||"all",
     count:Math.min(restore&&restore.count||DEFAULT_COUNT,total), spq:restore&&restore.spq||DEFAULT_SPQ, total,
-    highYieldPool, sourceHighYieldCount, learnerHighYieldCount};
+    highYieldPool, sourceHighYieldCount, tierOnePriorityCount, learnerHighYieldCount};
   app.innerHTML = `
   <div class="card">
     <h2>${esc(S.name)}</h2>
@@ -369,7 +370,7 @@ function showSetup(meta, S, restore){
       <label><input type="radio" name="mode" value="topic" onchange="setMode(this.value)"> Topic practice (choose one or more topics)</label>
       <label><input type="radio" name="mode" value="highyield" ${highYieldPool.length?"":"disabled"} onchange="setMode(this.value)"> High-yield practice (${highYieldPool.length} available)</label>
     </div>
-    <p class="muted">High-yield pool: ${sourceHighYieldCount} source-emphasized and ${learnerHighYieldCount} saved by you. Your marks stay on this device.</p>
+    <p class="muted">High-yield pool: ${tierOnePriorityCount} Tier 1 priority, ${sourceHighYieldCount} source-emphasized, and ${learnerHighYieldCount} saved by you. Your marks stay on this device.</p>
     <div id="topicBox" style="display:none">
       <div id="selectedTopics">
         <label>Choose one or more topics</label>
@@ -581,7 +582,7 @@ function startMultiExam(){
 function launchExam(pool,config){
   const qs = shuffle(pool).map(q=>{
     const opts = shuffle(q.o.map((text,i)=>({text,right:i===q.a})));
-    return {id:q.id, q:q.q, topic:q.topic, subject:q.subject||config.subject, o:opts.map(x=>x.text), a:opts.findIndex(x=>x.right), src:q.s||"", x:q.x?1:0, img:q.img||"", alt:q.alt||"", hy:q.hy===true, ans:null, flag:false};
+    return {id:q.id, q:q.q, topic:q.topic, subject:q.subject||config.subject, o:opts.map(x=>x.text), a:opts.findIndex(x=>x.right), src:q.s||"", x:q.x?1:0, img:q.img||"", alt:q.alt||"", hy:q.hy===true, tier:q.tier===1?1:null, ans:null, flag:false};
   });
   const total = qs.length*setup.spq;
   ex = {sid:config.sid, subject:config.subject, subjects:config.subjects, mode:config.mode, topic:config.topic, returnTarget:config.returnTarget,
@@ -603,6 +604,7 @@ function renderExam(){
   </div>
   <div class="card">
     <div class="qtext">${ex.idx+1}. ${esc(q.q)}</div>
+    ${q.tier===1?`<span class="tag">Tier 1 priority</span>`:""}
     ${q.hy?`<span class="tag">Source high-yield</span>`:""}
     ${learnerMarked?`<span class="tag">Your high-yield list</span>`:""}
     ${questionImage(q)}

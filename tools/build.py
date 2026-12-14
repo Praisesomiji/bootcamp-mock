@@ -8,7 +8,8 @@ Usage (from the project folder):
 
 Input: a JSON list of questions, each with
     id, subject, topic, question, options {A,B,C,D}, answer ("A".."D"),
-    source_file, source_ref, outside_source, image, image_alt (optional)
+    source_file, source_ref, outside_source, image, image_alt, high_yield,
+    priority_tier (optional)
 
 Output:
     subjects/<slug>.html   one file per subject
@@ -105,6 +106,8 @@ def main():
             q = {"id": it["id"], "q": it["question"].strip(), "o": [opts[k].strip() for k in letters], "a": ans}
             if it.get("high_yield") is True:
                 q["hy"] = True
+            if it.get("priority_tier") is not None:
+                q["tier"] = it["priority_tier"]
             if it.get("image"):
                 image = it["image"]
                 if not isinstance(image, str) or not (ROOT / image).is_file():

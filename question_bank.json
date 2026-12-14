@@ -24243,7 +24243,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 4",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-003",
@@ -24355,7 +24356,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 20",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-010",
@@ -24371,7 +24373,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 22",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-011",
@@ -25411,7 +25414,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slides 56-57",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-035",
@@ -28041,7 +28045,8 @@
   "answer": "D",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 4",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-045",
@@ -28057,7 +28062,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 4",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-046",
@@ -28169,7 +28175,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 8",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-053",
@@ -28185,7 +28192,8 @@
   "answer": "D",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 8",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-054",
@@ -28201,7 +28209,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 9",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-055",
@@ -28233,7 +28242,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 10",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-057",
@@ -28265,7 +28275,8 @@
   "answer": "D",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 11",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-059",
@@ -28281,7 +28292,8 @@
   "answer": "D",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 11",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-060",
@@ -28377,7 +28389,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slides 13-16",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-066",
@@ -28393,7 +28406,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slides 9-12",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-067",
@@ -28409,7 +28423,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 17",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-068",
@@ -28441,7 +28456,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 18",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-070",
@@ -28457,7 +28473,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 19",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-071",
@@ -28473,7 +28490,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 21",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-072",
@@ -28521,7 +28539,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 23",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-075",
@@ -28537,7 +28556,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 24",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-076",
@@ -28553,7 +28573,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 24",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-077",
@@ -28569,7 +28590,8 @@
   "answer": "D",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 24",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-078",
@@ -28585,7 +28607,8 @@
   "answer": "D",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 25",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-079",
@@ -28681,7 +28704,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 31",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-085",
@@ -28697,7 +28721,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 32",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-086",
@@ -28729,7 +28754,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 33",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-088",
@@ -28761,7 +28787,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 34",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-090",
@@ -28777,7 +28804,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 34",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-091",
@@ -28825,7 +28853,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 36",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-094",
@@ -28841,7 +28870,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 36",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-095",
@@ -29033,7 +29063,8 @@
   "answer": "D",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 40",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-107",
@@ -29049,7 +29080,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 40",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-108",
@@ -29161,7 +29193,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 41",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-115",
@@ -29177,7 +29210,8 @@
   "answer": "D",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 42",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-116",
@@ -29193,7 +29227,8 @@
   "answer": "D",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 42",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-117",
@@ -29209,7 +29244,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 42",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-118",
@@ -29225,7 +29261,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 42",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-119",
@@ -29241,7 +29278,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 42",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-120",
@@ -29257,7 +29295,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 42",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-121",
@@ -29273,7 +29312,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 42",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-122",
@@ -29321,7 +29361,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 42",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-125",
@@ -29401,7 +29442,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 46",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-130",
@@ -29417,7 +29459,8 @@
   "answer": "D",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 47",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-131",
@@ -29449,7 +29492,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 48",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-133",
@@ -29465,7 +29509,8 @@
   "answer": "D",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 48",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-134",
@@ -29545,7 +29590,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 52",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-139",
@@ -29561,7 +29607,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 52",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-140",
@@ -29593,7 +29640,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 54",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-142",
@@ -29609,7 +29657,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 54",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-143",
@@ -29673,7 +29722,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 55",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-147",
@@ -29817,7 +29867,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 58",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-156",
@@ -29833,7 +29884,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 58",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-157",
@@ -29897,7 +29949,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 59",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-161",
@@ -29913,7 +29966,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 59",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-162",
@@ -29929,7 +29983,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 59",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-163",
@@ -29945,7 +30000,8 @@
   "answer": "D",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 59",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-164",
@@ -29977,7 +30033,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 60",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-166",
@@ -30009,7 +30066,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 60",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-168",
@@ -30041,7 +30099,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 62",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-170",
@@ -30057,7 +30116,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 63",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-171",
@@ -30089,7 +30149,8 @@
   "answer": "C",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 63",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-173",
@@ -30185,7 +30246,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 65",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-179",
@@ -30201,7 +30263,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 66",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-180",
@@ -30217,7 +30280,8 @@
   "answer": "B",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 67",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-181",
@@ -30233,7 +30297,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 65",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "NET-182",
@@ -30249,7 +30314,8 @@
   "answer": "A",
   "source_file": "12. NETWORKING FUNDAMENTALS.ppt",
   "source_ref": "Slide 66",
-  "outside_source": false
+  "outside_source": false,
+  "priority_tier": 1
  },
  {
   "id": "PY-025",
