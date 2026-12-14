@@ -49,6 +49,11 @@ input,select{font:inherit;width:100%;padding:9px 10px;border-radius:8px;border:1
 .seg input{width:auto}
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
 .chips button{padding:3px 10px;font-size:13px;border-radius:99px}
+.topic-list{max-height:300px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+.topic-list label{display:flex;align-items:flex-start;gap:8px;font-weight:400;margin:6px 0}
+.topic-list input{width:auto;margin-top:5px}
+.course-select{display:flex;align-items:flex-start;gap:8px}
+.course-select input{width:auto;margin-top:5px}
 .err{color:var(--bad);font-weight:600}
 /* exam */
 .examhead{position:sticky;top:0;z-index:5;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:10px;flex-wrap:wrap}
@@ -249,6 +254,7 @@ const allQs = S => S.topics.flatMap(t => t.questions.map(q => ({...q, topic:t.na
 let ex = null, timer = null, setup = null;
 let courseWeekFilter = "all";
 const cache = {};
+let multiSelection = new Map(), multiSubjects = [];
 
 /* ---------- subject loader (each subject is its own HTML file, loaded via a hidden frame) ---------- */
 function validSubject(d){
@@ -299,6 +305,7 @@ function showHome(){
        <option value="2" ${courseWeekFilter==="2"?"selected":""}>Week 2</option>
      </select>
      <p class="muted">${courses.length} of ${SUBJECTS.length} courses shown</p>
+     <button class="primary" onclick="openMultiSetup()">Build a test from selected topics</button>
    </div>
    <p id="homeMsg" class="err" role="alert"></p>
    <div class="grid">
@@ -322,12 +329,15 @@ async function openSubject(id){
 }
 
 /* ---------- setup ---------- */
-function showSetup(meta, S){
+function showSetup(meta, S, restore){
   const questions=allQs(S), total=questions.length, saved=getPriorityIds();
   const highYieldPool=questions.filter(q=>q.hy===true || saved.has(q.id));
   const sourceHighYieldCount=questions.filter(q=>q.hy===true).length;
   const learnerHighYieldCount=questions.filter(q=>q.hy!==true && saved.has(q.id)).length;
-  setup = {meta, S, mode:"random", topic:0, count:Math.min(DEFAULT_COUNT,total), spq:DEFAULT_SPQ, total,
+  const selectedTopics=restore&&Array.isArray(restore.selectedTopics)?restore.selectedTopics:[0];
+  setup = {meta, S, mode:restore&&restore.mode||"random", topic:restore&&Number.isInteger(restore.topic)?restore.topic:0,
+    selectedTopics:new Set(selectedTopics), selection:restore&&restore.selection||"all",
+    count:Math.min(restore&&restore.count||DEFAULT_COUNT,total), spq:restore&&restore.spq||DEFAULT_SPQ, total,
     highYieldPool, sourceHighYieldCount, learnerHighYieldCount};
   app.innerHTML = `
   <div class="card">
@@ -336,14 +346,23 @@ function showSetup(meta, S){
     <div class="seg">
       <label><input type="radio" name="mode" value="random" checked onchange="setMode(this.value)"> Random mock (questions from all topics)</label>
       <label><input type="radio" name="mode" value="topic" onchange="setMode(this.value)"> Topic practice (every question in one topic)</label>
+      <label><input type="radio" name="mode" value="topics" onchange="setMode(this.value)"> Selected topics (all questions or a random number)</label>
       <label><input type="radio" name="mode" value="highyield" ${highYieldPool.length?"":"disabled"} onchange="setMode(this.value)"> High-yield practice (${highYieldPool.length} available)</label>
     </div>
     <p class="muted">High-yield pool: ${sourceHighYieldCount} source-emphasized and ${learnerHighYieldCount} saved by you. Your marks stay on this device.</p>
     <div id="topicBox" style="display:none">
-      <label for="tp">Topic</label>
-      <select id="tp" onchange="setup.topic=+this.value;refreshSetup()">
+      <div id="singleTopic"><label for="tp">Topic</label><select id="tp" onchange="setup.topic=+this.value;refreshSetup()">
         ${S.topics.map((t,i)=>`<option value="${i}">${esc(t.name)} (${t.questions.length})</option>`).join("")}
-      </select>
+      </select></div>
+      <div id="selectedTopics" style="display:none">
+        <label>Choose topics</label>
+        <div class="topic-list">${S.topics.map((t,i)=>`<label><input type="checkbox" ${setup.selectedTopics.has(i)?"checked":""} onchange="toggleSubjectTopic(${i},this.checked)"> <span>${esc(t.name)} (${t.questions.length})</span></label>`).join("")}</div>
+        <label>Question selection</label>
+        <div class="seg">
+          <label><input type="radio" name="topicSelection" value="all" ${setup.selection==="all"?"checked":""} onchange="setTopicSelection(this.value)"> All questions from selected topics</label>
+          <label><input type="radio" name="topicSelection" value="random" ${setup.selection==="random"?"checked":""} onchange="setTopicSelection(this.value)"> Random number across selected topics</label>
+        </div>
+      </div>
     </div>
     <div class="row">
       <div id="countBox"><label for="cnt">Number of questions</label>
@@ -351,14 +370,32 @@ function showSetup(meta, S){
         <div class="chips" id="countChips"></div>
         <span class="muted" id="poolCount">Pool: ${total} available</span></div>
       <div><label for="spq">Seconds per question <span class="muted">(recommended: ${DEFAULT_SPQ})</span></label>
-        <input id="spq" type="number" min="5" max="600" value="${DEFAULT_SPQ}" oninput="setup.spq=+this.value;refreshSetup()"></div>
+        <input id="spq" type="number" min="5" max="600" value="${setup.spq}" oninput="setup.spq=+this.value;refreshSetup()"></div>
     </div>
     <p id="summary" style="margin-top:14px;font-weight:600"></p>
     <div class="actions"><button onclick="showHome()">Back</button><button class="primary" id="go" onclick="startExam()">Start exam</button></div>
   </div>`;
+  document.querySelector(`input[name="mode"][value="${setup.mode}"]`).checked=true;
+  $("#topicBox").style.display=setup.mode==="topic"||setup.mode==="topics"?"block":"none";
+  $("#singleTopic").style.display=setup.mode==="topic"?"block":"none";
+  $("#selectedTopics").style.display=setup.mode==="topics"?"block":"none";
+  $("#tp").value=setup.topic;
+  $("#countBox").style.display=setup.mode==="topic"||setup.mode==="topics"&&setup.selection==="all"?"none":"block";
   refreshSetup();
 }
 function setCount(n){ setup.count=n; $("#cnt").value=n; refreshSetup(); }
+function toggleSubjectTopic(index, checked){
+  if(checked) setup.selectedTopics.add(index); else setup.selectedTopics.delete(index);
+  const available=selectedSubjectQuestionCount();
+  setup.count=Math.min(setup.count,available)||Math.min(DEFAULT_COUNT,available);
+  $("#cnt").value=setup.count; refreshSetup();
+}
+function setTopicSelection(value){
+  setup.selection=value;
+  const countBox=$("#countBox");
+  countBox.style.display=setup.mode==="topics"&&value==="all"?"none":"block";
+  refreshSetup();
+}
 function setMode(m){
   if(m==="highyield" && !setup.highYieldPool.length) return;
   setup.mode=m;
@@ -368,23 +405,115 @@ function setMode(m){
     $("#cnt").value=setup.count;
   }
   $("#topicBox").style.display = m==="topic"?"block":"none";
-  $("#countBox").style.display = m==="topic"?"none":"block";
+  $("#singleTopic").style.display=m==="topic"?"block":"none";
+  $("#selectedTopics").style.display=m==="topics"?"block":"none";
+  $("#countBox").style.display = m==="topic"||m==="topics"&&setup.selection==="all"?"none":"block";
   refreshSetup();
+}
+function selectedSubjectQuestionCount(){
+  return [...setup.selectedTopics].reduce((n,i)=>n+(setup.S.topics[i]?setup.S.topics[i].questions.length:0),0);
 }
 function setupCount(){
   if(setup.mode==="topic") return setup.S.topics[setup.topic].questions.length;
+  if(setup.mode==="topics"&&setup.selection==="all") return selectedSubjectQuestionCount();
   const cap=setup.mode==="highyield"?setup.highYieldPool.length:setup.total;
   return Math.max(0,Math.min(Math.floor(setup.count)||0,cap));
 }
 function refreshSetup(){
-  const cap=setup.mode==="highyield"?setup.highYieldPool.length:setup.total;
+  const cap=setup.mode==="topic"?setup.S.topics[setup.topic].questions.length:
+    setup.mode==="topics"?selectedSubjectQuestionCount():setup.mode==="highyield"?setup.highYieldPool.length:setup.total;
   const input=$("#cnt"); input.max=cap;
+  input.disabled=setup.mode==="topic"||setup.mode==="topics"&&setup.selection==="all";
   $("#poolCount").textContent=`Pool: ${cap} available`;
   const presets=[10,20,30,50,100].filter(n=>n<cap).concat([cap]).filter((n,i,a)=>n>0&&a.indexOf(n)===i);
-  $("#countChips").innerHTML=presets.map(n=>`<button type="button" onclick="setCount(${n})">${n===cap?"All "+n:n}</button>`).join("");
+  $("#countChips").innerHTML=setup.mode==="topics"&&setup.selection==="all"?"":presets.map(n=>`<button type="button" onclick="setCount(${n})">${n===cap?"All "+n:n}</button>`).join("");
   const n = setupCount(), spq = setup.spq||0, ok = n>0 && spq>=5 && spq<=600;
-  $("#summary").textContent = ok ? `${n} question${n>1?"s":""} × ${spq}s = ${fmt(n*spq)} total` : "Enter a valid number of questions and 5 to 600 seconds per question.";
+  $("#summary").textContent = setup.mode==="topics"&&!setup.selectedTopics.size?"Select at least one topic.":
+    ok ? `${n} question${n>1?"s":""} × ${spq}s = ${fmt(n*spq)} total` : "Enter a valid number of questions and 5 to 600 seconds per question.";
   $("#go").disabled = !ok;
+}
+
+/* ---------- combined topic setup ---------- */
+async function openMultiSetup(preselect, restore){
+  app.innerHTML='<div class="card"><h2>Topic-focused test</h2><p class="muted">Loading course topics…</p></div>';
+  try{
+    multiSubjects=await Promise.all(SUBJECTS.map(async meta=>({meta,S:await loadSubject(meta)})));
+    multiSelection=new Map(multiSubjects.map(({meta,S})=>{
+      const saved=restore&&restore.selected?restore.selected[meta.id]:null;
+      const wanted=saved||preselect&&preselect[meta.id]||[];
+      return [meta.id,new Set(wanted.map(name=>S.topics.findIndex(t=>t.name===name)).filter(i=>i>=0))];
+    }));
+    setup={mode:"selectedMulti",selection:restore&&restore.selection||"random",
+      count:restore&&restore.count||DEFAULT_COUNT,spq:restore&&restore.spq||DEFAULT_SPQ};
+    renderMultiSetup();
+  }catch(e){
+    app.innerHTML=`<div class="card"><h2>Could not load topic lists</h2><p class="err">${esc(e.message)}</p><button onclick="showHome()">Back</button></div>`;
+  }
+}
+function selectedMultiQuestionCount(){
+  return multiSubjects.reduce((n,{meta,S})=>n+[...(multiSelection.get(meta.id)||[])].reduce((m,i)=>m+(S.topics[i]?S.topics[i].questions.length:0),0),0);
+}
+function renderMultiSetup(){
+  app.innerHTML=`
+  <div class="card">
+    <h2>Build a topic-focused test</h2>
+    <p class="muted">Choose topics from one or more courses. Select all questions from those topics, or a random number drawn across the selected set.</p>
+    ${multiSubjects.map(({meta,S})=>{
+      const selected=multiSelection.get(meta.id)||new Set(), all=selected.size===S.topics.length;
+      return `<section class="card" style="margin:12px 0;padding:12px">
+        <label class="course-select"><input type="checkbox" ${all?"checked":""} onchange="toggleCourseTopics('${esc(meta.id)}',this.checked)"> <span>Select all ${esc(S.name)} topics (${S.topics.length})</span></label>
+        <details><summary>${esc(S.name)} · ${selected.size} topics selected</summary>
+          <div class="topic-list">${S.topics.map((t,i)=>`<label><input type="checkbox" data-course="${esc(meta.id)}" ${selected.has(i)?"checked":""} onchange="toggleMultiTopic('${esc(meta.id)}',${i},this.checked)"> <span>${esc(t.name)} (${t.questions.length})</span></label>`).join("")}</div>
+        </details>
+      </section>`;
+    }).join("")}
+    <label>Question selection</label>
+    <div class="seg">
+      <label><input type="radio" name="multiSelection" value="all" ${setup.selection==="all"?"checked":""} onchange="setMultiSelection(this.value)"> All questions from selected topics</label>
+      <label><input type="radio" name="multiSelection" value="random" ${setup.selection==="random"?"checked":""} onchange="setMultiSelection(this.value)"> Random number across selected topics</label>
+    </div>
+    <div id="multiCountBox"><label for="multiCount">Number of questions</label>
+      <input id="multiCount" type="number" min="1" value="${setup.count}" oninput="setup.count=+this.value;refreshMultiSetup()">
+      <div class="chips" id="multiCountChips"></div>
+    </div>
+    <div class="row"><div><label for="multiSpq">Seconds per question</label>
+      <input id="multiSpq" type="number" min="5" max="600" value="${setup.spq}" oninput="setup.spq=+this.value;refreshMultiSetup()"></div>
+      <div><label>Selected pool</label><p class="muted" id="multiPool"></p></div></div>
+    <p id="multiSummary" style="font-weight:600"></p>
+    <div class="actions"><button onclick="showHome()">Back</button><button class="primary" id="multiGo" onclick="startMultiExam()">Start exam</button></div>
+  </div>`;
+  refreshMultiSetup();
+}
+function toggleCourseTopics(id,checked){
+  const {S}=multiSubjects.find(x=>x.meta.id===id);
+  multiSelection.set(id,new Set(checked?S.topics.map((_,i)=>i):[]));
+  renderMultiSetup();
+}
+function toggleMultiTopic(id,index,checked){
+  const selected=multiSelection.get(id)||new Set();
+  if(checked) selected.add(index); else selected.delete(index);
+  multiSelection.set(id,selected);
+  const {S}=multiSubjects.find(x=>x.meta.id===id);
+  const header=document.querySelector(`input[onchange="toggleCourseTopics('${id}',this.checked)"]`);
+  if(header) header.checked=selected.size===S.topics.length;
+  const summary=document.querySelector(`input[data-course="${id}"]`)?.closest("details")?.querySelector("summary");
+  if(summary) summary.textContent=`${S.name} · ${selected.size} topics selected`;
+  refreshMultiSetup();
+}
+function setMultiSelection(value){ setup.selection=value; refreshMultiSetup(); }
+function refreshMultiSetup(){
+  const available=selectedMultiQuestionCount(), input=$("#multiCount"), box=$("#multiCountBox");
+  input.max=available; input.disabled=setup.selection==="all";
+  box.style.display=setup.selection==="all"?"none":"block";
+  setup.count=Math.min(Math.floor(setup.count)||0,available)||Math.min(DEFAULT_COUNT,available);
+  input.value=setup.count;
+  const presets=[10,20,30,50,100].filter(n=>n<available).concat([available]).filter((n,i,a)=>n>0&&a.indexOf(n)===i);
+  $("#multiCountChips").innerHTML=presets.map(n=>`<button type="button" onclick="setup.count=${n};refreshMultiSetup()">${n===available?"All "+n:n}</button>`).join("");
+  $("#multiPool").textContent=`${available} questions across ${[...multiSelection.values()].filter(s=>s.size).length} course(s)`;
+  const count=setup.selection==="all"?available:Math.min(setup.count,available), spq=+$("#multiSpq").value;
+  const valid=available>0&&count>0&&spq>=5&&spq<=600;
+  $("#multiSummary").textContent=available?`${count} question${count===1?"":"s"} × ${spq||0}s = ${fmt(count*(spq||0))} total`:"Select at least one topic.";
+  $("#multiGo").disabled=!valid;
 }
 
 /* ---------- exam ---------- */
@@ -404,15 +533,35 @@ function sampleRandom(S, n){
 }
 function startExam(){
   const {S, meta} = setup; let pool;
-  if (setup.mode==="topic"){ const t=S.topics[setup.topic]; pool=t.questions.map(q=>({...q,topic:t.name})); }
-  else if (setup.mode==="highyield") pool=shuffle(setup.highYieldPool).slice(0,setupCount());
-  else pool = sampleRandom(S, setupCount());
+  if (setup.mode==="topic"){ const t=S.topics[setup.topic]; pool=t.questions.map(q=>({...q,topic:t.name,subject:S.name})); }
+  else if(setup.mode==="topics"){
+    pool=[...setup.selectedTopics].flatMap(i=>S.topics[i].questions.map(q=>({...q,topic:S.topics[i].name,subject:S.name})));
+    pool=setup.selection==="random"?shuffle(pool).slice(0,setupCount()):pool;
+  }else if (setup.mode==="highyield") pool=shuffle(setup.highYieldPool).slice(0,setupCount());
+  else pool = sampleRandom(S, setupCount()).map(q=>({...q,subject:S.name}));
+  const returnTarget={kind:"subject",meta,S,restore:{mode:setup.mode,topic:setup.topic,
+    selectedTopics:[...setup.selectedTopics],selection:setup.selection,count:setup.count,spq:setup.spq}};
+  launchExam(pool,{sid:meta.id,subject:S.name,subjects:[S.name],mode:setup.mode,
+    topic:setup.mode==="topic"?S.topics[setup.topic].name:setup.mode==="topics"?`${setup.selectedTopics.size} selected topics`:
+      setup.mode==="highyield"?"High-yield questions":"All topics",returnTarget});
+}
+function startMultiExam(){
+  const pool=multiSubjects.flatMap(({meta,S})=>[...(multiSelection.get(meta.id)||[])].flatMap(i=>
+    S.topics[i].questions.map(q=>({...q,topic:S.topics[i].name,subject:S.name}))));
+  const count=setup.selection==="all"?pool.length:Math.min(setup.count,pool.length);
+  const selected=Object.fromEntries(multiSubjects.map(({meta,S})=>[meta.id,[...(multiSelection.get(meta.id)||[])].map(i=>S.topics[i].name)]));
+  const subjects=multiSubjects.filter(({meta})=>(multiSelection.get(meta.id)||new Set()).size).map(({S})=>S.name);
+  const returnTarget={kind:"multi",restore:{selected,selection:setup.selection,count:setup.count,spq:setup.spq}};
+  launchExam(setup.selection==="all"?pool:shuffle(pool).slice(0,count),{sid:subjects[0],subject:subjects.length===1?subjects[0]:`${subjects.length} subjects`,
+    subjects,mode:"selectedMulti",topic:`${[...multiSelection.values()].reduce((n,s)=>n+s.size,0)} selected topics`,returnTarget});
+}
+function launchExam(pool,config){
   const qs = shuffle(pool).map(q=>{
     const opts = shuffle(q.o.map((text,i)=>({text,right:i===q.a})));
-    return {id:q.id, q:q.q, topic:q.topic, o:opts.map(x=>x.text), a:opts.findIndex(x=>x.right), src:q.s||"", x:q.x?1:0, img:q.img||"", alt:q.alt||"", hy:q.hy===true, ans:null, flag:false};
+    return {id:q.id, q:q.q, topic:q.topic, subject:q.subject||config.subject, o:opts.map(x=>x.text), a:opts.findIndex(x=>x.right), src:q.s||"", x:q.x?1:0, img:q.img||"", alt:q.alt||"", hy:q.hy===true, ans:null, flag:false};
   });
   const total = qs.length*setup.spq;
-  ex = {sid:meta.id, subject:S.name, mode:setup.mode, topic:setup.mode==="topic"?S.topics[setup.topic].name:setup.mode==="highyield"?"High-yield questions":"All topics",
+  ex = {sid:config.sid, subject:config.subject, subjects:config.subjects, mode:config.mode, topic:config.topic, returnTarget:config.returnTarget,
         qs, idx:0, total, spq:setup.spq, start:Date.now(), end:Date.now()+total*1000};
   window.onbeforeunload = () => "Exam in progress";
   renderExam(); stopTimer(); timer=setInterval(tick,250); window.scrollTo(0,0);
@@ -477,62 +626,97 @@ function submitExam(auto){
   stopTimer(); window.onbeforeunload=null;
   const used=Math.min(ex.total,(Date.now()-ex.start)/1000);
   const answered=ex.qs.filter(q=>q.ans!==null).length, score=ex.qs.filter(q=>q.ans===q.a).length;
-  const rec={id:Date.now(), date:new Date().toISOString(), name:getName()||"Candidate", sid:ex.sid, subject:ex.subject, mode:ex.mode, topic:ex.topic,
+  const returnTarget=ex.returnTarget;
+  const rec={id:Date.now(), date:new Date().toISOString(), name:getName()||"Candidate", sid:ex.sid, subject:ex.subject,
+    subjects:ex.subjects, mode:ex.mode, topic:ex.topic,
     count:ex.qs.length, score, answered, wrong:answered-score, allotted:ex.total, used:Math.round(used), auto,
-    qs:ex.qs.map(({id,q,topic,o,a,ans,src,x,img,alt,hy})=>({id,q,topic,o,a,ans,src,x,img,alt,hy}))};
+    qs:ex.qs.map(({id,q,topic,subject,o,a,ans,src,x,img,alt,hy})=>({id,q,topic,subject,o,a,ans,src,x,img,alt,hy}))};
   const h=getHist(); h.unshift(rec);
   if (!setHist(h)) alert("This attempt could not be saved to history (browser storage is full or blocked).");
-  ex=null; showResult(rec);
+  ex=null; showResult(rec,false,returnTarget);
 }
 
 /* ---------- result ---------- */
-function topicTable(qs){
-  const m = new Map(); qs.forEach(q=>{ const r=m.get(q.topic)||{n:0,c:0}; r.n++; if(q.ans===q.a) r.c++; m.set(q.topic,r); });
+function modeLabel(rec){
+  if(rec.mode==="topic") return `Topic: ${rec.topic}`;
+  if(rec.mode==="topics"||rec.mode==="selectedMulti") return `Selected topics: ${rec.topic}`;
+  if(rec.mode==="highyield") return "High-yield practice";
+  return "Random mock";
+}
+function returnToSetup(target){
+  if(!target) return;
+  if(target.kind==="subject") return showSetup(target.meta,target.S,target.restore);
+  return openMultiSetup(null,target.restore);
+}
+function topicTable(qs, multiSubject){
+  const m = new Map(); qs.forEach(q=>{
+    const label=multiSubject&&q.subject?`${q.subject} — ${q.topic}`:q.topic;
+    const r=m.get(label)||{n:0,c:0}; r.n++; if(q.ans===q.a) r.c++; m.set(label,r);
+  });
   if (m.size<2) return "";
   const rows=[...m].sort((a,b)=>a[1].c/a[1].n-b[1].c/b[1].n);
   return `<div class="card"><h3>Performance by topic <span class="muted">(weakest first)</span></h3><table><thead><tr><th>Topic</th><th>Score</th><th></th></tr></thead><tbody>
    ${rows.map(([t,r])=>{const p=Math.round(r.c/r.n*100);return `<tr><td>${esc(t)}</td><td>${r.c}/${r.n} (${p}%)</td><td style="width:25%"><div class="bar"><i class="${p<40?"low":p<PASS_MARK?"mid":""}" style="width:${p}%"></i></div></td></tr>`}).join("")}
    </tbody></table></div>`;
 }
-function showResult(rec, fromHistory){
+function showResult(rec, fromHistory, returnTarget){
   const pct=Math.round(rec.score/rec.count*100), L="ABCDEFGH";
   const answered = rec.answered ?? (rec.qs?rec.qs.filter(q=>q.ans!==null).length:0);
   app.innerHTML = `
   <div class="printonly"><h2>Tech Bootcamp Mock CBT — Result Slip</h2></div>
   <div class="card">
-    <h2>${esc(rec.subject)} <span class="tag">${rec.mode==="topic"?"Topic: "+esc(rec.topic):rec.mode==="highyield"?"High-yield practice":"Random mock"}</span></h2>
+    <h2>${esc(rec.subject)} <span class="tag">${esc(modeLabel(rec))}</span></h2>
+    ${rec.subjects&&rec.subjects.length>1?`<p class="muted">Courses: ${rec.subjects.map(esc).join(", ")}</p>`:""}
     <p class="muted">${esc(rec.name)} · ${new Date(rec.date).toLocaleString()}${rec.auto?" · auto-submitted (time up)":""}</p>
     <div class="score ${pct>=PASS_MARK?"pass":"fail"}">${rec.score} / ${rec.count} <span style="font-size:22px">(${pct}%)</span></div>
     <p class="muted">Time used: ${fmt(rec.used)} of ${fmt(rec.allotted)} · Answered: ${answered} · Wrong: ${answered-rec.score} · Skipped: ${rec.count-answered}</p>
-    <div class="actions noprint"><button onclick="${fromHistory?"showHistory()":"showHome()"}">${fromHistory?"← History":"Home"}</button><button onclick="window.print()">🖨 Print</button></div>
+    <div class="actions noprint"><span>${returnTarget?`<button onclick="returnToSetup(window.currentReturnTarget)">← Back to test setup</button>`:""}
+    <button onclick="${fromHistory?"showHistory()":"showHome()"}">${fromHistory?"← History":"Home"}</button></span><button onclick="window.print()">🖨 Print</button></div>
   </div>
-  ${rec.qs ? topicTable(rec.qs) + `<div class="card"><h3>Review</h3>
+  ${rec.qs ? topicTable(rec.qs,rec.subjects&&rec.subjects.length>1) + `<div class="card"><h3>Review</h3>
   ${rec.qs.map((q,i)=>{ const c=q.ans===null?"skip":q.ans===q.a?"right":"wrong"; return `
-    <div class="rev ${c}"><b>${i+1}. ${esc(q.q)}</b> <span class="tag">${esc(q.topic||"")}</span>${q.x?` <span class="tag">outside course material</span>`:""}
+    <div class="rev ${c}"><b>${i+1}. ${esc(q.q)}</b> ${q.subject&&rec.subjects&&rec.subjects.length>1?`<span class="tag">${esc(q.subject)}</span> `:""}<span class="tag">${esc(q.topic||"")}</span>${q.x?` <span class="tag">outside course material</span>`:""}
       ${questionImage(q)}
       <div>Your answer: ${q.ans===null?"<i>not answered</i>":`${L[q.ans]}. ${esc(q.o[q.ans])}`}</div>
       ${q.ans===q.a?"":`<div>Correct answer: <b>${L[q.a]}. ${esc(q.o[q.a])}</b></div>`}
       ${q.src?`<div class="muted">Source: ${esc(q.src)}</div>`:""}</div>`}).join("")}
   </div>` : `<div class="card muted">Question-by-question review is no longer stored for this attempt (browser storage was full, so older details were removed).</div>`}`;
+  window.currentReturnTarget=returnTarget||null;
   window.scrollTo(0,0);
 }
 
 /* ---------- history ---------- */
 let histFilter = "";
+function weakTopicSuggestions(){
+  const groups=new Map();
+  getHist().forEach(rec=>(rec.qs||[]).forEach(q=>{
+    const subject=q.subject||rec.subject, topic=q.topic;
+    if(!subject||!topic||subject==="Multiple subjects") return;
+    const key=`${subject}\u0000${topic}`, row=groups.get(key)||{subject,topic,total:0,correct:0};
+    row.total++; if(q.ans!==null&&q.ans===q.a) row.correct++; groups.set(key,row);
+  }));
+  return [...groups.values()].filter(r=>r.total>=3&&r.correct/r.total<0.6)
+    .sort((a,b)=>a.correct/a.total-b.correct/b.total||b.total-a.total).slice(0,6);
+}
 function showHistory(){
   if (ex && !confirm("Leave the exam? Your progress will be lost.")) return;
   stopTimer(); ex=null; window.onbeforeunload=null;
   const all=getHist(), h=histFilter?all.filter(r=>r.subject===histFilter):all;
   const subs=[...new Set(all.map(r=>r.subject))];
+  const weak=weakTopicSuggestions();
   app.innerHTML = `
   <div class="printonly"><h2>Tech Bootcamp Mock CBT — Attempt History</h2><p>${esc(getName())}${histFilter?" · "+esc(histFilter):""}</p></div>
   <div class="card">
     <h2>History</h2>
+    ${weak.length?`<div class="card"><h3>Topics to revisit</h3>
+      <p class="muted">Based on saved question-level results: at least 3 attempts and under 60% correct.</p>
+      <div class="topic-list">${weak.map(r=>`<label><span><b>${esc(r.subject)}</b> — ${esc(r.topic)}: ${r.correct}/${r.total} (${Math.round(r.correct/r.total*100)}%)</span></label>`).join("")}</div>
+      <p><button class="primary" onclick="practiceWeakTopics()">Build a test from these topics</button></p></div>`:""}
     ${subs.length>1?`<div class="noprint"><label for="hf">Filter by subject</label><select id="hf" onchange="histFilter=this.value;showHistory()">
       <option value="">All subjects</option>${subs.map(s=>`<option ${s===histFilter?"selected":""}>${esc(s)}</option>`).join("")}</select></div>`:""}
     ${h.length?`<table><thead><tr><th>Date</th><th>Subject</th><th>Mode</th><th>Score</th><th>Time</th><th class="noprint"></th></tr></thead><tbody>
     ${h.map(r=>`<tr><td>${new Date(r.date).toLocaleDateString()} ${new Date(r.date).toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"})}</td>
-      <td>${esc(r.subject)}</td><td>${r.mode==="topic"?esc(r.topic):r.mode==="highyield"?"High-yield":"Random"}</td>
+      <td>${esc(r.subject)}</td><td>${esc(modeLabel(r))}</td>
       <td>${r.score}/${r.count} (${Math.round(r.score/r.count*100)}%)</td><td>${fmt(r.used)}</td>
       <td class="noprint"><button onclick="viewRec(${r.id})">View</button> <button class="danger" aria-label="Delete attempt" onclick="delRec(${r.id})">✕</button></td></tr>`).join("")}
     </tbody></table>`:`<p class="muted">No attempts yet. Take a mock exam and it will appear here.</p>`}
@@ -542,6 +726,14 @@ function showHistory(){
   </div>`;
 }
 const viewRec=id=>showResult(getHist().find(r=>r.id===id), true);
+function practiceWeakTopics(){
+  const preselect={};
+  weakTopicSuggestions().forEach(r=>{
+    const meta=SUBJECTS.find(s=>s.name===r.subject);
+    if(meta){ if(!preselect[meta.id]) preselect[meta.id]=[]; preselect[meta.id].push(r.topic); }
+  });
+  return openMultiSetup(preselect);
+}
 const delRec=id=>{ if(confirm("Delete this attempt?")){ setHist(getHist().filter(r=>r.id!==id)); showHistory(); } };
 const clearHist=()=>{ if(confirm("Delete ALL history on this device?")){ setHist([]); histFilter=""; showHistory(); } };
 

@@ -50,6 +50,8 @@ Use the **Color theme** menu in the app header to choose **System**, **Light**, 
 
 After the first visit the whole app is stored on the device, so it also works with no internet. Each candidate's history stays on their own device.
 
+To focus practice, choose **Build a test from selected topics** to combine topics from one or more courses, then take all questions from that selection or a random number. A course setup also lets you select multiple topics. History highlights topics with at least three saved attempts and under 60% correct; use its button to start a test preselected with those topics. After submitting, **Back to test setup** returns to the same selection.
+
 ## 5. Adding or changing questions
 
 1. Edit or replace `question_bank.json`. Each question needs `id`, `subject`, `topic`, `question`, `options` (A to D), `answer` and optionally `source_file`, `source_ref`, `outside_source`, `image`, `image_alt` and `high_yield`. Set `high_yield` to `true` only for questions explicitly emphasized as quiz, knowledge-check, review, checkpoint, capstone or checklist material in the source; it is not a prediction of exam content. Learners can also mark questions for their own high-yield practice, saved only in that browser. Image paths are relative to the repository root; add the image files under `assets/` and include the note in the question if an illustration is not from its cited source.
