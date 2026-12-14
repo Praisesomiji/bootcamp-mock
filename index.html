@@ -310,7 +310,7 @@ function showHome(){
   app.innerHTML = `
    <div class="card">
      <h2>Welcome, candidate</h2>
-     <p class="muted">Pick a subject to take a mock exam. You can take a random mock or focus on a single topic.</p>
+     <p class="muted">Pick a subject to take a mock exam. You can take a random mock or focus on one or more topics.</p>
      <label for="nm">Your name (shown on printouts)</label>
      <input id="nm" value="${esc(getName())}" placeholder="e.g. Ada Okafor" oninput="try{localStorage.setItem('${NKEY}',this.value)}catch(e){}">
      <label for="courseWeek">Filter courses by week</label>
@@ -336,7 +336,7 @@ function setCourseWeek(week){
 async function openSubject(id){
   const meta = SUBJECTS.find(s=>s.id===id), msg = $("#homeMsg"), btns = [...document.querySelectorAll(".subj")];
   if(!meta) return;
-  saveView({type:"subjectSetup",id,restore:{mode:"random",selectedTopics:[0],selection:"all",count:DEFAULT_COUNT,spq:DEFAULT_SPQ}});
+  saveView({type:"subjectSetup",id,restore:{mode:"random",selectedTopics:[0],multiTopicSelection:true,selection:"all",count:DEFAULT_COUNT,spq:DEFAULT_SPQ,weekFilter:courseWeekFilter}});
   msg.textContent = ""; btns.forEach(b=>b.disabled=true);
   const me = btns.find(b=>b.dataset.id===id); const sp = me && me.querySelector("span"); if (sp) sp.textContent = "Loading…";
   try { showSetup(meta, await loadSubject(meta)); }
@@ -348,12 +348,15 @@ async function openSubject(id){
 
 /* ---------- setup ---------- */
 function showSetup(meta, S, restore){
+  if(restore&&restore.weekFilter) courseWeekFilter=restore.weekFilter;
   const questions=allQs(S), total=questions.length, saved=getPriorityIds();
   const highYieldPool=questions.filter(q=>q.hy===true || saved.has(q.id));
   const sourceHighYieldCount=questions.filter(q=>q.hy===true).length;
   const learnerHighYieldCount=questions.filter(q=>q.hy!==true && saved.has(q.id)).length;
-  const selectedTopics=restore&&Array.isArray(restore.selectedTopics)?restore.selectedTopics:[0];
-  setup = {meta, S, mode:restore&&restore.mode||"random", topic:restore&&Number.isInteger(restore.topic)?restore.topic:0,
+  const selectedTopics=restore&&restore.mode==="topic"&&!restore.multiTopicSelection
+    ? [Number.isInteger(restore.topic)?restore.topic:0]
+    : restore&&Array.isArray(restore.selectedTopics)?restore.selectedTopics:[0];
+  setup = {meta, S, mode:restore&&restore.mode==="topics"?"topic":restore&&restore.mode||"random", topic:restore&&Number.isInteger(restore.topic)?restore.topic:0,
     selectedTopics:new Set(selectedTopics), selection:restore&&restore.selection||"all",
     count:Math.min(restore&&restore.count||DEFAULT_COUNT,total), spq:restore&&restore.spq||DEFAULT_SPQ, total,
     highYieldPool, sourceHighYieldCount, learnerHighYieldCount};
@@ -363,17 +366,13 @@ function showSetup(meta, S, restore){
     <label>Mode</label>
     <div class="seg">
       <label><input type="radio" name="mode" value="random" checked onchange="setMode(this.value)"> Random mock (questions from all topics)</label>
-      <label><input type="radio" name="mode" value="topic" onchange="setMode(this.value)"> Topic practice (every question in one topic)</label>
-      <label><input type="radio" name="mode" value="topics" onchange="setMode(this.value)"> Selected topics (all questions or a random number)</label>
+      <label><input type="radio" name="mode" value="topic" onchange="setMode(this.value)"> Topic practice (choose one or more topics)</label>
       <label><input type="radio" name="mode" value="highyield" ${highYieldPool.length?"":"disabled"} onchange="setMode(this.value)"> High-yield practice (${highYieldPool.length} available)</label>
     </div>
     <p class="muted">High-yield pool: ${sourceHighYieldCount} source-emphasized and ${learnerHighYieldCount} saved by you. Your marks stay on this device.</p>
     <div id="topicBox" style="display:none">
-      <div id="singleTopic"><label for="tp">Topic</label><select id="tp" onchange="setup.topic=+this.value;refreshSetup()">
-        ${S.topics.map((t,i)=>`<option value="${i}">${esc(t.name)} (${t.questions.length})</option>`).join("")}
-      </select></div>
-      <div id="selectedTopics" style="display:none">
-        <label>Choose topics</label>
+      <div id="selectedTopics">
+        <label>Choose one or more topics</label>
         <div class="topic-list">${S.topics.map((t,i)=>`<label><input type="checkbox" ${setup.selectedTopics.has(i)?"checked":""} onchange="toggleSubjectTopic(${i},this.checked)"> <span>${esc(t.name)} (${t.questions.length})</span></label>`).join("")}</div>
         <label>Question selection</label>
         <div class="seg">
@@ -394,11 +393,8 @@ function showSetup(meta, S, restore){
     <div class="actions"><button onclick="showHome()">Back</button><button class="primary" id="go" onclick="startExam()">Start exam</button></div>
   </div>`;
   document.querySelector(`input[name="mode"][value="${setup.mode}"]`).checked=true;
-  $("#topicBox").style.display=setup.mode==="topic"||setup.mode==="topics"?"block":"none";
-  $("#singleTopic").style.display=setup.mode==="topic"?"block":"none";
-  $("#selectedTopics").style.display=setup.mode==="topics"?"block":"none";
-  $("#tp").value=setup.topic;
-  $("#countBox").style.display=setup.mode==="topic"||setup.mode==="topics"&&setup.selection==="all"?"none":"block";
+  $("#topicBox").style.display=setup.mode==="topic"?"block":"none";
+  $("#countBox").style.display=setup.mode==="topic"&&setup.selection==="all"?"none":"block";
   refreshSetup();
 }
 function setCount(n){ setup.count=n; $("#cnt").value=n; refreshSetup(); }
@@ -411,61 +407,62 @@ function toggleSubjectTopic(index, checked){
 function setTopicSelection(value){
   setup.selection=value;
   const countBox=$("#countBox");
-  countBox.style.display=setup.mode==="topics"&&value==="all"?"none":"block";
+  countBox.style.display=setup.mode==="topic"&&value==="all"?"none":"block";
   refreshSetup();
 }
 function setMode(m){
   if(m==="highyield" && !setup.highYieldPool.length) return;
   setup.mode=m;
-  if(m!=="topic"){
-    const cap=m==="highyield"?setup.highYieldPool.length:setup.total;
-    setup.count=Math.min(setup.count,cap)||Math.min(DEFAULT_COUNT,cap);
-    $("#cnt").value=setup.count;
-  }
+  const cap=m==="highyield"?setup.highYieldPool.length:m==="topic"?selectedSubjectQuestionCount():setup.total;
+  setup.count=Math.min(setup.count,cap)||Math.min(DEFAULT_COUNT,cap);
+  $("#cnt").value=setup.count;
   $("#topicBox").style.display = m==="topic"?"block":"none";
-  $("#singleTopic").style.display=m==="topic"?"block":"none";
-  $("#selectedTopics").style.display=m==="topics"?"block":"none";
-  $("#countBox").style.display = m==="topic"||m==="topics"&&setup.selection==="all"?"none":"block";
+  $("#selectedTopics").style.display=m==="topic"?"block":"none";
+  $("#countBox").style.display = m==="topic"&&setup.selection==="all"?"none":"block";
   refreshSetup();
 }
 function selectedSubjectQuestionCount(){
   return [...setup.selectedTopics].reduce((n,i)=>n+(setup.S.topics[i]?setup.S.topics[i].questions.length:0),0);
 }
 function setupCount(){
-  if(setup.mode==="topic") return setup.S.topics[setup.topic].questions.length;
-  if(setup.mode==="topics"&&setup.selection==="all") return selectedSubjectQuestionCount();
-  const cap=setup.mode==="highyield"?setup.highYieldPool.length:setup.total;
+  if(setup.mode==="topic"&&setup.selection==="all") return selectedSubjectQuestionCount();
+  const cap=setup.mode==="topic"?selectedSubjectQuestionCount():setup.mode==="highyield"?setup.highYieldPool.length:setup.total;
   return Math.max(0,Math.min(Math.floor(setup.count)||0,cap));
 }
 function refreshSetup(){
-  const cap=setup.mode==="topic"?setup.S.topics[setup.topic].questions.length:
-    setup.mode==="topics"?selectedSubjectQuestionCount():setup.mode==="highyield"?setup.highYieldPool.length:setup.total;
+  const cap=setup.mode==="topic"?selectedSubjectQuestionCount():setup.mode==="highyield"?setup.highYieldPool.length:setup.total;
   const input=$("#cnt"); input.max=cap;
-  input.disabled=setup.mode==="topic"||setup.mode==="topics"&&setup.selection==="all";
+  input.disabled=setup.mode==="topic"&&setup.selection==="all";
   $("#poolCount").textContent=`Pool: ${cap} available`;
   const presets=[10,20,30,50,100].filter(n=>n<cap).concat([cap]).filter((n,i,a)=>n>0&&a.indexOf(n)===i);
-  $("#countChips").innerHTML=setup.mode==="topics"&&setup.selection==="all"?"":presets.map(n=>`<button type="button" onclick="setCount(${n})">${n===cap?"All "+n:n}</button>`).join("");
+  $("#countChips").innerHTML=setup.mode==="topic"&&setup.selection==="all"?"":presets.map(n=>`<button type="button" onclick="setCount(${n})">${n===cap?"All "+n:n}</button>`).join("");
   const n = setupCount(), spq = setup.spq||0, ok = n>0 && spq>=5 && spq<=600;
-  $("#summary").textContent = setup.mode==="topics"&&!setup.selectedTopics.size?"Select at least one topic.":
+  $("#summary").textContent = setup.mode==="topic"&&!setup.selectedTopics.size?"Select at least one topic.":
     ok ? `${n} question${n>1?"s":""} × ${spq}s = ${fmt(n*spq)} total` : "Enter a valid number of questions and 5 to 600 seconds per question.";
   $("#go").disabled = !ok;
   saveView({type:"subjectSetup",id:setup.meta.id,restore:{mode:setup.mode,topic:setup.topic,
-    selectedTopics:[...setup.selectedTopics],selection:setup.selection,count:setup.count,spq:setup.spq}});
+    selectedTopics:[...setup.selectedTopics],multiTopicSelection:true,selection:setup.selection,count:setup.count,spq:setup.spq,weekFilter:courseWeekFilter}});
 }
 
 /* ---------- combined topic setup ---------- */
-async function openMultiSetup(preselect, restore){
-  saveView({type:"multiSetup",state:restore||{selected:preselect||{},selection:"random",count:DEFAULT_COUNT,spq:DEFAULT_SPQ}});
+async function openMultiSetup(preselect, restore, respectWeekFilter){
+  const weekFilter=restore&&restore.weekFilter||courseWeekFilter;
+  const respectWeek=restore&&typeof restore.respectWeekFilter==="boolean"?restore.respectWeekFilter:respectWeekFilter!==false;
+  if(respectWeek) courseWeekFilter=weekFilter;
+  const state={...restore,selected:restore&&restore.selected||preselect||{},
+    selection:restore&&restore.selection||"random",count:restore&&restore.count||DEFAULT_COUNT,
+    spq:restore&&restore.spq||DEFAULT_SPQ,weekFilter,respectWeekFilter:respectWeek};
+  saveView({type:"multiSetup",state});
   app.innerHTML='<div class="card"><h2>Topic-focused test</h2><p class="muted">Loading course topics…</p></div>';
   try{
-    multiSubjects=await Promise.all(SUBJECTS.map(async meta=>({meta,S:await loadSubject(meta)})));
+    const subjects=SUBJECTS.filter(meta=>!respectWeek||weekFilter==="all"||String(meta.week)===weekFilter);
+    multiSubjects=await Promise.all(subjects.map(async meta=>({meta,S:await loadSubject(meta)})));
     multiSelection=new Map(multiSubjects.map(({meta,S})=>{
-      const saved=restore&&restore.selected?restore.selected[meta.id]:null;
-      const wanted=saved||preselect&&preselect[meta.id]||[];
+      const wanted=state.selected[meta.id]||[];
       return [meta.id,new Set(wanted.map(name=>S.topics.findIndex(t=>t.name===name)).filter(i=>i>=0))];
     }));
-    setup={mode:"selectedMulti",selection:restore&&restore.selection||"random",
-      count:restore&&restore.count||DEFAULT_COUNT,spq:restore&&restore.spq||DEFAULT_SPQ};
+    setup={mode:"selectedMulti",selection:state.selection,count:state.count,spq:state.spq,
+      weekFilter:state.weekFilter,respectWeekFilter:state.respectWeekFilter};
     renderMultiSetup();
   }catch(e){
     app.innerHTML=`<div class="card"><h2>Could not load topic lists</h2><p class="err">${esc(e.message)}</p><button onclick="showHome()">Back</button></div>`;
@@ -478,7 +475,8 @@ function renderMultiSetup(){
   app.innerHTML=`
   <div class="card">
     <h2>Build a topic-focused test</h2>
-    <p class="muted">Choose topics from one or more courses. Select all questions from those topics, or a random number drawn across the selected set.</p>
+    <p class="muted">Choose topics from one or more courses. Select all questions from those topics, or a random number drawn across the selected set.
+      ${setup.respectWeekFilter&&setup.weekFilter!=="all"?`Only Week ${esc(setup.weekFilter)} courses are shown, following the Home filter.`:""}</p>
     ${multiSubjects.map(({meta,S})=>{
       const selected=multiSelection.get(meta.id)||new Set(), all=selected.size===S.topics.length;
       return `<section class="card" style="margin:12px 0;padding:12px">
@@ -536,7 +534,8 @@ function refreshMultiSetup(){
   $("#multiSummary").textContent=available?`${count} question${count===1?"":"s"} × ${spq||0}s = ${fmt(count*(spq||0))} total`:"Select at least one topic.";
   $("#multiGo").disabled=!valid;
   const selected=Object.fromEntries(multiSubjects.map(({meta,S})=>[meta.id,[...(multiSelection.get(meta.id)||[])].map(i=>S.topics[i].name)]));
-  saveView({type:"multiSetup",state:{selected,selection:setup.selection,count:setup.count,spq:setup.spq}});
+  saveView({type:"multiSetup",state:{selected,selection:setup.selection,count:setup.count,spq:setup.spq,
+    weekFilter:setup.weekFilter,respectWeekFilter:setup.respectWeekFilter}});
 }
 
 /* ---------- exam ---------- */
@@ -556,16 +555,16 @@ function sampleRandom(S, n){
 }
 function startExam(){
   const {S, meta} = setup; let pool;
-  if (setup.mode==="topic"){ const t=S.topics[setup.topic]; pool=t.questions.map(q=>({...q,topic:t.name,subject:S.name})); }
-  else if(setup.mode==="topics"){
+  if (setup.mode==="topic"){
     pool=[...setup.selectedTopics].flatMap(i=>S.topics[i].questions.map(q=>({...q,topic:S.topics[i].name,subject:S.name})));
-    pool=setup.selection==="random"?shuffle(pool).slice(0,setupCount()):pool;
+    if(setup.selection==="random") pool=shuffle(pool).slice(0,setupCount());
   }else if (setup.mode==="highyield") pool=shuffle(setup.highYieldPool).slice(0,setupCount());
   else pool = sampleRandom(S, setupCount()).map(q=>({...q,subject:S.name}));
   const returnTarget={kind:"subject",meta,S,restore:{mode:setup.mode,topic:setup.topic,
-    selectedTopics:[...setup.selectedTopics],selection:setup.selection,count:setup.count,spq:setup.spq}};
+    selectedTopics:[...setup.selectedTopics],multiTopicSelection:true,selection:setup.selection,count:setup.count,spq:setup.spq,weekFilter:courseWeekFilter}};
+  const topicLabel=setup.selectedTopics.size===1?S.topics[[...setup.selectedTopics][0]].name:`${setup.selectedTopics.size} selected topics`;
   launchExam(pool,{sid:meta.id,subject:S.name,subjects:[S.name],mode:setup.mode,
-    topic:setup.mode==="topic"?S.topics[setup.topic].name:setup.mode==="topics"?`${setup.selectedTopics.size} selected topics`:
+    topic:setup.mode==="topic"?topicLabel:
       setup.mode==="highyield"?"High-yield questions":"All topics",returnTarget});
 }
 function startMultiExam(){
@@ -574,7 +573,8 @@ function startMultiExam(){
   const count=setup.selection==="all"?pool.length:Math.min(setup.count,pool.length);
   const selected=Object.fromEntries(multiSubjects.map(({meta,S})=>[meta.id,[...(multiSelection.get(meta.id)||[])].map(i=>S.topics[i].name)]));
   const subjects=multiSubjects.filter(({meta})=>(multiSelection.get(meta.id)||new Set()).size).map(({S})=>S.name);
-  const returnTarget={kind:"multi",restore:{selected,selection:setup.selection,count:setup.count,spq:setup.spq}};
+  const returnTarget={kind:"multi",restore:{selected,selection:setup.selection,count:setup.count,spq:setup.spq,
+    weekFilter:setup.weekFilter,respectWeekFilter:setup.respectWeekFilter}};
   launchExam(setup.selection==="all"?pool:shuffle(pool).slice(0,count),{sid:subjects[0],subject:subjects.length===1?subjects[0]:`${subjects.length} subjects`,
     subjects,mode:"selectedMulti",topic:`${[...multiSelection.values()].reduce((n,s)=>n+s.size,0)} selected topics`,returnTarget});
 }
@@ -662,7 +662,7 @@ function submitExam(auto){
 
 /* ---------- result ---------- */
 function modeLabel(rec){
-  if(rec.mode==="topic") return `Topic: ${rec.topic}`;
+  if(rec.mode==="topic") return `Topic practice: ${rec.topic}`;
   if(rec.mode==="topics"||rec.mode==="selectedMulti") return `Selected topics: ${rec.topic}`;
   if(rec.mode==="highyield") return "High-yield practice";
   return "Random mock";
@@ -770,7 +770,7 @@ function practiceWeakTopics(){
     const meta=SUBJECTS.find(s=>s.name===r.subject);
     if(meta){ if(!preselect[meta.id]) preselect[meta.id]=[]; preselect[meta.id].push(r.topic); }
   });
-  return openMultiSetup(preselect);
+  return openMultiSetup(preselect,null,false);
 }
 const delRec=id=>{ if(confirm("Delete this attempt?")){ setHist(getHist().filter(r=>r.id!==id)); showHistory(); } };
 const clearHist=()=>{ if(confirm("Delete ALL history on this device?")){ setHist([]); histFilter=""; showHistory(); } };
