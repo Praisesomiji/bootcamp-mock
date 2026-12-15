@@ -63,7 +63,7 @@ To focus practice, choose **Build a test from selected topics** to combine topic
 Which source documents become exam subjects is set at the top of `tools/build.py`:
 
 - `ORDER`: the core subjects, in the order shown on the home screen (by ID prefix, e.g. `PM`).
-- `WEEKS`: the course week shown in the Home filter. Week 3 currently includes Understanding Banking and Technology in Modern Banking.
+- `WEEKS`: the course week shown in the Home filter. Week 3 currently includes Understanding Banking, Technology in Modern Banking, Linux Operating System and Windows OS and Virtualization.
 - `MERGE`: supporting documents that fold into a core subject as extra topics (Risk Analysis, Data Protection and ISO 27001 go into Technology GRC). Random mocks draw evenly from the core deck and from each merged document, so a large supporting document can't dominate.
 - `EXCLUDE`: documents that stay in the bank but are not exams (Lab Software and Tools Setup).
 

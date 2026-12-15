@@ -2,7 +2,7 @@
    Everything is cached on first visit so the app works offline.
    The block between the PRECACHE markers is rewritten by tools/build.py. */
 /*PRECACHE:START*/
-const VERSION = "7035b01915";
+const VERSION = "5d875d225d";
 const PRECACHE = [
  "./",
  "index.html",
@@ -24,6 +24,8 @@ const PRECACHE = [
  "subjects/cloud-computing.html",
  "subjects/understanding-banking.html",
  "subjects/technology-in-modern-banking.html",
+ "subjects/linux-operating-system.html",
+ "subjects/windows-os-and-virtualization.html",
  "assets/uml/activity.svg",
  "assets/uml/class.png",
  "assets/uml/communication.svg",
