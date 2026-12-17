@@ -51984,5 +51984,821 @@
   "source_file": "Windows-OS-and-Virtualization-Training.pptx",
   "source_ref": "Slide 34",
   "outside_source": false
+ },
+ {
+  "id": "AG-001",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Which term matches: 'The amount of work a team typically completes in one sprint, used for forecasting'?",
+  "options": {
+   "A": "Velocity",
+   "B": "Definition of Done",
+   "C": "Product Backlog",
+   "D": "Scrum"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 39 (Q9)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-002",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Roles",
+  "question": "Which term matches: 'Maximises product value and decides the order of the backlog'?",
+  "options": {
+   "A": "User Story",
+   "B": "Product Backlog",
+   "C": "Sprint Retrospective",
+   "D": "Product Owner"
+  },
+  "answer": "D",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 39 (Q10)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-003",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Which best describes 'Sprint Planning'?",
+  "options": {
+   "A": "An event to inspect the increment with stakeholders and gather feedback",
+   "B": "The event where the team chooses what it can deliver and how to do it",
+   "C": "The cross-functional people who build the increment during each sprint",
+   "D": "A lightweight framework where a small team delivers work in fixed-length sprints"
+  },
+  "answer": "B",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 40 (Q11)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-004",
+  "subject": "Agile / Scrum",
+  "topic": "Agile Concepts",
+  "question": "Which term matches: 'A flow method that visualises work on a board and limits work in progress'?",
+  "options": {
+   "A": "Sprint Review",
+   "B": "Daily Scrum",
+   "C": "Kanban",
+   "D": "Product Owner"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 40 (Q12)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-005",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Artifacts",
+  "question": "Which term matches: 'The sum of all completed backlog items, usable at the end of every sprint'?",
+  "options": {
+   "A": "User Story",
+   "B": "Sprint Planning",
+   "C": "Scrum Master",
+   "D": "Increment"
+  },
+  "answer": "D",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 41 (Q13)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-006",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Artifacts",
+  "question": "Which best describes 'User Story'?",
+  "options": {
+   "A": "A short requirement written from the user's view: As a..., I want..., so that...",
+   "B": "The cross-functional people who build the increment during each sprint",
+   "C": "The sum of all completed backlog items, usable at the end of every sprint",
+   "D": "An event to inspect the increment with stakeholders and gather feedback"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 41 (Q14)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-007",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Which term matches: 'A 15-minute daily check where developers align on progress toward the Sprint Goal'?",
+  "options": {
+   "A": "User Story",
+   "B": "Sprint Review",
+   "C": "Daily Scrum",
+   "D": "Sprint Planning"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 42 (Q15)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-008",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Which term matches: 'The event where the team chooses what it can deliver and how to do it'?",
+  "options": {
+   "A": "Agile",
+   "B": "Product Backlog",
+   "C": "Sprint Planning",
+   "D": "Sprint Retrospective"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 42 (Q16)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-009",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Artifacts",
+  "question": "Which term matches: 'A shared checklist that says when an item is complete and releasable'?",
+  "options": {
+   "A": "User Story",
+   "B": "Sprint",
+   "C": "Definition of Done",
+   "D": "Velocity"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 43 (Q17)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-010",
+  "subject": "Agile / Scrum",
+  "topic": "Agile Concepts",
+  "question": "Which best describes 'Scrum'?",
+  "options": {
+   "A": "A lightweight framework where a small team delivers work in fixed-length sprints",
+   "B": "A mindset of iterative delivery, customer collaboration and fast response to change",
+   "C": "A time-box of one to four weeks that produces a usable product increment",
+   "D": "A short requirement written from the user's view"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 43 (Q18)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-011",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Which term matches: 'An event to inspect the increment with stakeholders and gather feedback'?",
+  "options": {
+   "A": "Scrum Master",
+   "B": "Sprint Review",
+   "C": "Developers",
+   "D": "Velocity"
+  },
+  "answer": "B",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 44 (Q19)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-012",
+  "subject": "Agile / Scrum",
+  "topic": "Agile Concepts",
+  "question": "Which term matches: 'A lightweight framework where a small team delivers work in fixed-length sprints'?",
+  "options": {
+   "A": "Scrum",
+   "B": "Sprint Review",
+   "C": "Sprint Retrospective",
+   "D": "Sprint"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 44 (Q20)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-013",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Roles",
+  "question": "Which best describes 'Product Owner'?",
+  "options": {
+   "A": "An event to inspect the increment with stakeholders and gather feedback",
+   "B": "The sum of all completed backlog items",
+   "C": "Maximises product value and decides the order of the backlog",
+   "D": "The ordered list of everything the product might need, owned by the Product Owner"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 45 (Q21)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-014",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Which best describes 'Sprint Retrospective'?",
+  "options": {
+   "A": "A short requirement written from the user's view",
+   "B": "A team event to inspect how it worked and agree improvements",
+   "C": "A mindset of iterative delivery, customer collaboration and fast response to change",
+   "D": "An event to inspect the increment with stakeholders and gather feedback"
+  },
+  "answer": "B",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 45 (Q22)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-015",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Roles",
+  "question": "Which best describes 'Scrum Master'?",
+  "options": {
+   "A": "A mindset of iterative delivery",
+   "B": "A lightweight framework with fixed-length sprints",
+   "C": "Coaches the team on Scrum and removes obstacles that block progress",
+   "D": "The event where the team chooses what it can deliver"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 46 (Q23)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-016",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Which best describes 'Velocity'?",
+  "options": {
+   "A": "A 15-minute daily check",
+   "B": "A flow method that visualises work on a board",
+   "C": "The amount of work a team typically completes in one sprint, used for forecasting",
+   "D": "A time-box of one to four weeks"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 46 (Q24)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-017",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Which term matches: 'A time-box of one to four weeks that produces a usable product increment'?",
+  "options": {
+   "A": "Sprint Review",
+   "B": "User Story",
+   "C": "Sprint",
+   "D": "Scrum Master"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 47 (Q25)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-018",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Artifacts",
+  "question": "Which best describes 'Product Backlog'?",
+  "options": {
+   "A": "The cross-functional people who build the increment",
+   "B": "A mindset of iterative delivery",
+   "C": "The ordered list of everything the product might need, owned by the Product Owner",
+   "D": "A team event to inspect how it worked and agree improvements"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 47 (Q26)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-019",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Which best describes 'Sprint'?",
+  "options": {
+   "A": "An event to inspect the increment with stakeholders",
+   "B": "A lightweight framework with fixed-length sprints",
+   "C": "A flow method that limits work in progress",
+   "D": "A time-box of one to four weeks that produces a usable product increment"
+  },
+  "answer": "D",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 48 (Q27)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-020",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Roles",
+  "question": "Which term matches: 'Coaches the team on Scrum and removes obstacles that block progress'?",
+  "options": {
+   "A": "Sprint Review",
+   "B": "Scrum",
+   "C": "Developers",
+   "D": "Scrum Master"
+  },
+  "answer": "D",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 48 (Q28)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-021",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Which best describes 'Sprint Review'?",
+  "options": {
+   "A": "The ordered list of everything the product might need",
+   "B": "A short requirement written from the user's view",
+   "C": "A lightweight framework with fixed-length sprints",
+   "D": "An event to inspect the increment with stakeholders and gather feedback"
+  },
+  "answer": "D",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 49 (Q29)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-022",
+  "subject": "Agile / Scrum",
+  "topic": "Agile Concepts",
+  "question": "Which best describes 'Kanban'?",
+  "options": {
+   "A": "A flow method that visualises work on a board and limits work in progress",
+   "B": "A time-box of one to four weeks",
+   "C": "Maximises product value and decides backlog order",
+   "D": "The cross-functional people who build the increment"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 49 (Q30)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-023",
+  "subject": "Agile / Scrum",
+  "topic": "Agile Concepts",
+  "question": "Which best describes 'Agile'?",
+  "options": {
+   "A": "A lightweight framework with fixed-length sprints",
+   "B": "A flow method with work-in-progress limits",
+   "C": "A mindset of iterative delivery, customer collaboration and fast response to change",
+   "D": "A team event to agree improvements"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slides 43-45 (option text)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-024",
+  "subject": "Agile / Scrum",
+  "topic": "Agile Concepts",
+  "question": "Which term matches: 'A mindset of iterative delivery, customer collaboration and fast response to change'?",
+  "options": {
+   "A": "Agile",
+   "B": "Kanban",
+   "C": "Scrum",
+   "D": "Velocity"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slides 43-45 (option text)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-025",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Roles",
+  "question": "Which best describes 'Developers'?",
+  "options": {
+   "A": "The cross-functional people who build the increment during each sprint",
+   "B": "The ordered list of what the product needs",
+   "C": "Coaches the team on Scrum",
+   "D": "Maximises product value"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slides 40-41 (option text)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-026",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Roles",
+  "question": "Which term matches: 'The cross-functional people who build the increment during each sprint'?",
+  "options": {
+   "A": "Scrum Master",
+   "B": "Developers",
+   "C": "Product Owner",
+   "D": "Product Backlog"
+  },
+  "answer": "B",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slides 40-41 (option text)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-027",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Artifacts",
+  "question": "Which term matches: 'The ordered list of everything the product might need, owned by the Product Owner'?",
+  "options": {
+   "A": "User Story",
+   "B": "Product Backlog",
+   "C": "Increment",
+   "D": "Velocity"
+  },
+  "answer": "B",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 47 (option text)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-028",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Which term matches: 'A team event to inspect how it worked and agree improvements'?",
+  "options": {
+   "A": "Sprint Retrospective",
+   "B": "Sprint Review",
+   "C": "Sprint Planning",
+   "D": "Daily Scrum"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 45 (option text)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-029",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Artifacts",
+  "question": "Which best describes 'Increment'?",
+  "options": {
+   "A": "The sum of all completed backlog items, usable at the end of every sprint",
+   "B": "The amount of work completed in one sprint",
+   "C": "A shared checklist for when an item is complete",
+   "D": "The ordered list of what the product needs"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 41 (option text)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-030",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Artifacts",
+  "question": "Which best describes 'Definition of Done'?",
+  "options": {
+   "A": "The sum of all completed backlog items",
+   "B": "A short requirement from the user's view",
+   "C": "A shared checklist that says when an item is complete and releasable",
+   "D": "A 15-minute daily check"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 43 (Q17 text)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-031",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Artifacts",
+  "question": "Which term matches: 'A short requirement written from the user's view: As a..., I want..., so that...'?",
+  "options": {
+   "A": "User Story",
+   "B": "Product Backlog",
+   "C": "Increment",
+   "D": "Definition of Done"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 41 (option text)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-032",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Which best describes 'Daily Scrum'?",
+  "options": {
+   "A": "A 15-minute daily check where developers align on progress toward the Sprint Goal",
+   "B": "A time-box of one to four weeks",
+   "C": "The event where the team chooses what to deliver",
+   "D": "An event to inspect the increment with stakeholders"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 42 (Q15 text)",
+  "outside_source": false
+ },
+ {
+  "id": "AG-033",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "How long is the Daily Scrum?",
+  "options": {
+   "A": "30 minutes",
+   "B": "1 hour",
+   "C": "15 minutes",
+   "D": "4 hours"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 42",
+  "outside_source": false
+ },
+ {
+  "id": "AG-034",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Developers use the Daily Scrum to align on progress toward the",
+  "options": {
+   "A": "Sprint Goal",
+   "B": "Release Plan",
+   "C": "Product Vision",
+   "D": "Velocity"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 42",
+  "outside_source": false
+ },
+ {
+  "id": "AG-035",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "A Sprint lasts",
+  "options": {
+   "A": "one to four weeks",
+   "B": "one to four days",
+   "C": "two to six months",
+   "D": "exactly two weeks only"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 47",
+  "outside_source": false
+ },
+ {
+  "id": "AG-036",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "At the end of a Sprint the team produces",
+  "options": {
+   "A": "a Daily Scrum",
+   "B": "a usable product increment",
+   "C": "a Product Backlog",
+   "D": "a Velocity"
+  },
+  "answer": "B",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 47",
+  "outside_source": false
+ },
+ {
+  "id": "AG-037",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Sprint Planning decides",
+  "options": {
+   "A": "stakeholder feedback",
+   "B": "team improvements",
+   "C": "the daily check",
+   "D": "what the team can deliver and how to do it"
+  },
+  "answer": "D",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 40",
+  "outside_source": false
+ },
+ {
+  "id": "AG-038",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Sprint Review involves",
+  "options": {
+   "A": "nobody",
+   "B": "only developers",
+   "C": "stakeholders giving feedback on the increment",
+   "D": "only the Scrum Master"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 44",
+  "outside_source": false
+ },
+ {
+  "id": "AG-039",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "The Sprint Retrospective is about",
+  "options": {
+   "A": "how the team worked and agreeing improvements",
+   "B": "inspecting the product with stakeholders",
+   "C": "choosing the backlog",
+   "D": "writing user stories"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 45",
+  "outside_source": false
+ },
+ {
+  "id": "AG-040",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Which event inspects the PRODUCT increment with stakeholders?",
+  "options": {
+   "A": "Sprint Planning",
+   "B": "Sprint Review",
+   "C": "Daily Scrum",
+   "D": "Sprint Retrospective"
+  },
+  "answer": "B",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 44",
+  "outside_source": false
+ },
+ {
+  "id": "AG-041",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Events",
+  "question": "Which event inspects HOW THE TEAM WORKED?",
+  "options": {
+   "A": "Sprint Retrospective",
+   "B": "Daily Scrum",
+   "C": "Sprint Planning",
+   "D": "Sprint Review"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 45",
+  "outside_source": false
+ },
+ {
+  "id": "AG-042",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Roles",
+  "question": "Who decides the order of the Product Backlog?",
+  "options": {
+   "A": "Product Owner",
+   "B": "Developers",
+   "C": "Scrum Master",
+   "D": "Stakeholders"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 45",
+  "outside_source": false
+ },
+ {
+  "id": "AG-043",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Roles",
+  "question": "Who owns the Product Backlog?",
+  "options": {
+   "A": "Kanban board",
+   "B": "Scrum Master",
+   "C": "Product Owner",
+   "D": "Developers"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 47",
+  "outside_source": false
+ },
+ {
+  "id": "AG-044",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Roles",
+  "question": "Who removes obstacles that block the team's progress?",
+  "options": {
+   "A": "Sprint",
+   "B": "Product Owner",
+   "C": "Developers",
+   "D": "Scrum Master"
+  },
+  "answer": "D",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 46",
+  "outside_source": false
+ },
+ {
+  "id": "AG-045",
+  "subject": "Agile / Scrum",
+  "topic": "Scrum Roles",
+  "question": "Who maximises product value?",
+  "options": {
+   "A": "Scrum Master",
+   "B": "Developers",
+   "C": "Velocity",
+   "D": "Product Owner"
+  },
+  "answer": "D",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 45",
+  "outside_source": false
+ },
+ {
+  "id": "AG-046",
+  "subject": "Agile / Scrum",
+  "topic": "Agile Concepts",
+  "question": "Scrum is described as a ___ framework.",
+  "options": {
+   "A": "heavyweight",
+   "B": "lightweight",
+   "C": "unstructured",
+   "D": "rigid"
+  },
+  "answer": "B",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 43",
+  "outside_source": false
+ },
+ {
+  "id": "AG-047",
+  "subject": "Agile / Scrum",
+  "topic": "Agile Concepts",
+  "question": "In Scrum, a small team delivers work in",
+  "options": {
+   "A": "fixed-length sprints",
+   "B": "open-ended phases",
+   "C": "a single release",
+   "D": "monthly stages"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 43",
+  "outside_source": false
+ },
+ {
+  "id": "AG-048",
+  "subject": "Agile / Scrum",
+  "topic": "Agile Concepts",
+  "question": "Kanban limits",
+  "options": {
+   "A": "backlog size",
+   "B": "sprint length",
+   "C": "work in progress",
+   "D": "team size"
+  },
+  "answer": "C",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 49",
+  "outside_source": false
+ },
+ {
+  "id": "AG-049",
+  "subject": "Agile / Scrum",
+  "topic": "Agile Concepts",
+  "question": "Kanban visualises work on",
+  "options": {
+   "A": "a contract",
+   "B": "a board",
+   "C": "a spreadsheet",
+   "D": "a database"
+  },
+  "answer": "B",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 49",
+  "outside_source": false
+ },
+ {
+  "id": "AG-050",
+  "subject": "Agile / Scrum",
+  "topic": "Agile Concepts",
+  "question": "Velocity is used for",
+  "options": {
+   "A": "forecasting",
+   "B": "hiring",
+   "C": "auditing",
+   "D": "billing"
+  },
+  "answer": "A",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 46",
+  "outside_source": false
+ },
+ {
+  "id": "AG-051",
+  "subject": "Agile / Scrum",
+  "topic": "Agile Concepts",
+  "question": "A user story follows the format",
+  "options": {
+   "A": "Who, What, Where",
+   "B": "As a..., I want..., so that...",
+   "C": "Plan, Do, Check",
+   "D": "Given, When, Then"
+  },
+  "answer": "B",
+  "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
+  "source_ref": "Slide 41",
+  "outside_source": false
  }
 ]
