@@ -47,15 +47,18 @@ SLUGS = {
     "LINUX": "linux-operating-system",
     "WIN": "windows-os-and-virtualization",
     "AG": "agile-scrum",
+    "SQL2": "sql-day-2-query-practice",
+    "CS1": "cybersecurity-threats-attacks-i",
+    "CS2": "cybersecurity-threats-attacks-ii",
 }
 
 # Course order. Only these ID prefixes become exam subjects on the home screen (in this order).
-ORDER = ["BTL", "PM", "SDLC", "PE", "COMM", "EI", "TGRC", "SQL", "NET", "PY", "CLOUD", "UB", "TMB", "LINUX", "WIN", "AG"]
+ORDER = ["BTL", "PM", "SDLC", "PE", "COMM", "EI", "TGRC", "SQL", "NET", "PY", "CLOUD", "UB", "TMB", "LINUX", "WIN", "AG", "SQL2", "CS1", "CS2"]
 # Course tags shown in the home-screen filter.
 WEEKS = {
     "BTL": 1, "PM": 1, "SDLC": 1, "PE": 1, "COMM": 1, "EI": 1, "TGRC": 1,
     "SQL": 2, "NET": 2, "PY": 2, "CLOUD": 2,
-    "UB": 3, "TMB": 3, "LINUX": 3, "WIN": 3, "AG": 3,
+    "UB": 3, "TMB": 3, "LINUX": 3, "WIN": 3, "AG": 3, "SQL2": 3, "CS1": 3, "CS2": 3,
 }
 # Supporting documents that belong inside a core subject: prefix -> (parent prefix, label for its topics).
 # Random mocks draw evenly from the core deck and from each merged document, so a big supporting document cannot dominate.

@@ -52800,5 +52800,5177 @@
   "source_file": "20. Agile and Scrum.pptx (slides 39-49)",
   "source_ref": "Slide 41",
   "outside_source": false
+ },
+ {
+  "id": "SQL2-001",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Day 2 Mindset",
+  "question": "The three Day 2 disciplines are: never join two child grains flat, reconcile against single-table truth, and",
+  "options": {
+   "A": "skip checksums",
+   "B": "use SELECT *",
+   "C": "avoid CTEs",
+   "D": "save both graded lab packs"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-002",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Day 2 Mindset",
+  "question": "'Never join two child grains flat' means never cramming",
+  "options": {
+   "A": "two aliases",
+   "B": "two different child grains (e.g. accounts and loans) into one flat JOIN",
+   "C": "two CTEs together",
+   "D": "two parent tables into one join"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-003",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Day 2 Mindset",
+  "question": "The cure for joining two child tables is to",
+  "options": {
+   "A": "use DISTINCT only",
+   "B": "use SELECT *",
+   "C": "aggregate each child table to a common grain in its own CTE, verify its checksum, then join",
+   "D": "use RIGHT JOIN"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-004",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Day 2 Mindset",
+  "question": "If a multi-table report shows total deposits of ₦1.58B but SELECT SUM(current_balance) FROM accounts gives ₦1.45B,",
+  "options": {
+   "A": "the single-table query is wrong",
+   "B": "the difference is rounding",
+   "C": "both are correct",
+   "D": "the multi-table query is wrong, no exceptions"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-005",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Day 2 Mindset",
+  "question": "The Individual Lab script is saved as",
+  "options": {
+   "A": "retail_reconciliation_day2.sql",
+   "B": "day2.sql",
+   "C": "individual_lab_day2.sql",
+   "D": "lab1.sql"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-006",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Day 2 Mindset",
+  "question": "The 5-Group Sprint script is saved as",
+  "options": {
+   "A": "retail_reconciliation_day2.sql",
+   "B": "individual_lab_day2.sql",
+   "C": "group.sql",
+   "D": "day2_group.sql"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-007",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Day 2 Mindset",
+  "question": "The saved lab scripts will be upgraded on",
+  "options": {
+   "A": "Day 1",
+   "B": "Day 4",
+   "C": "never",
+   "D": "Day 3"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-008",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Day 2 Mindset",
+  "question": "Day 2 runs on the database",
+  "options": {
+   "A": "union_core_db",
+   "B": "sandbox",
+   "C": "meridian_bank",
+   "D": "postgres"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 1",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-009",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "When PostgreSQL divides two INTEGERs, it",
+  "options": {
+   "A": "discards the decimal remainder completely",
+   "B": "returns decimals",
+   "C": "rounds up",
+   "D": "raises an error"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 4",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-010",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "18 / 40 in PostgreSQL returns",
+  "options": {
+   "A": "0, with no error",
+   "B": "0.45",
+   "C": "45",
+   "D": "an error"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 4",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-011",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "ROUND(100.0 * 18 / 40, 2) returns",
+  "options": {
+   "A": "45.00",
+   "B": "0",
+   "C": "0.45",
+   "D": "4.5"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 4",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-012",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "ROUND((18::NUMERIC / 40) * 100, 2) returns",
+  "options": {
+   "A": "45.00",
+   "B": "0.45",
+   "C": "4500",
+   "D": "0"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 4",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-013",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "The permanent habit for every SQL percentage calculation is to start with",
+  "options": {
+   "A": "1",
+   "B": "100",
+   "C": "0",
+   "D": "100.0 or cast the numerator with ::NUMERIC"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 4",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-014",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "An integer-division mistake produces",
+  "options": {
+   "A": "a silent wrong KPI",
+   "B": "a warning",
+   "C": "a crash",
+   "D": "a syntax error"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 4",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-015",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "In union_core_db, loan_id = 1 is notable because",
+  "options": {
+   "A": "it has no customer",
+   "B": "it is NPL",
+   "C": "it is a reversed / zero-principal Paid Off record with principal_amount = 0.00",
+   "D": "it is the largest loan"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 6",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-016",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "A single zero denominator in a report causes",
+  "options": {
+   "A": "ERROR: division by zero for the whole query",
+   "B": "a NULL silently",
+   "C": "nothing",
+   "D": "zero silently"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 6",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-017",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "NULLIF(principal_amount, 0)",
+  "options": {
+   "A": "returns the first non-NULL",
+   "B": "turns 0 into NULL and leaves non-zero values unchanged",
+   "C": "deletes zeros",
+   "D": "turns NULL into 0"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 6",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-018",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "Dividing by NULL returns",
+  "options": {
+   "A": "NULL, instead of crashing",
+   "B": "0",
+   "C": "an error",
+   "D": "1"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 6",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-019",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "The production-safe ratio pattern is",
+  "options": {
+   "A": "100 / principal",
+   "B": "SUM(principal) / 0",
+   "C": "ROUND(principal / balance)",
+   "D": "ROUND(100.0 * (principal_amount - outstanding_balance) / NULLIF(principal_amount, 0), 2)"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 6",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-020",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "For loan_id = 1 the safe repaid ratio shows",
+  "options": {
+   "A": "NULL (null) while loans 2–85 calculate cleanly",
+   "B": "0",
+   "C": "an error",
+   "D": "100"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 6",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-021",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "COALESCE(value, fallback)",
+  "options": {
+   "A": "returns the first non-NULL value",
+   "B": "counts non-NULL values",
+   "C": "returns NULL if any value is NULL",
+   "D": "converts to text"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 8",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-022",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "COALESCE(email, 'No Email on File') is ideal for",
+  "options": {
+   "A": "sorting",
+   "B": "KYC remediation lists for the contact centre",
+   "C": "joining tables",
+   "D": "deleting emails"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 8",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-023",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "A CASE expression evaluates conditions",
+  "options": {
+   "A": "bottom-to-top",
+   "B": "all at once",
+   "C": "top-to-bottom, and the first match wins",
+   "D": "randomly"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 8",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-024",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "A CASE expression should close with",
+  "options": {
+   "A": "only END",
+   "B": "WHERE",
+   "C": "only ELSE",
+   "D": "ELSE ... END AS alias"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 8",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-025",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "In the CBN tiering CASE, days_past_due = 0 is",
+  "options": {
+   "A": "Performing / Paid Off",
+   "B": "Substandard",
+   "C": "Watchlist",
+   "D": "NPL"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 8",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-026",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "In the CBN tiering CASE, days_past_due <= 30 (after 0) is",
+  "options": {
+   "A": "Watchlist (1–30 DPD)",
+   "B": "NPL",
+   "C": "Performing",
+   "D": "Substandard"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 8",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-027",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "In the CBN tiering CASE, days_past_due <= 90 (after 30) is",
+  "options": {
+   "A": "Performing",
+   "B": "NPL",
+   "C": "Substandard (31–90 DPD)",
+   "D": "Watchlist"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 8",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-028",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Financial Math",
+  "question": "In the CBN tiering CASE, the ELSE branch is",
+  "options": {
+   "A": "NPL (>90 DPD)",
+   "B": "Performing",
+   "C": "Substandard",
+   "D": "Watchlist"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 8",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-029",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Timestamps",
+  "question": "transactions.txn_timestamp is a",
+  "options": {
+   "A": "DATE",
+   "B": "INTEGER",
+   "C": "TIMESTAMP (hours, minutes, seconds)",
+   "D": "TEXT"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 10",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-030",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Timestamps",
+  "question": "BETWEEN '2026-09-01' AND '2026-09-30' on a timestamp stops at",
+  "options": {
+   "A": "the end of 30 September",
+   "B": "the end of October",
+   "C": "1 September",
+   "D": "midnight (2026-09-30 00:00:00), dropping 30 September's daytime transactions"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 10",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-031",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Timestamps",
+  "question": "The BETWEEN trap returns ___ rows and silently loses ___ transactions.",
+  "options": {
+   "A": "682; 706",
+   "B": "24; 682",
+   "C": "682; 24",
+   "D": "706; 24"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 10",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-032",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Timestamps",
+  "question": "The safe half-open filter returns all ___ September rows.",
+  "options": {
+   "A": "706",
+   "B": "4,000",
+   "C": "682",
+   "D": "24"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 10",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-033",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Timestamps",
+  "question": "The safe pattern for a month is",
+  "options": {
+   "A": ">= '2026-09-01' AND < '2026-10-01'",
+   "B": "LIKE '2026-09%'",
+   "C": "BETWEEN '2026-09-01' AND '2026-09-30'",
+   "D": "= '2026-09'"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 10",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-034",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Timestamps",
+  "question": "DATE_TRUNC('month', ts)::DATE returns",
+  "options": {
+   "A": "a text label",
+   "B": "the last day of the month",
+   "C": "the 1st of the month as a real DATE",
+   "D": "an integer"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 12",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-035",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Timestamps",
+  "question": "DATE_TRUNC applied to 2026-09-17 11:08:50 returns",
+  "options": {
+   "A": "2026-09-01",
+   "B": "2026-09-30",
+   "C": "17",
+   "D": "2026-09"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 12",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-036",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Timestamps",
+  "question": "TO_CHAR(date_col, 'YYYY-MM') returns",
+  "options": {
+   "A": "a timestamp",
+   "B": "a DATE",
+   "C": "text; always include YYYY so two years never merge",
+   "D": "an integer"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 12",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-037",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Timestamps",
+  "question": "EXTRACT(YEAR FROM date_col) returns",
+  "options": {
+   "A": "a timestamp",
+   "B": "an integer component",
+   "C": "text",
+   "D": "a DATE"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 12",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-038",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Timestamps",
+  "question": "DATE '2026-09-30' - onboarding_date returns",
+  "options": {
+   "A": "exact tenure in whole days",
+   "B": "a timestamp",
+   "C": "text",
+   "D": "months"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 12",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-039",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Timestamps",
+  "question": "A fixed cutoff date in tenure calculations gives",
+  "options": {
+   "A": "repeatable reports",
+   "B": "faster queries",
+   "C": "no benefit",
+   "D": "smaller tables"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 12",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-040",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Lab 1",
+  "question": "The Lab 1 checksum for Q3 UnionMobile throughput is",
+  "options": {
+   "A": "4,000 transactions",
+   "B": "710 transactions, ₦90,712,224.00",
+   "C": "706 transactions",
+   "D": "682 transactions"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 14",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-041",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Lab 1",
+  "question": "The longest-tenured customer as of 2026-09-30 is",
+  "options": {
+   "A": "Temitope Ogunleye",
+   "B": "Hauwa Ibrahim",
+   "C": "Ekaette Nwosu, onboarded 2021-02-08 (2,060 days)",
+   "D": "Aisha Nwosu"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 14",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-042",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Lab 1",
+  "question": "Lab 1 Task 1 (Contact Hygiene) uses",
+  "options": {
+   "A": "CASE only",
+   "B": "NULLIF",
+   "C": "DISTINCT",
+   "D": "COALESCE with 'No Email on File' / 'No Phone on File'"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 14",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-043",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "Fee revenue by geopolitical zone chains",
+  "options": {
+   "A": "accounts → loans",
+   "B": "transactions → accounts → customers → branches",
+   "C": "customers → loans",
+   "D": "branches → loans"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 16",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-044",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "The error 'column reference account_id is ambiguous' means",
+  "options": {
+   "A": "a missing table",
+   "B": "the column is missing",
+   "C": "a wrong type",
+   "D": "the column exists in more than one table and is not qualified"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 16",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-045",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "The qualification standard is to",
+  "options": {
+   "A": "use only full table names",
+   "B": "use SELECT *",
+   "C": "give every table a short alias and prefix every column once more than one table appears",
+   "D": "avoid aliases"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 16",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-046",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "The Pre/Post-Join Row-Count Sanity Check expects the 4-table chain to keep",
+  "options": {
+   "A": "200 rows",
+   "B": "4,000 rows",
+   "C": "260 rows",
+   "D": "85 rows"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 17",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-047",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "The row-count check should be done before summing",
+  "options": {
+   "A": "any Naira amount",
+   "B": "any text",
+   "C": "any dates",
+   "D": "nothing"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 17",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-048",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "If a join unexpectedly increases your row count,",
+  "options": {
+   "A": "ignore it",
+   "B": "add DISTINCT",
+   "C": "STOP: you have triggered Join Fan-Out",
+   "D": "continue"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 17",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-049",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "INNER JOIN cannot find gaps because",
+  "options": {
+   "A": "it keeps NULLs",
+   "B": "it duplicates",
+   "C": "it errors",
+   "D": "it silently drops rows lacking a match on the other side"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 19",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-050",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "The anti-join pattern is",
+  "options": {
+   "A": "INNER JOIN ... WHERE pk = 0",
+   "B": "UNION ... WHERE pk IS NULL",
+   "C": "LEFT JOIN ... WHERE right.primary_key IS NULL",
+   "D": "RIGHT JOIN ... WHERE pk > 0"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 19",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-051",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "The Customer Acquisition Gap anti-join isolates",
+  "options": {
+   "A": "30 customers",
+   "B": "48 customers",
+   "C": "15 onboarded customers with zero bank accounts",
+   "D": "125 customers"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 19",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-052",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "The Account Dormancy Radar anti-join isolates",
+  "options": {
+   "A": "30 Active accounts with zero transactions",
+   "B": "125 accounts",
+   "C": "15 accounts",
+   "D": "48 accounts"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 19",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-053",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "After a LEFT JOIN, Branch 12 (Yola Main Branch, North East) with zero accounts still appears as",
+  "options": {
+   "A": "12 rows",
+   "B": "an error",
+   "C": "1 row padded with NULLs",
+   "D": "no row"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 21",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-054",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "COUNT(*) on Branch 12 after the LEFT JOIN returns",
+  "options": {
+   "A": "NULL",
+   "B": "1 (wrong)",
+   "C": "12",
+   "D": "0"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 21",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-055",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "COUNT(a.account_id) on Branch 12 returns",
+  "options": {
+   "A": "NULL",
+   "B": "12",
+   "C": "1",
+   "D": "0 (correct)"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 21",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-056",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "The permanent LEFT JOIN rule is to count",
+  "options": {
+   "A": "the left key",
+   "B": "COUNT(*)",
+   "C": "COUNT(1)",
+   "D": "the right table's primary key, never COUNT(*)"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 21",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-057",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "Branches 6, 11, 8 and 10 return about",
+  "options": {
+   "A": "15–18 accounts",
+   "B": "0 accounts",
+   "C": "100 accounts",
+   "D": "1 account"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 21",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-058",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "INNER JOIN keeps",
+  "options": {
+   "A": "all right rows",
+   "B": "all left rows",
+   "C": "all rows",
+   "D": "only rows that match on both sides"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 23",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-059",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "LEFT JOIN keeps",
+  "options": {
+   "A": "only matches",
+   "B": "all right rows",
+   "C": "all left rows plus matching right rows (NULL if unmatched)",
+   "D": "nothing"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 23",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-060",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "RIGHT JOIN is",
+  "options": {
+   "A": "unusable",
+   "B": "a mirror of LEFT JOIN; teams rewrite it as LEFT JOIN",
+   "C": "the same as INNER",
+   "D": "the same as FULL"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 23",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-061",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "FULL OUTER JOIN keeps",
+  "options": {
+   "A": "only left",
+   "B": "all rows from both sides, NULL where either lacks a match",
+   "C": "only right",
+   "D": "only matches"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 23",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-062",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Joins",
+  "question": "FULL OUTER JOIN is used for",
+  "options": {
+   "A": "formatting dates",
+   "B": "reconciling two mismatched populations",
+   "C": "sorting",
+   "D": "counting rows"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 23",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-063",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Lab 2",
+  "question": "The Lab 2 checksum for all-channel fee revenue by zone is",
+  "options": {
+   "A": "12 rows",
+   "B": "4 rows",
+   "C": "₦1,445,866,030.50",
+   "D": "6 rows totalling ₦89,712.24"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 25",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-064",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Lab 2",
+  "question": "In the Lab 2 zone fee checksum, #1 is",
+  "options": {
+   "A": "South South",
+   "B": "North East",
+   "C": "South West at ₦22,831.50",
+   "D": "North West"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 25",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-065",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Lab 2",
+  "question": "In the Lab 2 zone fee checksum, #6 is",
+  "options": {
+   "A": "South East",
+   "B": "North Central",
+   "C": "South West",
+   "D": "North East at ₦9,287.58"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 25",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-066",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Lab 2",
+  "question": "Lab 2 Task 2 shows exactly ___ Active accounts with zero transactions ever.",
+  "options": {
+   "A": "30",
+   "B": "48",
+   "C": "15",
+   "D": "85"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 25",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-067",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Individual Lab",
+  "question": "The Individual Lab is worth",
+  "options": {
+   "A": "50 points, pass 25",
+   "B": "100 points, pass mark 80",
+   "C": "100 points, pass 50",
+   "D": "200 points, pass 100"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 26",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-068",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Individual Lab",
+  "question": "The Individual Lab build time is",
+  "options": {
+   "A": "30 minutes, followed by 15 minutes of live grading",
+   "B": "60 minutes",
+   "C": "15 minutes",
+   "D": "90 minutes"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 27",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-069",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Individual Lab",
+  "question": "The Individual Lab must be done",
+  "options": {
+   "A": "in pairs",
+   "B": "in groups",
+   "C": "solo with zero peer sharing",
+   "D": "with the facilitator"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 28",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-070",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Individual Lab",
+  "question": "Individual Lab T1 is worth 30 points and covers",
+  "options": {
+   "A": "referrals",
+   "B": "fee leaders by zone",
+   "C": "Q3 channel reliability with failure_rate_pct using 100.0 / NULLIF(COUNT(*), 0)",
+   "D": "dormancy"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 28",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-071",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Individual Lab",
+  "question": "In the T1 checksum, the worst channel is",
+  "options": {
+   "A": "USSD *826# (300 attempts, 48 failed, 16.00%)",
+   "B": "ATM",
+   "C": "UnionMobile",
+   "D": "Branch"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 28",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-072",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Individual Lab",
+  "question": "In the T1 checksum, the best channel is",
+  "options": {
+   "A": "UnionOnline",
+   "B": "POS",
+   "C": "USSD *826#",
+   "D": "Branch (247 attempts, 5 failed, 2.02%)"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 28",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-073",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Individual Lab",
+  "question": "The grading rubric: exact checksum match is worth",
+  "options": {
+   "A": "25%",
+   "B": "100%",
+   "C": "60% of the score",
+   "D": "15%"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 29",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-074",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Individual Lab",
+  "question": "The grading rubric: zero-trap SQL hygiene is worth",
+  "options": {
+   "A": "25% of the score",
+   "B": "60%",
+   "C": "15%",
+   "D": "10%"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 29",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-075",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Individual Lab",
+  "question": "The grading rubric: clean and deterministic code is worth",
+  "options": {
+   "A": "60%",
+   "B": "25%",
+   "C": "15% of the score",
+   "D": "5%"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 29",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-076",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Individual Lab",
+  "question": "'Clean & deterministic' includes",
+  "options": {
+   "A": "SELECT *",
+   "B": "no aliases",
+   "C": "explicit column lists (no SELECT *), aliases and deterministic ORDER BY tie-breakers",
+   "D": "random order"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 29",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-077",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "The true total deposits in union_core_db are",
+  "options": {
+   "A": "₦450,600,563.26",
+   "B": "₦1,583,224,528.53",
+   "C": "₦246,535,172.67",
+   "D": "₦1,445,866,030.50"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 31",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-078",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "The true total loans (outstanding) are",
+  "options": {
+   "A": "₦246,535,172.67",
+   "B": "₦450,600,563.26",
+   "C": "₦1,445,866,030.50",
+   "D": "₦137,358,498.03"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 31",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-079",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "The naive 3-table join overstates deposits by",
+  "options": {
+   "A": "+50%",
+   "B": "+9.50% (₦1,583,224,528.53)",
+   "C": "0%",
+   "D": "+82.77%"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 31",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-080",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "The naive 3-table join overstates loans by",
+  "options": {
+   "A": "+50%",
+   "B": "+9.50%",
+   "C": "0%",
+   "D": "+82.77% (₦450,600,563.26)"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 31",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-081",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "The naive join produces ___ exploded rows for 200 customers.",
+  "options": {
+   "A": "200",
+   "B": "85",
+   "C": "297",
+   "D": "260"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 31",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-082",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "Join Fan-Out occurs when a customer has M accounts and N loans, creating",
+  "options": {
+   "A": "M + N rows",
+   "B": "M rows",
+   "C": "N rows",
+   "D": "M × N Cartesian rows"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 31",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-083",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "Fan-Out throws",
+  "options": {
+   "A": "a warning",
+   "B": "a runtime error",
+   "C": "a syntax error",
+   "D": "zero SQL errors, only phantom balances"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 31",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-084",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "The Fan-Out audit found over ___ of phantom balances.",
+  "options": {
+   "A": "₦3.4 billion",
+   "B": "₦100 million",
+   "C": "₦34 million",
+   "D": "₦341 million"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 31",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-085",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "Customer 10 (Summit Agro Ventures) has 3 accounts and 2 loans, which produces",
+  "options": {
+   "A": "6 exploded rows (2× inflation)",
+   "B": "2 rows",
+   "C": "5 rows",
+   "D": "3 rows"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 32",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-086",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "Customer 10's true deposit total is",
+  "options": {
+   "A": "₦2,994,540.00",
+   "B": "₦6,567,117.50",
+   "C": "₦12,290,009.00",
+   "D": "₦24,580,018.00"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 32",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-087",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "Customer 10's deposits in the fan-out result are",
+  "options": {
+   "A": "unchanged",
+   "B": "₦12,290,009.00",
+   "C": "doubled to ₦24,580,018.00",
+   "D": "halved"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 32",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-088",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "The permanent cure for fan-out is to",
+  "options": {
+   "A": "pre-aggregate accounts and loans to 1 row per customer in separate CTEs",
+   "B": "use DISTINCT",
+   "C": "use SELECT *",
+   "D": "use RIGHT JOIN"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 32",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-089",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "Putting a right-table filter (t.status = 'Successful') in WHERE after a LEFT JOIN",
+  "options": {
+   "A": "keeps NULL rows",
+   "B": "has no effect",
+   "C": "speeds the query",
+   "D": "turns it back into an INNER JOIN and returns 0 rows"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 34",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-090",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "Why does the WHERE placement drop NULL-padded rows?",
+  "options": {
+   "A": "NULL equals Successful",
+   "B": "NULL is true",
+   "C": "NULL is false",
+   "D": "NULL = 'Successful' evaluates to UNKNOWN, which is rejected"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 34",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-091",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "The correct placement of right-table filters in a LEFT JOIN is",
+  "options": {
+   "A": "in WHERE",
+   "B": "in HAVING",
+   "C": "in ORDER BY",
+   "D": "inside the ON clause"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 34",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-092",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "The Q3 dormant Active accounts number",
+  "options": {
+   "A": "18",
+   "B": "30",
+   "C": "15",
+   "D": "48 (30 Never + 18 Q2 Only)"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 34",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-093",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "A SELF JOIN requires",
+  "options": {
+   "A": "two distinct aliases for the same table",
+   "B": "two tables",
+   "C": "a CTE",
+   "D": "no aliases"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 36",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-094",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "In the referral SELF JOIN, c is the",
+  "options": {
+   "A": "two customers unrelated",
+   "B": "referrer and referred",
+   "C": "two referrers",
+   "D": "referred customer and ref is the referrer"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 36",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-095",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "The SELF JOIN ON clause is",
+  "options": {
+   "A": "c.account_id = ref.account_id",
+   "B": "c.referred_by_customer_id = ref.customer_id",
+   "C": "ref.segment = c.segment",
+   "D": "c.customer_id = ref.customer_id"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 36",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-096",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "referred_by_customer_id is NULL when",
+  "options": {
+   "A": "the customer was an organic signup",
+   "B": "the customer is Elite",
+   "C": "the customer is closed",
+   "D": "the customer is referred"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 36",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-097",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "The referral leaderboard checksum is",
+  "options": {
+   "A": "200 referrers",
+   "B": "15 referrers",
+   "C": "28 active referrers with 57 direct referrals",
+   "D": "172 referrers"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 36",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-098",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Join Fan-Out",
+  "question": "The #1 referrer is",
+  "options": {
+   "A": "Aisha Nwosu",
+   "B": "Hauwa Ibrahim (Elite, 6 referrals)",
+   "C": "Babatunde Coker",
+   "D": "Ekaette Nwosu"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 36",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-099",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Subqueries",
+  "question": "A scalar subquery used with =, > or < must return",
+  "options": {
+   "A": "at most 1 row and 1 column",
+   "B": "any number of rows",
+   "C": "only 2 columns",
+   "D": "zero columns"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 39",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-100",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Subqueries",
+  "question": "A scalar subquery in WHERE gives a benchmark that",
+  "options": {
+   "A": "is fixed",
+   "B": "needs manual update",
+   "C": "is hard-coded",
+   "D": "recomputes fresh every run and never goes stale"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 39",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-101",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Subqueries",
+  "question": "The bank-wide average NGN balance benchmark is",
+  "options": {
+   "A": "₦1,445,866,030.50",
+   "B": "₦6,450,792.57",
+   "C": "₦2,000,000",
+   "D": "₦27,922,974.61"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 39",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-102",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Subqueries",
+  "question": "Elite NGN accounts above the average number",
+  "options": {
+   "A": "48",
+   "B": "28",
+   "C": "172",
+   "D": "32"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 39",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-103",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Subqueries",
+  "question": "x NOT IN (1, 2, NULL) is equivalent to",
+  "options": {
+   "A": "x = 1",
+   "B": "x IS NULL",
+   "C": "(x <> 1) AND (x <> 2) AND (x <> NULL)",
+   "D": "(x <> 1) OR (x <> 2)"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 41",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-104",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Subqueries",
+  "question": "NOT IN on a subquery containing a NULL returns",
+  "options": {
+   "A": "only NULL rows",
+   "B": "0 rows with zero error",
+   "C": "an error",
+   "D": "all rows"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 41",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-105",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Subqueries",
+  "question": "Why does NOT IN collapse?",
+  "options": {
+   "A": "(x <> NULL) is UNKNOWN, so the AND chain is UNKNOWN for every row",
+   "B": "NULL equals everything",
+   "C": "NULL is a number",
+   "D": "NOT IN is deprecated"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 41",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-106",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Subqueries",
+  "question": "The gold-standard replacement for NOT IN is",
+  "options": {
+   "A": "OUTER IN",
+   "B": "correlated NOT EXISTS",
+   "C": "LEFT IN",
+   "D": "NOT LIKE"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 41",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-107",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Subqueries",
+  "question": "Customers who have never referred anyone number",
+  "options": {
+   "A": "57",
+   "B": "28",
+   "C": "0",
+   "D": "172 (200 − 28 active referrers)"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 41",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-108",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Subqueries",
+  "question": "Active depositors with zero NPL loans (EXISTS + NOT EXISTS) number",
+  "options": {
+   "A": "48",
+   "B": "172",
+   "C": "28",
+   "D": "149"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 44",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-109",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Subqueries",
+  "question": "Nested derived tables become unreadable after",
+  "options": {
+   "A": "3 or 4 intermediate aggregations, motivating CTEs",
+   "B": "never",
+   "C": "10 tables",
+   "D": "1 step"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 44",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-110",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "CTEs",
+  "question": "A CTE is defined using",
+  "options": {
+   "A": "CREATE VIEW",
+   "B": "DECLARE",
+   "C": "SELECT INTO",
+   "D": "WITH ... AS (...) at the top of a query"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 46",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-111",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "CTEs",
+  "question": "The CTE acct_summary rolls accounts (260 rows) to",
+  "options": {
+   "A": "1 row per account",
+   "B": "1 row per branch",
+   "C": "260 rows",
+   "D": "1 row per customer_id"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 46",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-112",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "CTEs",
+  "question": "The CTE loan_summary rolls loans (85 rows) to",
+  "options": {
+   "A": "1 row per customer_id",
+   "B": "85 rows",
+   "C": "1 row per loan",
+   "D": "1 row per branch"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 46",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-113",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "CTEs",
+  "question": "The final SELECT in the Customer 360 uses base table",
+  "options": {
+   "A": "public.loans",
+   "B": "public.customers (200 rows) with LEFT JOINs to the CTEs",
+   "C": "public.accounts",
+   "D": "public.branches"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 46",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-114",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "CTEs",
+  "question": "The Customer 360 result is",
+  "options": {
+   "A": "297 rows",
+   "B": "85 rows",
+   "C": "260 rows",
+   "D": "200 rows with zero row multiplication"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 46",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-115",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "CTEs",
+  "question": "The Customer 360 reconciliation matches single-table truth",
+  "options": {
+   "A": "within 10%",
+   "B": "to the exact kobo",
+   "C": "approximately",
+   "D": "not at all"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 48",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-116",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "CTEs",
+  "question": "The top Customer 360 net NGN exposure is",
+  "options": {
+   "A": "Hauwa Ibrahim",
+   "B": "Keystone Agricultural Holdings (Corporate, ₦46,045,954.99 deposits, ₦0.00 loans)",
+   "C": "Ekaette Nwosu",
+   "D": "Apex Fashion House"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 48",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-117",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "CTEs",
+  "question": "The High-Deposit Cross-Sell pipeline targets segments",
+  "options": {
+   "A": "Elite only",
+   "B": "Retail and Corporate",
+   "C": "SME only",
+   "D": "Elite and SME with > ₦2,000,000 NGN deposits and no loans"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 50",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-118",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "CTEs",
+  "question": "The cross-sell checksum is exactly",
+  "options": {
+   "A": "149 customers",
+   "B": "48 target customers",
+   "C": "172 customers",
+   "D": "28 customers"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 50",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-119",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "CTEs",
+  "question": "In the cross-sell checksum, #1 is",
+  "options": {
+   "A": "Aisha Nwosu",
+   "B": "Apex Fashion House (SME, South West, ₦27,922,974.61)",
+   "C": "Hauwa Ibrahim",
+   "D": "Keystone"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 50",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-120",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Group Lab",
+  "question": "The 5-Group Lab has ___ groups.",
+  "options": {
+   "A": "ten",
+   "B": "three",
+   "C": "five",
+   "D": "four"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 52",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-121",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Group Lab",
+  "question": "Which is a group name?",
+  "options": {
+   "A": "Gamma Core",
+   "B": "Alpha Ledger",
+   "C": "Beta Bank",
+   "D": "Delta Join"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 52",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-122",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Group Lab",
+  "question": "The mandatory roles inside each group are",
+  "options": {
+   "A": "Coder, Manager, Tester",
+   "B": "Writer, Reader, Editor",
+   "C": "SQL Driver(s), Audit Verifier, Business Presenter",
+   "D": "Leader, Tester, Reporter"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 52",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-123",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Group Lab",
+  "question": "The Audit Verifier role",
+  "options": {
+   "A": "grades",
+   "B": "writes queries",
+   "C": "presents",
+   "D": "cross-checks row counts and Naira sums against the checksum sheet and single-table truth"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 52",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-124",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Group Lab",
+  "question": "The 5-Group Lab is scored out of",
+  "options": {
+   "A": "200 points",
+   "B": "100 points, pass 80",
+   "C": "90 points, pass 60",
+   "D": "50 points"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 52",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-125",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Group Lab",
+  "question": "Each deliverable Q1–Q5 is worth",
+  "options": {
+   "A": "20 points",
+   "B": "18 points (12 for checksum, 6 for fan-out-free NULL-safe logic)",
+   "C": "12 points",
+   "D": "10 points"
+  },
+  "answer": "B",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 52",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-126",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Group Lab",
+  "question": "The Q4 delinquency mix buckets ___ loans into CBN tiers.",
+  "options": {
+   "A": "200",
+   "B": "51",
+   "C": "85",
+   "D": "260"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 55",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-127",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Group Lab",
+  "question": "In the Q4 checksum, the 0 DPD tier has",
+  "options": {
+   "A": "85 loans",
+   "B": "41 loans / 51 borrowers",
+   "C": "51 loans / 41 borrowers (₦137,103,130.41)",
+   "D": "9 loans"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 55",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-128",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Group Lab",
+  "question": "In the Q4 checksum, the NPL (>90) tier has",
+  "options": {
+   "A": "51 loans",
+   "B": "85 loans",
+   "C": "41 loans",
+   "D": "9 loans / 9 borrowers (₦28,085,793.17)"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 55",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-129",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Group Lab",
+  "question": "The Q4 total outstanding balance is",
+  "options": {
+   "A": "₦450,600,563.26",
+   "B": "₦1,445,866,030.50",
+   "C": "₦28,085,793.17",
+   "D": "₦246,535,172.67"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 55",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-130",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Group Lab",
+  "question": "Q4 uses COUNT(DISTINCT ...) to compute",
+  "options": {
+   "A": "total loans",
+   "B": "fees",
+   "C": "unique_borrowers",
+   "D": "tiers"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 55",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-131",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Group Lab",
+  "question": "The Q5 referrer leaderboard combines",
+  "options": {
+   "A": "only a CTE",
+   "B": "only a SELF JOIN",
+   "C": "only COALESCE",
+   "D": "a SELF JOIN referral-count CTE with a pre-aggregated NGN deposits CTE (LEFT JOIN + COALESCE)"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 55",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-132",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Day 3 Preview",
+  "question": "Day 3 opens at",
+  "options": {
+   "A": "13:00",
+   "B": "10:00",
+   "C": "09:00",
+   "D": "08:00"
+  },
+  "answer": "C",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 57",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-133",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Day 3 Preview",
+  "question": "Day 3 topics include",
+  "options": {
+   "A": "set operations, window functions, recursive CTEs, JSONB/Regex, EXPLAIN ANALYZE and ACID transfers",
+   "B": "only CTEs",
+   "C": "only subqueries",
+   "D": "only joins"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 57",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-134",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Day 3 Preview",
+  "question": "The Day 3 'Fraud Velocity' topic uses",
+  "options": {
+   "A": "LAG() to flag consecutive high-value debits in tight time windows",
+   "B": "JSONB",
+   "C": "VIEWS",
+   "D": "UNION"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 57",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-135",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Day 3 Preview",
+  "question": "Day 3 'Recursive Graphs' uses",
+  "options": {
+   "A": "cycle-safe WITH RECURSIVE for referral hierarchies",
+   "B": "EXPLAIN",
+   "C": "LAG()",
+   "D": "UNION"
+  },
+  "answer": "A",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 57",
+  "outside_source": false
+ },
+ {
+  "id": "SQL2-136",
+  "subject": "SQL Day 2 (Query Practice)",
+  "topic": "Day 3 Preview",
+  "question": "The Day 3 'Set Ops & FILTER' topic includes",
+  "options": {
+   "A": "JSONB",
+   "B": "LAG()",
+   "C": "EXPLAIN",
+   "D": "UNION / INTERSECT / EXCEPT and horizontal channel pivots"
+  },
+  "answer": "D",
+  "source_file": "17. SQL Day 2 Data Analysis Query Practice.pptx",
+  "source_ref": "Slide 57",
+  "outside_source": false
+ },
+ {
+  "id": "CS1-001",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Foundations",
+  "question": "Social engineering is",
+  "options": {
+   "A": "the art of manipulating people into breaking normal security procedures or revealing confidential information",
+   "B": "exploiting software bugs",
+   "C": "installing malware",
+   "D": "hacking encryption"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 5",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 1,
+  "objective": "Identify the Threat: what social engineering is and why it works"
+ },
+ {
+  "id": "CS1-002",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Foundations",
+  "question": "Social engineering targets",
+  "options": {
+   "A": "human behaviour instead of technical vulnerabilities",
+   "B": "patch levels",
+   "C": "firewalls",
+   "D": "encryption algorithms"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 5",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 1,
+  "objective": "Identify the Threat: what social engineering is and why it works"
+ },
+ {
+  "id": "CS1-003",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Foundations",
+  "question": "Social engineering relies on trust, urgency, fear or",
+  "options": {
+   "A": "encryption",
+   "B": "patching",
+   "C": "a desire to be helpful",
+   "D": "technical skill"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 5",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 1,
+  "objective": "Identify the Threat: what social engineering is and why it works"
+ },
+ {
+  "id": "CS1-004",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Foundations",
+  "question": "Social engineering can happen by",
+  "options": {
+   "A": "in person only",
+   "B": "email, phone, text, in person or social media",
+   "C": "email only",
+   "D": "phone only"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 5",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 2,
+  "objective": "Identify the Threat: what social engineering is and why it works"
+ },
+ {
+  "id": "CS1-005",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Foundations",
+  "question": "Social engineering is often",
+  "options": {
+   "A": "harmless",
+   "B": "purely technical",
+   "C": "the first step in a much larger attack",
+   "D": "the last step"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 5",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 2,
+  "objective": "Identify the Threat: what social engineering is and why it works"
+ },
+ {
+  "id": "CS1-006",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Foundations",
+  "question": "Most breaches start with",
+  "options": {
+   "A": "a power outage",
+   "B": "a hardware fault",
+   "C": "a firewall failure",
+   "D": "a person, not a firewall"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 3",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 1,
+  "objective": "Identify the Threat: what social engineering is and why it works"
+ },
+ {
+  "id": "CS1-007",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Foundations",
+  "question": "The deck calls the employee the bank's",
+  "options": {
+   "A": "irrelevant part",
+   "B": "first line of defence",
+   "C": "last line of defence",
+   "D": "weakest link only"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 3",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 1,
+  "objective": "Identify the Threat: what social engineering is and why it works"
+ },
+ {
+  "id": "CS1-008",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Foundations",
+  "question": "Banks are high-value targets because",
+  "options": {
+   "A": "they use paper",
+   "B": "they have no controls",
+   "C": "a single reply, click or approved request can open the door to a much larger attack",
+   "D": "they are small"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 3",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 2,
+  "objective": "Identify the Threat: what social engineering is and why it works"
+ },
+ {
+  "id": "CS1-009",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Foundations",
+  "question": "Attacking a person, compared with attacking a system,",
+  "options": {
+   "A": "requires great technical skill",
+   "B": "only requires a believable message or story and bypasses most technical controls",
+   "C": "is blocked by firewalls",
+   "D": "leaves detectable technical traces"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 6",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 1,
+  "objective": "Identify the Threat: what social engineering is and why it works"
+ },
+ {
+  "id": "CS1-010",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Foundations",
+  "question": "Attacking a system, compared with attacking a person,",
+  "options": {
+   "A": "exploits emotion",
+   "B": "only needs a story",
+   "C": "requires technical skill and tools, and is often blocked by controls",
+   "D": "bypasses controls"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 6",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 2,
+  "objective": "Identify the Threat: what social engineering is and why it works"
+ },
+ {
+  "id": "CS1-011",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Psychological Triggers",
+  "question": "The trigger 'Authority' is illustrated by",
+  "options": {
+   "A": "'This is the branch manager — I need this now.'",
+   "B": "'Suspicious activity detected.'",
+   "C": "'Can you hold the door?'",
+   "D": "'Your account will be locked in 10 minutes.'"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 7",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 1,
+  "objective": "Detect Manipulation: the psychological triggers attackers exploit"
+ },
+ {
+  "id": "CS1-012",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Psychological Triggers",
+  "question": "The trigger 'Urgency' is illustrated by",
+  "options": {
+   "A": "'This is the branch manager.'",
+   "B": "'My hands are full.'",
+   "C": "'Your account will be locked in 10 minutes.'",
+   "D": "a found USB drive"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 7",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 1,
+  "objective": "Detect Manipulation: the psychological triggers attackers exploit"
+ },
+ {
+  "id": "CS1-013",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Psychological Triggers",
+  "question": "The trigger 'Fear' is illustrated by",
+  "options": {
+   "A": "'I need this now.'",
+   "B": "'Can you hold the door?'",
+   "C": "an enticing subject line",
+   "D": "'Suspicious activity detected on your account.'"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 7",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 1,
+  "objective": "Detect Manipulation: the psychological triggers attackers exploit"
+ },
+ {
+  "id": "CS1-014",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Psychological Triggers",
+  "question": "The trigger 'Trust' is illustrated by",
+  "options": {
+   "A": "impersonating a known colleague or vendor",
+   "B": "'Suspicious activity detected'",
+   "C": "a found USB drive",
+   "D": "'Your account will be locked'"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 7",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 2,
+  "objective": "Detect Manipulation: the psychological triggers attackers exploit"
+ },
+ {
+  "id": "CS1-015",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Psychological Triggers",
+  "question": "The trigger 'Helpfulness' is illustrated by",
+  "options": {
+   "A": "'Your account will be locked'",
+   "B": "a fake vendor",
+   "C": "a branch manager demand",
+   "D": "'Can you just hold the door, my hands are full?'"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 7",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 2,
+  "objective": "Detect Manipulation: the psychological triggers attackers exploit"
+ },
+ {
+  "id": "CS1-016",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Psychological Triggers",
+  "question": "The trigger 'Curiosity' is illustrated by",
+  "options": {
+   "A": "'I need this now'",
+   "B": "'Suspicious activity'",
+   "C": "'Hold the door'",
+   "D": "an enticing subject line or a 'found' USB drive"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 7",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 2,
+  "objective": "Detect Manipulation: the psychological triggers attackers exploit"
+ },
+ {
+  "id": "CS1-017",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Psychological Triggers",
+  "question": "The six psychological triggers are",
+  "options": {
+   "A": "Authority, Urgency, Fear, Trust, Helpfulness, Curiosity",
+   "B": "Power, Time, Space, Mass, Force, Heat",
+   "C": "Greed, Anger, Joy, Pride, Envy, Sloth",
+   "D": "Speed, Cost, Size, Colour, Weight, Age"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 7",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 1,
+  "objective": "Detect Manipulation: the psychological triggers attackers exploit"
+ },
+ {
+  "id": "CS1-018",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "Mass phishing is",
+  "options": {
+   "A": "targeted at executives",
+   "B": "generic emails sent to thousands of people at once, to steal credentials at scale",
+   "C": "a copy of a real email",
+   "D": "targeted at a specific person"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 9",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 1,
+  "objective": "Recognize Tactics: phishing, vishing, smishing (and pretexting)"
+ },
+ {
+  "id": "CS1-019",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "Spear phishing is",
+  "options": {
+   "A": "targeted at a specific person using personal details, for access to one account or system",
+   "B": "aimed at senior executives only",
+   "C": "a copy of a real email",
+   "D": "generic mass email"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 9",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 1,
+  "objective": "Spot Advanced Attacks: spear phishing, whaling, BEC"
+ },
+ {
+  "id": "CS1-020",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "Whaling is",
+  "options": {
+   "A": "a text message scam",
+   "B": "generic mass email",
+   "C": "targeted at any person",
+   "D": "targeted at senior executives, for large financial transfers or major data"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 9",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 1,
+  "objective": "Spot Advanced Attacks: spear phishing, whaling, BEC"
+ },
+ {
+  "id": "CS1-021",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "Clone phishing is",
+  "options": {
+   "A": "a generic email",
+   "B": "a phone call",
+   "C": "an executive-targeted email",
+   "D": "a copy of a real, previously seen email, altered slightly to look familiar"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 9",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 2,
+  "objective": "Spot Advanced Attacks: spear phishing, whaling, BEC"
+ },
+ {
+  "id": "CS1-022",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "The typical goal of whaling is",
+  "options": {
+   "A": "access to one account",
+   "B": "bypassing suspicion",
+   "C": "large financial transfers or major data",
+   "D": "stealing credentials at scale"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 9",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 2,
+  "objective": "Spot Advanced Attacks: spear phishing, whaling, BEC"
+ },
+ {
+  "id": "CS1-023",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "The typical goal of clone phishing is",
+  "options": {
+   "A": "to get large transfers",
+   "B": "to access one account",
+   "C": "to bypass suspicion by looking familiar",
+   "D": "to steal credentials at scale"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 9",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 2,
+  "objective": "Spot Advanced Attacks: spear phishing, whaling, BEC"
+ },
+ {
+  "id": "CS1-024",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "Phishing is described as",
+  "options": {
+   "A": "a rare attack",
+   "B": "only technical",
+   "C": "only physical",
+   "D": "the most common attack"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 9",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 2,
+  "objective": "Recognize Tactics: phishing, vishing, smishing (and pretexting)"
+ },
+ {
+  "id": "CS1-025",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "A red flag in the sample phishing email is a sender domain that",
+  "options": {
+   "A": "looks unofficial",
+   "B": "is the bank's real domain",
+   "C": "is internal",
+   "D": "is blank"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 10",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 2,
+  "objective": "Recognize Tactics: phishing, vishing, smishing (and pretexting)"
+ },
+ {
+  "id": "CS1-026",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "Other red flags in the sample phishing email include",
+  "options": {
+   "A": "no link",
+   "B": "a personal greeting",
+   "C": "manufactured urgency and threats, a generic greeting and a spelling error ('Securty')",
+   "D": "correct spelling"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 10",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 2,
+  "objective": "Recognize Tactics: phishing, vishing, smishing (and pretexting)"
+ },
+ {
+  "id": "CS1-027",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "Business Email Compromise (BEC) is",
+  "options": {
+   "A": "installing a USB",
+   "B": "sending mass emails",
+   "C": "stealing laptops",
+   "D": "impersonating an executive or vendor to authorise a payment"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 11",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 1,
+  "objective": "Spot Advanced Attacks: spear phishing, whaling, BEC"
+ },
+ {
+  "id": "CS1-028",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "Why does the 'Fake CFO' BEC work?",
+  "options": {
+   "A": "a firewall bug",
+   "B": "weak encryption",
+   "C": "authority + urgency + explicitly avoiding verification",
+   "D": "technical flaws"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 11",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 1,
+  "objective": "Spot Advanced Attacks: spear phishing, whaling, BEC"
+ },
+ {
+  "id": "CS1-029",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "In the Fake CFO scenario, the attacker says 'please don't call me, just reply here', which is an attempt to",
+  "options": {
+   "A": "be polite",
+   "B": "save time",
+   "C": "ask for help",
+   "D": "avoid verification"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 11",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 2,
+  "objective": "Spot Advanced Attacks: spear phishing, whaling, BEC"
+ },
+ {
+  "id": "CS1-030",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "Spear phishing aimed at senior leaders is called",
+  "options": {
+   "A": "baiting",
+   "B": "whaling",
+   "C": "smishing",
+   "D": "vishing"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 11",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 1,
+  "objective": "Spot Advanced Attacks: spear phishing, whaling, BEC"
+ },
+ {
+  "id": "CS1-031",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "Vishing is",
+  "options": {
+   "A": "email phishing",
+   "B": "voice phishing: a phone call from someone claiming to be IT, a bank official or a regulator",
+   "C": "SMS phishing",
+   "D": "a USB attack"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 12",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 1,
+  "objective": "Recognize Tactics: phishing, vishing, smishing (and pretexting)"
+ },
+ {
+  "id": "CS1-032",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "Smishing is",
+  "options": {
+   "A": "SMS phishing: a text with a fraudulent link or urgent request",
+   "B": "voice phishing",
+   "C": "tailgating",
+   "D": "email phishing"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 12",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 1,
+  "objective": "Recognize Tactics: phishing, vishing, smishing (and pretexting)"
+ },
+ {
+  "id": "CS1-033",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "'This is IT Security — I need your login to fix a critical issue right now' is an example of",
+  "options": {
+   "A": "smishing",
+   "B": "baiting",
+   "C": "vishing",
+   "D": "whaling"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 12",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 1,
+  "objective": "Recognize Tactics: phishing, vishing, smishing (and pretexting)"
+ },
+ {
+  "id": "CS1-034",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "'Your card has been blocked. Verify now: bit.ly/bank-verify' is an example of",
+  "options": {
+   "A": "vishing",
+   "B": "whaling",
+   "C": "smishing",
+   "D": "pretexting"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 12",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 1,
+  "objective": "Recognize Tactics: phishing, vishing, smishing (and pretexting)"
+ },
+ {
+  "id": "CS1-035",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "Pretexting is illustrated by",
+  "options": {
+   "A": "a fake new vendor, a panicked executive or an IT technician needing your login",
+   "B": "tailgating",
+   "C": "shoulder surfing",
+   "D": "a USB drop"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 13",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 1,
+  "objective": "Recognize Tactics: phishing, vishing, smishing (and pretexting)"
+ },
+ {
+  "id": "CS1-036",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "'We've just been onboarded as your payment processor — here are our new bank details' is",
+  "options": {
+   "A": "The New Vendor pretext",
+   "B": "The IT Technician",
+   "C": "The Panicked Executive",
+   "D": "The Fake CFO"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 13",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 2,
+  "objective": "Recognize Tactics: phishing, vishing, smishing (and pretexting)"
+ },
+ {
+  "id": "CS1-037",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "'I'm travelling and locked out — can you reset my password and email it to me?' is",
+  "options": {
+   "A": "The IT Technician",
+   "B": "The Panicked Executive pretext",
+   "C": "The Fake CFO",
+   "D": "The New Vendor"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 13",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 2,
+  "objective": "Recognize Tactics: phishing, vishing, smishing (and pretexting)"
+ },
+ {
+  "id": "CS1-038",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Phishing Types",
+  "question": "'We're doing urgent maintenance — I need your login' is",
+  "options": {
+   "A": "The Panicked Executive",
+   "B": "The New Vendor",
+   "C": "The Fake CFO",
+   "D": "The IT Technician pretext"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 13",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 2,
+  "objective": "Recognize Tactics: phishing, vishing, smishing (and pretexting)"
+ },
+ {
+  "id": "CS1-039",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Physical Threats",
+  "question": "Tailgating is",
+  "options": {
+   "A": "leaving a USB drive",
+   "B": "following someone through a secured door without badging in",
+   "C": "watching a password being typed",
+   "D": "searching bins"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 15",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 1,
+  "objective": "Physical Security: tailgating, shoulder surfing and related physical threats"
+ },
+ {
+  "id": "CS1-040",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Physical Threats",
+  "question": "Which is a tailgating scenario?",
+  "options": {
+   "A": "Someone carrying boxes asks you to hold the door",
+   "B": "A text message",
+   "C": "An email attachment",
+   "D": "A phone call from IT"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 15",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 2,
+  "objective": "Physical Security: tailgating, shoulder surfing and related physical threats"
+ },
+ {
+  "id": "CS1-041",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Physical Threats",
+  "question": "The right response to tailgating is",
+  "options": {
+   "A": "let delivery staff in",
+   "B": "ignore it",
+   "C": "hold the door",
+   "D": "politely ask everyone to badge in individually"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 15",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 1,
+  "objective": "Physical Security: tailgating, shoulder surfing and related physical threats"
+ },
+ {
+  "id": "CS1-042",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Physical Threats",
+  "question": "A visitor with no badge should be",
+  "options": {
+   "A": "escorted to the server room",
+   "B": "let in",
+   "C": "ignored",
+   "D": "directed courteously to reception"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 15",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 2,
+  "objective": "Physical Security: tailgating, shoulder surfing and related physical threats"
+ },
+ {
+  "id": "CS1-043",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Physical Threats",
+  "question": "Repeated tailgating attempts should be",
+  "options": {
+   "A": "reported to security",
+   "B": "ignored",
+   "C": "tolerated",
+   "D": "deleted"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 15",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 2,
+  "objective": "Physical Security: tailgating, shoulder surfing and related physical threats"
+ },
+ {
+  "id": "CS1-044",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Physical Threats",
+  "question": "Baiting is",
+  "options": {
+   "A": "watching screens",
+   "B": "leaving something tempting, like a labelled USB drive, for someone to plug in out of curiosity",
+   "C": "searching bins",
+   "D": "offering a favour for information"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 16",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 1,
+  "objective": "Physical Security: tailgating, shoulder surfing and related physical threats"
+ },
+ {
+  "id": "CS1-045",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Physical Threats",
+  "question": "A USB drive labelled 'Layoffs 2026' left in the car park is an example of",
+  "options": {
+   "A": "baiting",
+   "B": "shoulder surfing",
+   "C": "dumpster diving",
+   "D": "quid pro quo"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 16",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 2,
+  "objective": "Physical Security: tailgating, shoulder surfing and related physical threats"
+ },
+ {
+  "id": "CS1-046",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Physical Threats",
+  "question": "Quid pro quo is",
+  "options": {
+   "A": "offering something in exchange for information or access, a 'favour for a favour'",
+   "B": "watching a PIN",
+   "C": "leaving a USB drive",
+   "D": "searching bins"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 16",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 1,
+  "objective": "Physical Security: tailgating, shoulder surfing and related physical threats"
+ },
+ {
+  "id": "CS1-047",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Physical Threats",
+  "question": "'I'll fix your slow laptop — just give me your login first' is",
+  "options": {
+   "A": "tailgating",
+   "B": "quid pro quo",
+   "C": "baiting",
+   "D": "whaling"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 16",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 2,
+  "objective": "Physical Security: tailgating, shoulder surfing and related physical threats"
+ },
+ {
+  "id": "CS1-048",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Physical Threats",
+  "question": "Shoulder surfing is",
+  "options": {
+   "A": "watching you type a password or PIN, or reading your screen nearby",
+   "B": "leaving USBs",
+   "C": "searching discarded paper",
+   "D": "following into buildings"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 17",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 1,
+  "objective": "Physical Security: tailgating, shoulder surfing and related physical threats"
+ },
+ {
+  "id": "CS1-049",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Physical Threats",
+  "question": "Shoulder surfing is common in",
+  "options": {
+   "A": "open-plan offices and on public transport",
+   "B": "vaults",
+   "C": "data centres only",
+   "D": "remote servers"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 17",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 2,
+  "objective": "Physical Security: tailgating, shoulder surfing and related physical threats"
+ },
+ {
+  "id": "CS1-050",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Physical Threats",
+  "question": "Dumpster diving is",
+  "options": {
+   "A": "phishing",
+   "B": "searching discarded paper for account or personal details",
+   "C": "tailgating",
+   "D": "watching screens"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 17",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 1,
+  "objective": "Physical Security: tailgating, shoulder surfing and related physical threats"
+ },
+ {
+  "id": "CS1-051",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Physical Threats",
+  "question": "Dumpster diving includes recovering",
+  "options": {
+   "A": "screen content",
+   "B": "USB drives",
+   "C": "sticky notes with passwords written down",
+   "D": "door access"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 17",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 2,
+  "objective": "Physical Security: tailgating, shoulder surfing and related physical threats"
+ },
+ {
+  "id": "CS1-052",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Red Flags and Response",
+  "question": "Which is a red flag?",
+  "options": {
+   "A": "A request through normal procedure",
+   "B": "Consistent formatting",
+   "C": "Unexpected urgency or pressure to act immediately",
+   "D": "A personal greeting"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 19",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 1,
+  "objective": "Identify Red Flags: common red flags of a social engineering attempt"
+ },
+ {
+  "id": "CS1-053",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Red Flags and Response",
+  "question": "Which is a red flag?",
+  "options": {
+   "A": "A known contact",
+   "B": "Following normal approvals",
+   "C": "A request to bypass normal procedures or approvals",
+   "D": "A clear process"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 19",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 1,
+  "objective": "Identify Red Flags: common red flags of a social engineering attempt"
+ },
+ {
+  "id": "CS1-054",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Red Flags and Response",
+  "question": "Which is a red flag?",
+  "options": {
+   "A": "A normal ticket",
+   "B": "Asked to keep the request secret or avoid verifying it",
+   "C": "An open request",
+   "D": "A verified request"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 19",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 1,
+  "objective": "Identify Red Flags: common red flags of a social engineering attempt"
+ },
+ {
+  "id": "CS1-055",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Red Flags and Response",
+  "question": "Which is a red flag?",
+  "options": {
+   "A": "A known sender",
+   "B": "A generic greeting despite claiming a personal relationship",
+   "C": "A personalised greeting",
+   "D": "A consistent signature"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 19",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 2,
+  "objective": "Identify Red Flags: common red flags of a social engineering attempt"
+ },
+ {
+  "id": "CS1-056",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Red Flags and Response",
+  "question": "Which is a red flag?",
+  "options": {
+   "A": "Emotional pressure such as fear, guilt, excitement or curiosity",
+   "B": "A neutral request",
+   "C": "A routine task",
+   "D": "A calm tone"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 19",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 1,
+  "objective": "Identify Red Flags: common red flags of a social engineering attempt"
+ },
+ {
+  "id": "CS1-057",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Red Flags and Response",
+  "question": "The four steps when you suspect an attack are",
+  "options": {
+   "A": "Ignore, Wait, Forget, Delete",
+   "B": "Reply, Confront, Block, Share",
+   "C": "Click, Reply, Forward, Delete",
+   "D": "Pause, Verify, Report, Don't Engage"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 20",
+  "outside_source": false,
+  "objective_no": 7,
+  "priority_tier": 1,
+  "objective": "Respond Correctly: correct steps and controls when you suspect an attack"
+ },
+ {
+  "id": "CS1-058",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Red Flags and Response",
+  "question": "Step 1 'Pause' means",
+  "options": {
+   "A": "don't click, reply, transfer or share; slow down first",
+   "B": "confront",
+   "C": "verify",
+   "D": "report"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 20",
+  "outside_source": false,
+  "objective_no": 7,
+  "priority_tier": 1,
+  "objective": "Respond Correctly: correct steps and controls when you suspect an attack"
+ },
+ {
+  "id": "CS1-059",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Red Flags and Response",
+  "question": "Step 2 'Verify' means",
+  "options": {
+   "A": "contact the person through a known, separate channel",
+   "B": "click the link",
+   "C": "call the number given",
+   "D": "reply to the email"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 20",
+  "outside_source": false,
+  "objective_no": 7,
+  "priority_tier": 1,
+  "objective": "Respond Correctly: correct steps and controls when you suspect an attack"
+ },
+ {
+  "id": "CS1-060",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Red Flags and Response",
+  "question": "Step 3 'Report' means",
+  "options": {
+   "A": "alert your security or IT team right away",
+   "B": "tell friends",
+   "C": "post online",
+   "D": "wait"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 20",
+  "outside_source": false,
+  "objective_no": 7,
+  "priority_tier": 1,
+  "objective": "Respond Correctly: correct steps and controls when you suspect an attack"
+ },
+ {
+  "id": "CS1-061",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Red Flags and Response",
+  "question": "Step 4 'Don't Engage' means",
+  "options": {
+   "A": "argue back",
+   "B": "reply politely",
+   "C": "call them",
+   "D": "avoid replying to or confronting the attacker directly"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 20",
+  "outside_source": false,
+  "objective_no": 7,
+  "priority_tier": 1,
+  "objective": "Respond Correctly: correct steps and controls when you suspect an attack"
+ },
+ {
+  "id": "CS1-062",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Human Firewall",
+  "question": "'Slow Down Under Pressure' means",
+  "options": {
+   "A": "act fast",
+   "B": "urgency is a tactic; treat it as a reason to verify, not to rush",
+   "C": "reply quickly",
+   "D": "ignore urgency"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 22",
+  "outside_source": false,
+  "objective_no": 8,
+  "priority_tier": 1,
+  "objective": "Be the Firewall: your role as part of the human firewall"
+ },
+ {
+  "id": "CS1-063",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Human Firewall",
+  "question": "'Verify Independently' means",
+  "options": {
+   "A": "use the link",
+   "B": "use the number in the message",
+   "C": "reply to the sender",
+   "D": "use contact details you already trust, never ones just given to you"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 22",
+  "outside_source": false,
+  "objective_no": 8,
+  "priority_tier": 1,
+  "objective": "Be the Firewall: your role as part of the human firewall"
+ },
+ {
+  "id": "CS1-064",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Human Firewall",
+  "question": "'Speak Up' means",
+  "options": {
+   "A": "wait",
+   "B": "a quick question to security costs nothing; a mistake can cost a lot",
+   "C": "stay silent",
+   "D": "keep it private"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 22",
+  "outside_source": false,
+  "objective_no": 8,
+  "priority_tier": 1,
+  "objective": "Be the Firewall: your role as part of the human firewall"
+ },
+ {
+  "id": "CS1-065",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Human Firewall",
+  "question": "'Stay Skeptical, Stay Kind' means",
+  "options": {
+   "A": "trust everyone",
+   "B": "suspect everyone",
+   "C": "avoid colleagues",
+   "D": "question unusual requests without becoming paranoid of colleagues"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 22",
+  "outside_source": false,
+  "objective_no": 8,
+  "priority_tier": 2,
+  "objective": "Be the Firewall: your role as part of the human firewall"
+ },
+ {
+  "id": "CS1-066",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Human Firewall",
+  "question": "Reporting suspicious items matters because it",
+  "options": {
+   "A": "helps security teams block the attack for others",
+   "B": "punishes the sender",
+   "C": "deletes the email",
+   "D": "wastes time"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 23",
+  "outside_source": false,
+  "objective_no": 8,
+  "priority_tier": 1,
+  "objective": "Be the Firewall: your role as part of the human firewall"
+ },
+ {
+  "id": "CS1-067",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Human Firewall",
+  "question": "You should report suspicious emails, calls or visitors",
+  "options": {
+   "A": "later",
+   "B": "right away through the official reporting channel",
+   "C": "never",
+   "D": "to friends"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 23",
+  "outside_source": false,
+  "objective_no": 8,
+  "priority_tier": 1,
+  "objective": "Be the Firewall: your role as part of the human firewall"
+ },
+ {
+  "id": "CS1-068",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Human Firewall",
+  "question": "Reporting also builds",
+  "options": {
+   "A": "a record if the same attacker tries again",
+   "B": "a penalty",
+   "C": "a rumour",
+   "D": "a delay"
+  },
+  "answer": "A",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 23",
+  "outside_source": false,
+  "objective_no": 8,
+  "priority_tier": 2,
+  "objective": "Be the Firewall: your role as part of the human firewall"
+ },
+ {
+  "id": "CS1-069",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Policies and Controls",
+  "question": "Callback verification means",
+  "options": {
+   "A": "emailing back",
+   "B": "texting",
+   "C": "confirming unusual requests using a known, pre-saved number",
+   "D": "calling the number in the email"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 24",
+  "outside_source": false,
+  "objective_no": 7,
+  "priority_tier": 1,
+  "objective": "Respond Correctly: correct steps and controls when you suspect an attack"
+ },
+ {
+  "id": "CS1-070",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Policies and Controls",
+  "question": "Dual control / maker-checker means",
+  "options": {
+   "A": "no approval",
+   "B": "automatic approval",
+   "C": "a second person must independently approve sensitive actions",
+   "D": "one person approves everything"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 24",
+  "outside_source": false,
+  "objective_no": 7,
+  "priority_tier": 1,
+  "objective": "Respond Correctly: correct steps and controls when you suspect an attack"
+ },
+ {
+  "id": "CS1-071",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Policies and Controls",
+  "question": "Out-of-band confirmation means",
+  "options": {
+   "A": "replying in the same channel",
+   "B": "verifying a request through a different channel than it arrived on",
+   "C": "forwarding",
+   "D": "ignoring it"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 24",
+  "outside_source": false,
+  "objective_no": 7,
+  "priority_tier": 1,
+  "objective": "Respond Correctly: correct steps and controls when you suspect an attack"
+ },
+ {
+  "id": "CS1-072",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Policies and Controls",
+  "question": "Payment detail change rules require",
+  "options": {
+   "A": "automatic update",
+   "B": "extra verification whenever bank details are updated",
+   "C": "no checks",
+   "D": "email only"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 24",
+  "outside_source": false,
+  "objective_no": 7,
+  "priority_tier": 2,
+  "objective": "Respond Correctly: correct steps and controls when you suspect an attack"
+ },
+ {
+  "id": "CS1-073",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Policies and Controls",
+  "question": "A clear escalation path means",
+  "options": {
+   "A": "escalation is secret",
+   "B": "only IT knows",
+   "C": "nobody is told",
+   "D": "everyone knows exactly who to contact when something feels wrong"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 24",
+  "outside_source": false,
+  "objective_no": 7,
+  "priority_tier": 2,
+  "objective": "Respond Correctly: correct steps and controls when you suspect an attack"
+ },
+ {
+  "id": "CS1-074",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Lab and Takeaways",
+  "question": "In the lab, the email came from 'HR-Updates@bank-portal-login.com'. Red Flag 1 is",
+  "options": {
+   "A": "an attachment",
+   "B": "a generic greeting",
+   "C": "an unofficial sender domain",
+   "D": "a spelling error"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 25",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 2,
+  "objective": "Identify Red Flags: common red flags of a social engineering attempt"
+ },
+ {
+  "id": "CS1-075",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Lab and Takeaways",
+  "question": "In the lab, 'review a mandatory policy update by EOD or face suspension' is",
+  "options": {
+   "A": "a spelling error",
+   "B": "an authority claim",
+   "C": "manufactured urgency and threat of suspension",
+   "D": "a normal request"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 25",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 2,
+  "objective": "Identify Red Flags: common red flags of a social engineering attempt"
+ },
+ {
+  "id": "CS1-076",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Lab and Takeaways",
+  "question": "In the lab, the correct immediate action is",
+  "options": {
+   "A": "forward to colleagues",
+   "B": "report via the official phishing button/channel",
+   "C": "click the link",
+   "D": "reply"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 25",
+  "outside_source": false,
+  "objective_no": 7,
+  "priority_tier": 1,
+  "objective": "Respond Correctly: correct steps and controls when you suspect an attack"
+ },
+ {
+  "id": "CS1-077",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Lab and Takeaways",
+  "question": "In the lab, you should NOT",
+  "options": {
+   "A": "pause",
+   "B": "report",
+   "C": "click the link, reply, or forward to colleagues",
+   "D": "verify"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 25",
+  "outside_source": false,
+  "objective_no": 7,
+  "priority_tier": 1,
+  "objective": "Respond Correctly: correct steps and controls when you suspect an attack"
+ },
+ {
+  "id": "CS1-078",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Lab and Takeaways",
+  "question": "The red-flag cheat sheet for EMAIL is",
+  "options": {
+   "A": "secrecy",
+   "B": "no badge",
+   "C": "urgent tone, odd sender address, unexpected link or attachment",
+   "D": "caller pressure"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 26",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 1,
+  "objective": "Identify Red Flags: common red flags of a social engineering attempt"
+ },
+ {
+  "id": "CS1-079",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Lab and Takeaways",
+  "question": "The red-flag cheat sheet for PHONE is",
+  "options": {
+   "A": "generic greeting",
+   "B": "odd sender address",
+   "C": "no badge",
+   "D": "caller creates pressure, asks for credentials, refuses to be called back"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 26",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 1,
+  "objective": "Identify Red Flags: common red flags of a social engineering attempt"
+ },
+ {
+  "id": "CS1-080",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Lab and Takeaways",
+  "question": "The red-flag cheat sheet for IN PERSON is",
+  "options": {
+   "A": "odd sender",
+   "B": "attachment",
+   "C": "caller pressure",
+   "D": "no visible badge, tailgating at doors, overly familiar stranger"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 26",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 2,
+  "objective": "Physical Security: tailgating, shoulder surfing and related physical threats"
+ },
+ {
+  "id": "CS1-081",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Lab and Takeaways",
+  "question": "The red-flag cheat sheet for REQUESTS is",
+  "options": {
+   "A": "urgent tone",
+   "B": "no badge",
+   "C": "generic greeting",
+   "D": "bypass normal process, secrecy requested, new payment details"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 26",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 1,
+  "objective": "Identify Red Flags: common red flags of a social engineering attempt"
+ },
+ {
+  "id": "CS1-082",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Lab and Takeaways",
+  "question": "The red-flag cheat sheet for LANGUAGE is",
+  "options": {
+   "A": "odd sender",
+   "B": "threats or deadlines, flattery or favours, generic greeting",
+   "C": "no badge",
+   "D": "new payment details"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 26",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 2,
+  "objective": "Identify Red Flags: common red flags of a social engineering attempt"
+ },
+ {
+  "id": "CS1-083",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Lab and Takeaways",
+  "question": "Key takeaway: urgency, authority and fear are",
+  "options": {
+   "A": "technical flaws",
+   "B": "rare tactics",
+   "C": "irrelevant",
+   "D": "the attacker's favourite tools"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 27",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 2,
+  "objective": "Detect Manipulation: the psychological triggers attackers exploit"
+ },
+ {
+  "id": "CS1-084",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Lab and Takeaways",
+  "question": "Key takeaway: phishing, vishing, smishing and pretexting",
+  "options": {
+   "A": "are unrelated",
+   "B": "are technical only",
+   "C": "never happen",
+   "D": "all follow the same patterns"
+  },
+  "answer": "D",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 27",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 2,
+  "objective": "Recognize Tactics: phishing, vishing, smishing (and pretexting)"
+ },
+ {
+  "id": "CS1-085",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Lab and Takeaways",
+  "question": "Key takeaway: never use contact details",
+  "options": {
+   "A": "from the directory",
+   "B": "from the request itself",
+   "C": "from your phone book",
+   "D": "you already trust"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 27",
+  "outside_source": false,
+  "objective_no": 7,
+  "priority_tier": 1,
+  "objective": "Respond Correctly: correct steps and controls when you suspect an attack"
+ },
+ {
+  "id": "CS1-086",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Objectives",
+  "question": "Which is a learning objective of the programme?",
+  "options": {
+   "A": "Write malware",
+   "B": "Be the Firewall: explain your role as part of the 'human firewall'",
+   "C": "Build databases",
+   "D": "Configure routers"
+  },
+  "answer": "B",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false
+ },
+ {
+  "id": "CS1-087",
+  "subject": "Cybersecurity: Threats & Attacks I (Social Engineering and Human Threats)",
+  "topic": "Objectives",
+  "question": "The programme has how many learning objectives?",
+  "options": {
+   "A": "Six",
+   "B": "Ten",
+   "C": "Eight",
+   "D": "Four"
+  },
+  "answer": "C",
+  "source_file": "18. Cybersecurity Threats & Attacks I - Social Engineering and Human Threats.pptx",
+  "source_ref": "Slide 2 (counted)",
+  "outside_source": false
+ },
+ {
+  "id": "CS2-001",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats vs Attacks",
+  "question": "In cybersecurity, a threat is",
+  "options": {
+   "A": "a fixed attack",
+   "B": "a patch",
+   "C": "the actual deliberate action to cause harm",
+   "D": "a potential danger that could happen"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 1",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 1,
+  "objective": "Threats vs attacks and the main threat categories"
+ },
+ {
+  "id": "CS2-002",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats vs Attacks",
+  "question": "In cybersecurity, an attack is",
+  "options": {
+   "A": "a vulnerability",
+   "B": "a policy",
+   "C": "a potential danger",
+   "D": "the actual, deliberate action of trying to cause harm"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 1",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 1,
+  "objective": "Threats vs attacks and the main threat categories"
+ },
+ {
+  "id": "CS2-003",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Categories",
+  "question": "Theft includes",
+  "options": {
+   "A": "laptops or equipment stolen from an unlocked room",
+   "B": "data entry errors",
+   "C": "software bugs",
+   "D": "storms"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 2,
+  "objective": "Threats vs attacks and the main threat categories"
+ },
+ {
+  "id": "CS2-004",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Categories",
+  "question": "Natural disasters include",
+  "options": {
+   "A": "theft",
+   "B": "sabotage",
+   "C": "software bugs",
+   "D": "hurricanes/tornados, earthquakes, floods and fires"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 2,
+  "objective": "Threats vs attacks and the main threat categories"
+ },
+ {
+  "id": "CS2-005",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Categories",
+  "question": "Software errors include",
+  "options": {
+   "A": "hard drive crashes",
+   "B": "power outages",
+   "C": "a software bug, an application going offline, a cross-site script or an illegal file server share",
+   "D": "floods"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 2,
+  "objective": "Threats vs attacks and the main threat categories"
+ },
+ {
+  "id": "CS2-006",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Categories",
+  "question": "Sabotage includes",
+  "options": {
+   "A": "an authorised user penetrating the main database, or website defacement",
+   "B": "a flood",
+   "C": "a power cut",
+   "D": "theft of a laptop"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 2,
+  "objective": "Threats vs attacks and the main threat categories"
+ },
+ {
+  "id": "CS2-007",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Categories",
+  "question": "Human error includes",
+  "options": {
+   "A": "sabotage",
+   "B": "inadvertent data entry errors or a firewall misconfiguration",
+   "C": "hard drive crashes",
+   "D": "earthquakes"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 2,
+  "objective": "Threats vs attacks and the main threat categories"
+ },
+ {
+  "id": "CS2-008",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Categories",
+  "question": "Hardware failures include",
+  "options": {
+   "A": "hard drive crashes",
+   "B": "floods",
+   "C": "sabotage",
+   "D": "data entry errors"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 2,
+  "objective": "Threats vs attacks and the main threat categories"
+ },
+ {
+  "id": "CS2-009",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Categories",
+  "question": "Utility interruption includes",
+  "options": {
+   "A": "electrical power outages and water damage from sprinkler failure",
+   "B": "data entry errors",
+   "C": "hard drive crashes",
+   "D": "theft"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 2,
+  "objective": "Threats vs attacks and the main threat categories"
+ },
+ {
+  "id": "CS2-010",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Categories",
+  "question": "A firewall misconfiguration is classified as",
+  "options": {
+   "A": "human error",
+   "B": "theft",
+   "C": "hardware failure",
+   "D": "natural disaster"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 1,
+  "objective": "Threats vs attacks and the main threat categories"
+ },
+ {
+  "id": "CS2-011",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Categories",
+  "question": "A hard drive crash is classified as",
+  "options": {
+   "A": "a hardware failure",
+   "B": "sabotage",
+   "C": "human error",
+   "D": "theft"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 2",
+  "outside_source": false,
+  "objective_no": 1,
+  "priority_tier": 1,
+  "objective": "Threats vs attacks and the main threat categories"
+ },
+ {
+  "id": "CS2-012",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Internal vs External",
+  "question": "Threats can originate",
+  "options": {
+   "A": "only inside",
+   "B": "only from hackers",
+   "C": "from both within and outside an organisation",
+   "D": "only outside"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 3",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 1,
+  "objective": "Internal vs external threats and threats to devices"
+ },
+ {
+  "id": "CS2-013",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Internal vs External",
+  "question": "Attackers seek valuable information such as",
+  "options": {
+   "A": "personnel records, intellectual property and financial data",
+   "B": "only hardware",
+   "C": "only emails",
+   "D": "only passwords"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 3",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 2,
+  "objective": "Internal vs external threats and threats to devices"
+ },
+ {
+  "id": "CS2-014",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Internal vs External",
+  "question": "Internal threats are usually carried out by",
+  "options": {
+   "A": "current or former employees and contract partners",
+   "B": "only competitors",
+   "C": "only hackers",
+   "D": "only governments"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 3",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 1,
+  "objective": "Internal vs external threats and threats to devices"
+ },
+ {
+  "id": "CS2-015",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Internal vs External",
+  "question": "Internal threats can arise by",
+  "options": {
+   "A": "only floods",
+   "B": "only deliberate sabotage",
+   "C": "connecting infected media or accessing malicious emails or websites",
+   "D": "only theft"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 3",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 1,
+  "objective": "Internal vs external threats and threats to devices"
+ },
+ {
+  "id": "CS2-016",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Internal vs External",
+  "question": "External threats typically stem from",
+  "options": {
+   "A": "only natural disasters",
+   "B": "only contractors",
+   "C": "only employees",
+   "D": "amateur or skilled attackers exploiting vulnerabilities or using social engineering"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 3",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 1,
+  "objective": "Internal vs external threats and threats to devices"
+ },
+ {
+  "id": "CS2-017",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to Devices",
+  "question": "A device left powered on and unattended risks",
+  "options": {
+   "A": "lower cost",
+   "B": "faster performance",
+   "C": "someone gaining unauthorised access to network resources",
+   "D": "nothing"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 4",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 1,
+  "objective": "Internal vs external threats and threats to devices"
+ },
+ {
+  "id": "CS2-018",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to Devices",
+  "question": "Downloading files from unreliable sources can lead to",
+  "options": {
+   "A": "execution of malicious code on devices",
+   "B": "faster downloads",
+   "C": "better security",
+   "D": "nothing"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 4",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 1,
+  "objective": "Internal vs external threats and threats to devices"
+ },
+ {
+  "id": "CS2-019",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to Devices",
+  "question": "Cybercriminals often exploit",
+  "options": {
+   "A": "only networks",
+   "B": "security vulnerabilities in software installed on the organisation's devices",
+   "C": "only passwords",
+   "D": "only hardware"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 4",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 2,
+  "objective": "Internal vs external threats and threats to devices"
+ },
+ {
+  "id": "CS2-020",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to Devices",
+  "question": "Inserting unauthorised USB drives, CDs or DVDs risks",
+  "options": {
+   "A": "backups",
+   "B": "nothing",
+   "C": "faster work",
+   "D": "introducing malware or compromising data"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 4",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 1,
+  "objective": "Internal vs external threats and threats to devices"
+ },
+ {
+  "id": "CS2-021",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to Devices",
+  "question": "Using outdated hardware or software makes systems",
+  "options": {
+   "A": "faster only",
+   "B": "cheaper only",
+   "C": "more vulnerable to attack",
+   "D": "safer"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 4",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 1,
+  "objective": "Internal vs external threats and threats to devices"
+ },
+ {
+  "id": "CS2-022",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to Devices",
+  "question": "Information security teams must keep up with",
+  "options": {
+   "A": "yearly updates",
+   "B": "nothing",
+   "C": "the daily discovery of new viruses, worms and other malware",
+   "D": "monthly reports"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 4",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 2,
+  "objective": "Internal vs external threats and threats to devices"
+ },
+ {
+  "id": "CS2-023",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to Devices",
+  "question": "A user who purposefully violates security policies",
+  "options": {
+   "A": "is exempt",
+   "B": "faces no consequences",
+   "C": "can face serious consequences",
+   "D": "is rewarded"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 4",
+  "outside_source": false,
+  "objective_no": 2,
+  "priority_tier": 2,
+  "objective": "Internal vs external threats and threats to devices"
+ },
+ {
+  "id": "CS2-024",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to the LAN",
+  "question": "A LAN is",
+  "options": {
+   "A": "a global network",
+   "B": "a collection of devices in the same geographic area connected by cables or airwaves",
+   "C": "a type of malware",
+   "D": "a cloud service"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 5",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 2,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-025",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to the LAN",
+  "question": "LAN security needs strong controls because",
+  "options": {
+   "A": "users access systems, applications and data from the LAN domain",
+   "B": "LANs are small",
+   "C": "LANs have no data",
+   "D": "LANs are public"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 5",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 1,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-026",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to the LAN",
+  "question": "Which is a LAN threat?",
+  "options": {
+   "A": "Marketing emails",
+   "B": "Cloud subscriptions",
+   "C": "Hurricane warnings only",
+   "D": "Unauthorised access to wiring closets, data centres and computer rooms"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 5",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 1,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-027",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to the LAN",
+  "question": "Which is a LAN threat?",
+  "options": {
+   "A": "Staff training",
+   "B": "Patch updates",
+   "C": "A fast network",
+   "D": "Rogue users gaining unauthorised access to wireless networks"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 5",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 1,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-028",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to the LAN",
+  "question": "Which is a LAN threat?",
+  "options": {
+   "A": "Unauthorised network probing and port scanning",
+   "B": "Email use",
+   "C": "Normal browsing",
+   "D": "Printing"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 5",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 2,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-029",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to the LAN",
+  "question": "Which is a LAN threat?",
+  "options": {
+   "A": "Updated software",
+   "B": "Misconfigured firewalls",
+   "C": "Strong passwords",
+   "D": "Correct firewalls"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 5",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 2,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-030",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to the LAN",
+  "question": "Having LAN servers with different hardware or operating systems makes",
+  "options": {
+   "A": "management easier",
+   "B": "security simpler",
+   "C": "nothing",
+   "D": "managing and troubleshooting more difficult"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 5",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 2,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-031",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threats to the LAN",
+  "question": "Exploits of data in transit is a threat to the",
+  "options": {
+   "A": "LAN",
+   "B": "only the cloud",
+   "C": "only mobile",
+   "D": "only paper"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 5",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 2,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-032",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Cloud Threats",
+  "question": "The private cloud domain includes",
+  "options": {
+   "A": "private servers, resources and IT infrastructure available to a single organisation via the internet",
+   "B": "only mobile apps",
+   "C": "shared services for the public",
+   "D": "only SaaS"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 6",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 2,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-033",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Cloud Threats",
+  "question": "Is a private cloud free of security threats?",
+  "options": {
+   "A": "Only threats from staff",
+   "B": "Yes, completely safe",
+   "C": "No, it still poses significant threats",
+   "D": "Only threats from hardware"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 6",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 1,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-034",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Cloud Threats",
+  "question": "Which is a private cloud threat?",
+  "options": {
+   "A": "Email newsletters",
+   "B": "Software subscriptions",
+   "C": "Public Wi-Fi",
+   "D": "Router, firewall or network device configuration errors"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 6",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 2,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-035",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Cloud Threats",
+  "question": "Which is a private cloud threat?",
+  "options": {
+   "A": "Staff training",
+   "B": "Remote users accessing the infrastructure and downloading sensitive data",
+   "C": "Strong passwords",
+   "D": "Backups"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 6",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 2,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-036",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Cloud Threats",
+  "question": "Which is a private cloud threat?",
+  "options": {
+   "A": "Unauthorised network probing and port scanning",
+   "B": "Normal logins",
+   "C": "Patching",
+   "D": "Monitoring"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 6",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 2,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-037",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Cloud Threats",
+  "question": "The public cloud domain is",
+  "options": {
+   "A": "a LAN",
+   "B": "a single-organisation cloud",
+   "C": "the entirety of computing services hosted by a cloud or internet provider, shared across organisations",
+   "D": "on-premises servers"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 7",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 1,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-038",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Cloud Threats",
+  "question": "How many public cloud service models does the deck describe?",
+  "options": {
+   "A": "Five",
+   "B": "Three (SaaS, IaaS, PaaS)",
+   "C": "Two",
+   "D": "Four"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 7",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 1,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-039",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Cloud Threats",
+  "question": "SaaS is",
+  "options": {
+   "A": "a platform to develop and run applications",
+   "B": "a subscription model of centrally hosted software accessed via a browser or app",
+   "C": "virtual computing resources",
+   "D": "a private cloud"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 7",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 1,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-040",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Cloud Threats",
+  "question": "IaaS is",
+  "options": {
+   "A": "a LAN",
+   "B": "a subscription model providing virtual computing resources such as servers and storage over the internet",
+   "C": "a platform for developing apps",
+   "D": "centrally hosted software"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 7",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 1,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-041",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Cloud Threats",
+  "question": "PaaS is",
+  "options": {
+   "A": "a subscription model providing a platform to develop, run and manage applications using the service's tools",
+   "B": "centrally hosted software",
+   "C": "a LAN",
+   "D": "virtual hardware only"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 7",
+  "outside_source": false,
+  "objective_no": 3,
+  "priority_tier": 1,
+  "objective": "Threats to the LAN, private cloud and public cloud"
+ },
+ {
+  "id": "CS2-042",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Application Threats",
+  "question": "The application domain includes",
+  "options": {
+   "A": "only email",
+   "B": "only the cloud",
+   "C": "all critical systems, applications and data used to support operations",
+   "D": "only the LAN"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 8",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 1,
+  "objective": "Application threats and threat complexity (APT, algorithm attacks)"
+ },
+ {
+  "id": "CS2-043",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Application Threats",
+  "question": "Organisations are increasingly moving applications such as email, security monitoring and database management to",
+  "options": {
+   "A": "paper",
+   "B": "the public cloud",
+   "C": "mainframes",
+   "D": "the LAN"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 8",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 2,
+  "objective": "Application threats and threat complexity (APT, algorithm attacks)"
+ },
+ {
+  "id": "CS2-044",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Application Threats",
+  "question": "Which is an application threat?",
+  "options": {
+   "A": "Marketing",
+   "B": "Server downtime during maintenance periods",
+   "C": "Branch openings",
+   "D": "Staff meetings"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 8",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 2,
+  "objective": "Application threats and threat complexity (APT, algorithm attacks)"
+ },
+ {
+  "id": "CS2-045",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Application Threats",
+  "question": "Which is an application threat?",
+  "options": {
+   "A": "Firewalls",
+   "B": "Strong coding",
+   "C": "Client-server or web application development vulnerabilities",
+   "D": "Updated software"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 8",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 2,
+  "objective": "Application threats and threat complexity (APT, algorithm attacks)"
+ },
+ {
+  "id": "CS2-046",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Application Threats",
+  "question": "Which is an application threat?",
+  "options": {
+   "A": "Data masking",
+   "B": "Data backups",
+   "C": "Data encryption",
+   "D": "Data loss"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 8",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 2,
+  "objective": "Application threats and threat complexity (APT, algorithm attacks)"
+ },
+ {
+  "id": "CS2-047",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Application Threats",
+  "question": "Software vulnerabilities occur as a result of",
+  "options": {
+   "A": "only power cuts",
+   "B": "only floods",
+   "C": "only hardware faults",
+   "D": "programming mistakes, protocol vulnerabilities or system misconfigurations"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 9",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 1,
+  "objective": "Application threats and threat complexity (APT, algorithm attacks)"
+ },
+ {
+  "id": "CS2-048",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Complexity",
+  "question": "An advanced persistent threat (APT) is",
+  "options": {
+   "A": "a software bug",
+   "B": "a one-off attack",
+   "C": "a continuous attack using elaborate espionage tactics, multiple actors and/or sophisticated malware",
+   "D": "a phishing email"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 9",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 1,
+  "objective": "Application threats and threat complexity (APT, algorithm attacks)"
+ },
+ {
+  "id": "CS2-049",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Complexity",
+  "question": "APT attackers typically",
+  "options": {
+   "A": "attack once",
+   "B": "avoid networks",
+   "C": "remain undetected for a long period of time",
+   "D": "are detected immediately"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 9",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 1,
+  "objective": "Application threats and threat complexity (APT, algorithm attacks)"
+ },
+ {
+  "id": "CS2-050",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Complexity",
+  "question": "APTs typically target",
+  "options": {
+   "A": "individuals",
+   "B": "small firms only",
+   "C": "students",
+   "D": "governments and high-level organisations, and are well-orchestrated and well-funded"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 9",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 2,
+  "objective": "Application threats and threat complexity (APT, algorithm attacks)"
+ },
+ {
+  "id": "CS2-051",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Complexity",
+  "question": "Algorithm attacks take advantage of",
+  "options": {
+   "A": "algorithms in legitimate software to generate unintended behaviours",
+   "B": "passwords",
+   "C": "firewall rules",
+   "D": "USB drives"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 9",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 1,
+  "objective": "Application threats and threat complexity (APT, algorithm attacks)"
+ },
+ {
+  "id": "CS2-052",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Complexity",
+  "question": "An algorithm attack can disable a computer by",
+  "options": {
+   "A": "theft",
+   "B": "deleting files",
+   "C": "flooding",
+   "D": "forcing it to use up all its RAM or overworking its CPU"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 9",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 2,
+  "objective": "Application threats and threat complexity (APT, algorithm attacks)"
+ },
+ {
+  "id": "CS2-053",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Complexity",
+  "question": "An energy-consumption tracking algorithm can be abused to",
+  "options": {
+   "A": "save power",
+   "B": "fix bugs",
+   "C": "select targets or trigger false alerts",
+   "D": "encrypt data"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 9",
+  "outside_source": false,
+  "objective_no": 4,
+  "priority_tier": 2,
+  "objective": "Application threats and threat complexity (APT, algorithm attacks)"
+ },
+ {
+  "id": "CS2-054",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Backdoors and Rootkits",
+  "question": "Backdoor programs such as Netbus and Back Orifice",
+  "options": {
+   "A": "update software",
+   "B": "encrypt files",
+   "C": "gain unauthorised access by bypassing normal authentication",
+   "D": "scan ports"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 10",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 1,
+  "objective": "Backdoors and rootkits"
+ },
+ {
+  "id": "CS2-055",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Backdoors and Rootkits",
+  "question": "A remote administrative tool (RAT) is run by authorised users unknowingly and",
+  "options": {
+   "A": "removes malware",
+   "B": "installs a backdoor giving the criminal administrative control",
+   "C": "patches systems",
+   "D": "encrypts disks"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 10",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 1,
+  "objective": "Backdoors and rootkits"
+ },
+ {
+  "id": "CS2-056",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Backdoors and Rootkits",
+  "question": "Backdoors grant continued access",
+  "options": {
+   "A": "even after the original vulnerability has been fixed",
+   "B": "only until patched",
+   "C": "only for one day",
+   "D": "never"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 10",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 1,
+  "objective": "Backdoors and rootkits"
+ },
+ {
+  "id": "CS2-057",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Backdoors and Rootkits",
+  "question": "A rootkit is malware designed to",
+  "options": {
+   "A": "encrypt data",
+   "B": "modify the operating system to create a backdoor",
+   "C": "patch systems",
+   "D": "scan networks"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 10",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 1,
+  "objective": "Backdoors and rootkits"
+ },
+ {
+  "id": "CS2-058",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Backdoors and Rootkits",
+  "question": "Most rootkits use software vulnerabilities for",
+  "options": {
+   "A": "backups",
+   "B": "faster boot",
+   "C": "privilege escalation and modifying system files",
+   "D": "encryption"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 10",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 2,
+  "objective": "Backdoors and rootkits"
+ },
+ {
+  "id": "CS2-059",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Backdoors and Rootkits",
+  "question": "Rootkits are very hard to detect because they can",
+  "options": {
+   "A": "are visible",
+   "B": "are public",
+   "C": "modify system forensics and monitoring tools",
+   "D": "are slow"
+  },
+  "answer": "C",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 10",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 1,
+  "objective": "Backdoors and rootkits"
+ },
+ {
+  "id": "CS2-060",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Backdoors and Rootkits",
+  "question": "A computer infected by a rootkit usually must be",
+  "options": {
+   "A": "rebooted",
+   "B": "patched only",
+   "C": "ignored",
+   "D": "wiped and required software reinstalled"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 10",
+  "outside_source": false,
+  "objective_no": 5,
+  "priority_tier": 1,
+  "objective": "Backdoors and rootkits"
+ },
+ {
+  "id": "CS2-061",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Intelligence",
+  "question": "AIS stands for",
+  "options": {
+   "A": "Automated Incident Scan",
+   "B": "Applied Intelligence Service",
+   "C": "Advanced Intrusion System",
+   "D": "Automated Indicator Sharing"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 11",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 1,
+  "objective": "Threat intelligence (AIS, IOC, CVE, dark web)"
+ },
+ {
+  "id": "CS2-062",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Intelligence",
+  "question": "AIS enables",
+  "options": {
+   "A": "offline sharing",
+   "B": "real-time exchange of cybersecurity threat indicators using a standardised, structured language",
+   "C": "only email alerts",
+   "D": "manual reports"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 11",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 1,
+  "objective": "Threat intelligence (AIS, IOC, CVE, dark web)"
+ },
+ {
+  "id": "CS2-063",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Intelligence",
+  "question": "The AIS capability is provided by",
+  "options": {
+   "A": "ISO",
+   "B": "CISA (Cybersecurity and Infrastructure Security Agency)",
+   "C": "NIST",
+   "D": "MITRE"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 11",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 2,
+  "objective": "Threat intelligence (AIS, IOC, CVE, dark web)"
+ },
+ {
+  "id": "CS2-064",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Intelligence",
+  "question": "The standards used in AIS are",
+  "options": {
+   "A": "SaaS and IaaS",
+   "B": "CVE and IOC",
+   "C": "LAN and WAN",
+   "D": "STIX and TAXII"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 11",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 1,
+  "objective": "Threat intelligence (AIS, IOC, CVE, dark web)"
+ },
+ {
+  "id": "CS2-065",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Intelligence",
+  "question": "An Indicator of Compromise (IOC) is",
+  "options": {
+   "A": "evidence of a security breach, such as a malware signature or malicious domain name",
+   "B": "a patch",
+   "C": "a firewall rule",
+   "D": "a policy"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 11",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 1,
+  "objective": "Threat intelligence (AIS, IOC, CVE, dark web)"
+ },
+ {
+  "id": "CS2-066",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Intelligence",
+  "question": "CVE stands for",
+  "options": {
+   "A": "Common Vulnerabilities and Exposures",
+   "B": "Common Virus Entries",
+   "C": "Cyber Vulnerability Engine",
+   "D": "Critical Vector Exploits"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 11 (expansion shown in text as 'common vulnerabilities and exposures')",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 1,
+  "objective": "Threat intelligence (AIS, IOC, CVE, dark web)"
+ },
+ {
+  "id": "CS2-067",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Intelligence",
+  "question": "Each CVE entry contains",
+  "options": {
+   "A": "a standard identifier number, a brief description and references to related reports",
+   "B": "only a score",
+   "C": "only a signature",
+   "D": "only a patch"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 11",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 2,
+  "objective": "Threat intelligence (AIS, IOC, CVE, dark web)"
+ },
+ {
+  "id": "CS2-068",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Intelligence",
+  "question": "The CVE list is maintained by",
+  "options": {
+   "A": "Microsoft",
+   "B": "the MITRE Corporation, a not-for-profit",
+   "C": "ISO",
+   "D": "CISA"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 11",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 2,
+  "objective": "Threat intelligence (AIS, IOC, CVE, dark web)"
+ },
+ {
+  "id": "CS2-069",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Intelligence",
+  "question": "CVEs are widely adopted as a way to",
+  "options": {
+   "A": "patch systems",
+   "B": "describe and reference known vulnerabilities",
+   "C": "block IPs",
+   "D": "encrypt data"
+  },
+  "answer": "B",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 11",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 1,
+  "objective": "Threat intelligence (AIS, IOC, CVE, dark web)"
+ },
+ {
+  "id": "CS2-070",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Intelligence",
+  "question": "The dark web is",
+  "options": {
+   "A": "encrypted web content not indexed by conventional search engines that requires specific software or authorisation",
+   "B": "the normal web",
+   "C": "a search engine",
+   "D": "a cloud service"
+  },
+  "answer": "A",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 11",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 2,
+  "objective": "Threat intelligence (AIS, IOC, CVE, dark web)"
+ },
+ {
+  "id": "CS2-071",
+  "subject": "Cybersecurity: Threats & Attacks II (Technical Attack Types)",
+  "topic": "Threat Intelligence",
+  "question": "Expert researchers monitor the dark web for",
+  "options": {
+   "A": "backups",
+   "B": "advertising",
+   "C": "entertainment",
+   "D": "new threat intelligence"
+  },
+  "answer": "D",
+  "source_file": "19. Cybersecurity Threats & Attacks II - Technical Attack Types.pptx",
+  "source_ref": "Slide 11",
+  "outside_source": false,
+  "objective_no": 6,
+  "priority_tier": 2,
+  "objective": "Threat intelligence (AIS, IOC, CVE, dark web)"
  }
 ]
