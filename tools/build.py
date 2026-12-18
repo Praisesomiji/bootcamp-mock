@@ -185,6 +185,7 @@ def main():
         for f in files:
             if f != "./":
                 h.update((ROOT / f).read_bytes())
+        h.update(b"sw-network-first-v2")
         sw_block = f'const VERSION = "{h.hexdigest()[:10]}";\nconst PRECACHE = {json.dumps(files, indent=1)};'
         swt = sw.read_text(encoding="utf-8")
         swn, n2 = re.subn(r"(/\*PRECACHE:START\*/\n).*?(\n/\*PRECACHE:END\*/)",
