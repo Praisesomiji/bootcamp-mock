@@ -2,7 +2,7 @@
    Everything is cached on first visit so the app works offline.
    The block between the PRECACHE markers is rewritten by tools/build.py. */
 /*PRECACHE:START*/
-const VERSION = "3868d51434";
+const VERSION = "bcf80f7586";
 const PRECACHE = [
  "./",
  "index.html",
@@ -66,21 +66,6 @@ self.addEventListener("activate", e => {
 self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
-  const url = new URL(req.url);
-  if (req.mode === "navigate" || url.pathname.endsWith("/index.html") || url.pathname === "./") {
-    e.respondWith(
-      fetch(req).then(res => {
-        if (res && res.ok) {
-          return caches.open(CACHE).then(cache => {
-            cache.put("index.html", res.clone());
-            return res;
-          });
-        }
-        return caches.match("index.html");
-      }).catch(() => caches.match("index.html"))
-    );
-    return;
-  }
   e.respondWith(
     caches.open(CACHE).then(async cache => {
       const hit = await cache.match(req, { ignoreSearch: true });
